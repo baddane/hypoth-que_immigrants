@@ -3,7 +3,10 @@ import { isValidEmail, isValidPhone } from "@/lib/validation";
 import { calculateLeadScore } from "@/data/banks";
 import { isRateLimited } from "@/lib/rateLimit";
 import { supabase, isSupabaseConfigured } from "@/lib/supabase";
-import { sendNotificationEmail, upsertBrevoContact } from "@/lib/email";
+import { sendNotificationEmail, sendBrevoEmail, upsertBrevoContact } from "@/lib/email";
+import { renderEmailBody, wrapHtml } from "@/lib/email-render";
+import { diagnosticMarkdown } from "@/lib/diagnostic";
+import { SITE_URL } from "@/lib/constants";
 import { CONTACT_EMAIL } from "@/lib/mail";
 import { pickAttribution } from "@/lib/attribution";
 
@@ -23,7 +26,8 @@ export async function POST(request: NextRequest) {
     const lead = await request.json();
 
     // Validate required fields
-    const requiredFields = ["prenom", "nom", "email", "telephone"];
+    // Téléphone facultatif : tout le suivi se fait par e-mail.
+    const requiredFields = ["prenom", "nom", "email"];
     for (const field of requiredFields) {
       if (!lead[field] || typeof lead[field] !== "string" || !lead[field].trim()) {
         return NextResponse.json(
@@ -40,7 +44,8 @@ export async function POST(request: NextRequest) {
       );
     }
 
-    if (!isValidPhone(lead.telephone)) {
+    const telephone = typeof lead.telephone === "string" ? lead.telephone.trim() : "";
+    if (telephone && !isValidPhone(telephone)) {
       return NextResponse.json(
         { error: "Invalid phone number (minimum 10 digits)" },
         { status: 400 }
@@ -61,9 +66,10 @@ export async function POST(request: NextRequest) {
       prenom: lead.prenom.trim(),
       nom: lead.nom.trim(),
       email: lead.email.trim().toLowerCase(),
-      telephone: lead.telephone.trim(),
-      meilleurMoment: lead.meilleurMoment || "Cette semaine",
-      accepteContact: lead.accepteContact ?? true,
+      telephone,
+      meilleurMoment: "Cette semaine",
+      // Accord explicite (case non cochée par défaut) : sans lui, rien n'est transmis.
+      accepteContact: lead.accepteContact === true,
 
       statut: lead.statut || "",
       duree: lead.duree || "",
@@ -110,8 +116,15 @@ export async function POST(request: NextRequest) {
       const { error } = await supabase.from("gh_leads").insert({
         name: fullName,
         email: processedLead.email,
-        telephone: processedLead.telephone,
-        phone: processedLead.telephone,
+        telephone: processedLead.telephone || null,
+        phone: processedLead.telephone || null,
+        message: [
+          `Accord courtier : ${processedLead.accepteContact ? "OUI" : "non"}`,
+          processedLead.duree && `Au Canada : ${processedLead.duree}`,
+          processedLead.credit && `Crédit : ${processedLead.credit}`,
+          processedLead.apport && `Mise de fonds : ${processedLead.apport}`,
+          processedLead.revenu && `Revenu : ${processedLead.revenu} $`,
+        ].filter(Boolean).join(" · "),
         province: processedLead.province || null,
         statut: processedLead.statut || null,
         score: processedLead.score,
@@ -128,15 +141,39 @@ export async function POST(request: NextRequest) {
     await sendNotificationEmail({
       to: CONTACT_EMAIL,
       subject: `Nouveau lead ${quality} (score ${score}) — ${fullName}`,
-      html: `<p><strong>${fullName}</strong> — ${processedLead.email} — ${processedLead.telephone}</p>
+      html: `<p><strong>${fullName}</strong> — ${processedLead.email}${processedLead.telephone ? ` — ${processedLead.telephone}` : ""}</p>
              <p>Statut : ${processedLead.statut || "?"} · Province : ${processedLead.province || "?"}</p>
-             <p>Qualité : <strong>${quality}</strong> · Score : ${score}</p>`,
+             <p>Qualité : <strong>${quality}</strong> · Score : ${score} · Accord courtier : <strong>${processedLead.accepteContact ? "OUI" : "non"}</strong></p>`,
       replyTo: processedLead.email,
     });
     await upsertBrevoContact({
       email: processedLead.email,
-      attributes: { FIRSTNAME: processedLead.prenom, LASTNAME: processedLead.nom, SOURCE: "wizard" },
+      attributes: { FIRSTNAME: processedLead.prenom, LASTNAME: processedLead.nom, SOURCE: variantSource(lead.wizardVariant) },
       listIds: LEADS_LIST_ID ? [LEADS_LIST_ID] : undefined,
+    });
+
+    // Diagnostic immédiat par e-mail : celui qui remplit le questionnaire
+    // reçoit toujours quelque chose d'utile (principe repris de LCF).
+    await sendBrevoEmail({
+      to: [{ email: processedLead.email, name: fullName }],
+      subject: `${processedLead.prenom}, votre diagnostic hypothécaire et les guides à lire`,
+      htmlContent: wrapHtml(
+        await renderEmailBody(
+          diagnosticMarkdown({
+            prenom: processedLead.prenom,
+            statut: processedLead.statut,
+            duree: processedLead.duree,
+            credit: processedLead.credit,
+            apport: processedLead.apport,
+            province: processedLead.province,
+            revenu: processedLead.revenu,
+            accordCourtier: processedLead.accepteContact,
+          })
+        ),
+        SITE_URL
+      ),
+      replyTo: { email: CONTACT_EMAIL },
+      tags: ["diagnostic-wizard"],
     });
 
     // TODO: Nesto API Integration
@@ -155,4 +192,8 @@ export async function POST(request: NextRequest) {
       { status: 500 }
     );
   }
+}
+
+function variantSource(v: unknown): string {
+  return typeof v === "string" && /^[a-z-]{2,40}$/.test(v) ? `wizard-${v}` : "wizard";
 }

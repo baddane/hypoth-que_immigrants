@@ -6,7 +6,7 @@ import { trackLead } from "@/lib/track";
 
 const PDF_PATH = "/ressources/checklist-documents-hypotheque-immigrant.pdf";
 
-export default function LeadMagnetForm() {
+export default function LeadMagnetForm({ source = "lead-magnet" }: { source?: string } = {}) {
   const [name, setName] = useState("");
   const [email, setEmail] = useState("");
   const [status, setStatus] = useState<"idle" | "loading" | "done" | "error">("idle");
@@ -20,7 +20,7 @@ export default function LeadMagnetForm() {
       const res = await fetch("/api/lead-magnet", {
         method: "POST",
         headers: { "Content-Type": "application/json" },
-        body: JSON.stringify({ name, email, ...getAttribution() }),
+        body: JSON.stringify({ name, email, source, ...getAttribution() }),
       });
       const data = await res.json();
       if (!res.ok) {
@@ -28,7 +28,7 @@ export default function LeadMagnetForm() {
         setStatus("error");
         return;
       }
-      trackLead("lead-magnet");
+      trackLead(source);
       setStatus("done");
       // Déclenche le téléchargement du PDF.
       const link = document.createElement("a");

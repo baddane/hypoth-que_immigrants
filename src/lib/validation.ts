@@ -41,8 +41,8 @@ export function validateLeadForm(data: {
   if (!data.nom.trim()) errors.nom = "Requis";
   if (!data.email.trim()) errors.email = "Requis";
   else if (!isValidEmail(data.email)) errors.email = "Email invalide";
-  if (!data.telephone.trim()) errors.telephone = "Requis";
-  else if (!isValidPhone(data.telephone))
+  // Téléphone facultatif : tout le suivi se fait par e-mail.
+  if (data.telephone.trim() && !isValidPhone(data.telephone))
     errors.telephone = "Numéro invalide (min 10 chiffres)";
   return errors;
 }

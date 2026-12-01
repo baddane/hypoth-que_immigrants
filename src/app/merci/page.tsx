@@ -22,12 +22,12 @@ function MerciContent() {
             C&apos;est fait{prenom ? `, ${prenom}` : ""} !
           </h1>
           <p className="text-gray-500 mb-6 max-w-md mx-auto">
-            Nous avons reçu vos informations. Nos courtiers spécialisés vous contacteront très bientôt avec des offres personnalisées.
+            Nous avons reçu vos réponses. Votre diagnostic part par e-mail : les programmes et les guides qui correspondent à votre statut et à votre province.
           </p>
 
           <div className="bg-cream rounded-xl p-6 inline-block">
-            <p className="text-sm font-medium mb-1">Vérifiez votre email et votre téléphone</p>
-            <p className="text-xs text-gray-400">Un courtier vous contactera dans les 24 prochaines heures.</p>
+            <p className="text-sm font-medium mb-1">Vérifiez votre boîte e-mail</p>
+            <p className="text-xs text-gray-400">Pensez à regarder dans les courriers indésirables si rien n&apos;arrive d&apos;ici quelques minutes.</p>
           </div>
         </div>
 
@@ -39,20 +39,20 @@ function MerciContent() {
               {
                 status: "done",
                 time: "Maintenant",
-                title: "Vérification de votre profil",
-                desc: "Nous analysons vos réponses et identifions les meilleures options.",
+                title: "Diagnostic envoyé par e-mail",
+                desc: "Programmes adaptés à votre statut, guides à lire, documents à préparer.",
               },
               {
                 status: "pending",
-                time: "Dans 24h",
-                title: "Contact des courtiers",
-                desc: "2-3 courtiers spécialisés vous appelleront avec des offres personnalisées.",
+                time: "Si vous l'avez accepté",
+                title: "Un courtier partenaire vous écrit",
+                desc: "Un seul, par e-mail, s'il peut prendre votre dossier. Sans votre accord, rien n'est transmis.",
               },
               {
                 status: "pending",
-                time: "Dans 48h",
-                title: "Vous aurez 2-3 offres",
-                desc: "Comparez les offres et choisissez celle qui vous convient le mieux.",
+                time: "Ensuite",
+                title: "Préparez votre préapprobation",
+                desc: "Réunissez les pièces de la checklist : c'est ce qui accélère le plus un dossier.",
               },
             ].map((item, i) => (
               <div key={i} className="flex items-start gap-4">
@@ -111,8 +111,8 @@ function MerciContent() {
                 </svg>
               </div>
               <div>
-                <h3 className="text-sm font-medium group-hover:text-gold transition">Les Erreurs À Éviter</h3>
-                <p className="text-xs text-gray-400">Guide complet pour maximiser vos chances</p>
+                <h3 className="text-sm font-medium group-hover:text-gold transition">Hypothèque avec permis de travail</h3>
+                <p className="text-xs text-gray-400">Mise de fonds, programmes, banques : le guide pilier</p>
               </div>
             </Link>
           </div>

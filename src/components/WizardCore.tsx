@@ -31,8 +31,7 @@ export default function WizardCore({
     nom: "",
     email: "",
     telephone: "",
-    meilleurMoment: "Cette semaine",
-    accepteContact: true,
+    accepteContact: false,
   });
   const [submitting, setSubmitting] = useState(false);
   const [formErrors, setFormErrors] = useState<Record<string, string>>({});
@@ -66,7 +65,7 @@ export default function WizardCore({
       credit: answers.credit || "",
       revenu: Number(answers.revenu) || 80000,
       apport: answers.apport || "",
-      meilleurMoment: formData.meilleurMoment,
+      meilleurMoment: "Cette semaine",
     });
 
     try {
@@ -214,7 +213,9 @@ export default function WizardCore({
             </div>
 
             <div>
-              <label htmlFor="telephone" className="block text-sm font-medium text-ink mb-1.5">Téléphone *</label>
+              <label htmlFor="telephone" className="block text-sm font-medium text-ink mb-1.5">
+                Téléphone <span className="font-normal text-grey">(facultatif)</span>
+              </label>
               <input
                 id="telephone"
                 type="tel"
@@ -228,21 +229,6 @@ export default function WizardCore({
               {formErrors.telephone && <p className="text-xs text-red mt-1">{formErrors.telephone}</p>}
             </div>
 
-            <div>
-              <label htmlFor="meilleurMoment" className="block text-sm font-medium text-ink mb-1.5">Meilleur moment pour vous contacter</label>
-              <select
-                id="meilleurMoment"
-                value={formData.meilleurMoment}
-                onChange={(e) => setFormData({ ...formData, meilleurMoment: e.target.value })}
-                className="w-full rounded-xl border border-sand px-4 py-3.5 text-base bg-white outline-none transition focus:border-gold focus:ring-2 focus:ring-gold/25"
-              >
-                <option>Aujourd&apos;hui</option>
-                <option>Demain</option>
-                <option>Cette semaine</option>
-                <option>Pas de rush</option>
-              </select>
-            </div>
-
             <label className="flex items-start gap-3">
               <input
                 type="checkbox"
@@ -251,7 +237,7 @@ export default function WizardCore({
                 className="mt-0.5 w-5 h-5 accent-gold shrink-0"
               />
               <span className="text-xs sm:text-sm text-grey leading-relaxed">
-                J&apos;accepte d&apos;être contacté par les courtiers et banques partenaires de guide-hypotheque.ca pour recevoir des offres hypothécaires.
+                Si un courtier hypothécaire partenaire peut étudier mon dossier, j&apos;accepte que guide-hypotheque.ca lui transmette mes réponses (un seul courtier, qui m&apos;écrira par e-mail). Sans cette case, mes réponses ne sont transmises à personne.
               </span>
             </label>
 
@@ -266,7 +252,7 @@ export default function WizardCore({
           </div>
 
           {reassurance([
-            "Aucune donnée ne sera partagée sans votre consentement",
+            "Diagnostic envoyé par e-mail, gratuitement",
             "Entièrement confidentiel et sécurisé",
             "Vous pouvez vous désinscrire à tout moment",
           ])}

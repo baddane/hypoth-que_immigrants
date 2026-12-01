@@ -22,13 +22,13 @@ export default function AboutPage() {
             manquent d&apos;un accompagnement personnalisé pour obtenir leur hypothèque.
           </p>
           <p>
-            Notre mission est de connecter chaque immigrant avec les meilleurs courtiers et banques
-            spécialisés, gratuitement. Notre wizard analyse votre profil en 5 minutes et vous met
-            en relation avec des experts qui comprennent votre situation unique.
+            Notre mission : expliquer, en français et sources officielles à l&apos;appui, comment un
+            nouvel arrivant obtient une hypothèque au Canada. Nos guides et nos calculateurs sont
+            gratuits, et le questionnaire vous envoie par e-mail les programmes adaptés à votre statut.
           </p>
           <p>
-            Plus de 5 000 immigrants ont déjà utilisé notre service pour obtenir leur préapprobation
-            hypothécaire et devenir propriétaires au Canada.
+            Si vous le demandez, nous transmettons votre dossier à un courtier partenaire, qui vous
+            écrit par e-mail. Sans votre accord, vos réponses ne sont transmises à personne.
           </p>
         </div>
 
@@ -36,7 +36,7 @@ export default function AboutPage() {
           {[
             {
               title: "Gratuit à 100%",
-              desc: "Notre service est entièrement gratuit pour vous. Nous sommes rémunérés par nos partenaires bancaires.",
+              desc: "Notre service est entièrement gratuit pour vous. Si vous acceptez une mise en relation, c'est le courtier partenaire qui nous rémunère.",
             },
             {
               title: "Courtiers Spécialisés",
