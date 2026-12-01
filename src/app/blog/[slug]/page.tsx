@@ -4,6 +4,7 @@ import { blogContentMap } from "@/data/blogContent";
 import { notFound } from "next/navigation";
 import type { Metadata } from "next";
 import { SITE_URL, SITE_NAME } from "@/lib/constants";
+import ChecklistCapture from "@/components/ChecklistCapture";
 
 type Props = {
   params: Promise<{ slug: string }>;
@@ -113,13 +114,15 @@ export default async function BlogPostPage({ params }: Props) {
           </div>
         </article>
 
+        <ChecklistCapture source="capture-article" />
+
         {/* CTA final */}
         <div className="bg-ink text-cream rounded-3xl p-10 text-center my-12 border border-gold/20">
           <h2 className="text-2xl md:text-3xl mb-4 text-cream">
             Recevez vos <span className="italic text-gold">options hypothécaires</span>
           </h2>
           <p className="text-cream/70 text-base mb-6 max-w-md mx-auto">
-            Notre wizard gratuit analyse votre profil en 5 minutes et vous connecte avec les meilleurs courtiers spécialisés en hypothèques pour immigrants.
+            Répondez à 6 questions : vous recevez par e-mail les programmes et les guides qui correspondent à votre statut et à votre province.
           </p>
           <Link
             href={wizardHref}

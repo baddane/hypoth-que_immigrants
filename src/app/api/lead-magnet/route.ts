@@ -2,7 +2,11 @@ import { NextRequest, NextResponse } from "next/server";
 import { isValidEmail } from "@/lib/validation";
 import { isRateLimited } from "@/lib/rateLimit";
 import { supabase, isSupabaseConfigured } from "@/lib/supabase";
-import { upsertBrevoContact } from "@/lib/email";
+import { sendBrevoEmail, upsertBrevoContact } from "@/lib/email";
+import { renderEmailBody, wrapHtml } from "@/lib/email-render";
+import { bienvenueChecklistMarkdown } from "@/lib/diagnostic";
+import { SITE_URL } from "@/lib/constants";
+import { CONTACT_EMAIL } from "@/lib/mail";
 import { pickAttribution } from "@/lib/attribution";
 
 const PDF_PATH = "/ressources/checklist-documents-hypotheque-immigrant.pdf";
@@ -33,13 +37,18 @@ export async function POST(request: NextRequest) {
     const email = data.email.trim().toLowerCase();
     const name = typeof data.name === "string" ? data.name.trim() || null : null;
     const attribution = pickAttribution(data);
+    // Provenance du formulaire (ex. « capture-article », « capture-outil »).
+    const source =
+      typeof data.source === "string" && /^[a-z0-9-]{2,40}$/.test(data.source)
+        ? data.source
+        : "lead-magnet";
 
     // Double-write best-effort : persistance Supabase (source 'lead-magnet').
     if (isSupabaseConfigured) {
       const { error } = await supabase.from("gh_leads").insert({
         name,
         email,
-        source: "lead-magnet",
+        source,
         ...attribution,
       });
       if (error) {
@@ -50,8 +59,20 @@ export async function POST(request: NextRequest) {
     // Nurturing Brevo (best-effort, gated).
     await upsertBrevoContact({
       email,
-      attributes: { SOURCE: "lead-magnet" },
+      attributes: { SOURCE: source, ...(name ? { FIRSTNAME: name } : {}) },
       listIds: LEADS_LIST_ID ? [LEADS_LIST_ID] : undefined,
+    });
+
+    // E-mail de bienvenue : le PDF reste retrouvable, et 4 guides pour démarrer.
+    await sendBrevoEmail({
+      to: [{ email, ...(name ? { name } : {}) }],
+      subject: "Votre checklist des documents hypothécaires (PDF)",
+      htmlContent: wrapHtml(
+        await renderEmailBody(bienvenueChecklistMarkdown(name, `${SITE_URL}${PDF_PATH}`)),
+        SITE_URL
+      ),
+      replyTo: { email: CONTACT_EMAIL },
+      tags: ["bienvenue-checklist"],
     });
 
     return NextResponse.json({ success: true, file: PDF_PATH });

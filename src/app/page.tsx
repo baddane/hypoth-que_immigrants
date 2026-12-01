@@ -2,31 +2,10 @@ import Link from "next/link";
 import { SITE_URL, SITE_NAME } from "@/lib/constants";
 
 const trustSignals = [
-  { text: "5 000+ immigrants approuvés", icon: "check" },
-  { text: "Complètement gratuit", icon: "check" },
-  { text: "5 minutes seulement", icon: "check" },
-  { text: "Aucune carte de crédit requise", icon: "check" },
-];
-
-const testimonials = [
-  {
-    name: "Ahmad K.",
-    role: "Immigrant depuis 2 ans",
-    text: "J'ai obtenu mon hypothèque en 3 semaines ! Le wizard m'a connecté avec le bon courtier et tout s'est fait naturellement.",
-    stars: 5,
-  },
-  {
-    name: "Maria S.",
-    role: "Travailleur Temporaire",
-    text: "Process super facile, j'ai pensé que ça prendrait plus longtemps. En 5 minutes j'avais mes options et un courtier m'a appelé le lendemain.",
-    stars: 5,
-  },
-  {
-    name: "Jean-Pierre M.",
-    role: "Résident Permanent",
-    text: "Grâce à guide-hypotheque.ca, j'ai trouvé un taux incroyable. Le courtier connaissait parfaitement la situation des immigrants.",
-    stars: 5,
-  },
+  { text: "60+ guides gratuits", icon: "check" },
+  { text: "Sources officielles citées", icon: "check" },
+  { text: "Diagnostic en 5 minutes", icon: "check" },
+  { text: "Tout se fait par e-mail", icon: "check" },
 ];
 
 const steps = [
@@ -37,13 +16,13 @@ const steps = [
   },
   {
     num: "02",
-    title: "Découvrez vos options",
-    desc: "Nous analysons votre profil et identifions les meilleures offres.",
+    title: "Recevez votre diagnostic",
+    desc: "Par e-mail : les programmes et les guides adaptés à votre statut et à votre province.",
   },
   {
     num: "03",
-    title: "Recevez des offres",
-    desc: "2-3 courtiers spécialisés vous contactent dans les 24h.",
+    title: "Un courtier, si vous le souhaitez",
+    desc: "Avec votre accord seulement, un courtier partenaire vous écrit par e-mail.",
   },
   {
     num: "04",
@@ -55,15 +34,15 @@ const steps = [
 const miniFaq = [
   {
     q: "C'est vraiment gratuit ?",
-    a: "Oui, 100% gratuit. Nous sommes rémunérés par nos partenaires bancaires.",
+    a: "Oui, 100% gratuit. Si vous acceptez une mise en relation, c'est le courtier partenaire qui nous rémunère, jamais vous.",
   },
   {
     q: "Combien de temps ça prend ?",
-    a: "5 minutes pour le wizard. Vous recevez des offres dans les 24-48h.",
+    a: "5 minutes pour le questionnaire. Le diagnostic arrive par e-mail dans la foulée.",
   },
   {
     q: "Serai-je approuvé ?",
-    a: "Chaque situation est unique, mais la grande majorité reçoit au moins une offre.",
+    a: "Seul un prêteur peut le confirmer. Le diagnostic vous indique les programmes qui correspondent à votre statut et ce qu'il vous reste à préparer.",
   },
 ];
 
@@ -123,32 +102,6 @@ export default function Home() {
             {["RBC", "TD", "CIBC", "BMO", "Scotiabank", "Nesto"].map((bank) => (
               <div key={bank} className="bg-white px-6 py-3 rounded-xl font-bold text-grey text-lg hover:text-gold transition border border-sand">
                 {bank}
-              </div>
-            ))}
-          </div>
-        </div>
-      </section>
-
-      {/* TESTIMONIALS */}
-      <section className="py-20 bg-paper">
-        <div className="max-w-[1240px] mx-auto px-6">
-          <p className="eyebrow mb-4 block text-center">Témoignages</p>
-          <h2 className="text-3xl md:text-4xl text-center mb-12 text-ink">
-            Ce qu&apos;ils <span className="italic text-gold">disent</span>
-          </h2>
-          <div className="grid md:grid-cols-3 gap-6">
-            {testimonials.map((t) => (
-              <div key={t.name} className="bg-cream rounded-2xl p-8 border border-sand">
-                <div className="flex gap-0.5 text-gold mb-4">
-                  {Array.from({ length: t.stars }, (_, i) => (
-                    <span key={i}>&#9733;</span>
-                  ))}
-                </div>
-                <p className="text-gray-600 text-base leading-relaxed mb-6">&ldquo;{t.text}&rdquo;</p>
-                <div>
-                  <p className="font-semibold text-base text-midnight">{t.name}</p>
-                  <p className="text-sm text-gray-400">{t.role}</p>
-                </div>
               </div>
             ))}
           </div>

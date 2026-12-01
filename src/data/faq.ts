@@ -5,15 +5,15 @@
 export const faqItems = [
   {
     question: "C'est vraiment gratuit ?",
-    answer: "Oui, notre service est 100% gratuit pour vous. Nous sommes rémunérés par nos partenaires bancaires et courtiers hypothécaires lorsqu'ils vous offrent un service. Vous ne payez absolument rien pour utiliser notre wizard et recevoir des recommandations personnalisées.",
+    answer: "Oui, notre service est 100% gratuit pour vous. Si vous acceptez d'être mis en relation, c'est le courtier partenaire qui nous rémunère. Vous ne payez rien pour utiliser nos guides, nos calculateurs et le questionnaire.",
   },
   {
     question: "Combien de temps ça prend ?",
-    answer: "Le wizard prend environ 5 minutes à compléter. Ensuite, nos courtiers partenaires vous contacteront dans les 24 heures suivant votre soumission. Vous pourriez avoir 2-3 offres hypothécaires en main dans les 48 à 72 heures.",
+    answer: "Le questionnaire prend environ 5 minutes. Votre diagnostic arrive ensuite par e-mail : programmes adaptés à votre statut, guides à lire et documents à préparer. Si vous avez accepté la mise en relation et qu'un courtier partenaire peut prendre votre dossier, il vous écrit par e-mail.",
   },
   {
     question: "Serai-je approuvé pour une hypothèque ?",
-    answer: "Chaque situation est unique. Le programme SCHL Nouveaux Arrivants est spécifiquement conçu pour les immigrants récents (5 ans et moins). Même sans historique de crédit canadien, la SCHL accepte des preuves alternatives de solvabilité (loyer payé sur 12 mois, factures régulières). La grande majorité de nos utilisateurs reçoivent au moins une offre.",
+    answer: "Chaque situation est unique. Le programme SCHL Nouveaux Arrivants est spécifiquement conçu pour les immigrants récents (5 ans et moins). Même sans historique de crédit canadien, la SCHL accepte des preuves alternatives de solvabilité (loyer payé sur 12 mois, factures régulières). Seul un prêteur peut confirmer votre admissibilité.",
   },
   {
     question: "Puis-je obtenir une hypothèque en tant que travailleur temporaire ?",
