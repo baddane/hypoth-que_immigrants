@@ -19,6 +19,98 @@ const WizardCta = ({ variant = "light" }: { variant?: "light" | "dark" }) => (
 );
 
 export const blogContentMap: Record<string, React.ReactNode> = {
+  "hypotheque-professionnel-reglemente-medecin-infirmiere-ingenieur-immigrant": (
+    <>
+      <p>
+        Vous &ecirc;tes m&eacute;decin, infirmi&egrave;re, pharmacien, dentiste ou ing&eacute;nieur form&eacute; &agrave; l&rsquo;&eacute;tranger&nbsp;? Votre potentiel de revenu au Canada est &eacute;lev&eacute;, mais les premiers mois ressemblent souvent &agrave; un parcours d&rsquo;obstacles&nbsp;: reconnaissance du dipl&ocirc;me, examens de l&rsquo;ordre professionnel, stage ou pratique supervis&eacute;e, premier emploi &agrave; salaire r&eacute;duit. Pour un pr&ecirc;teur, ce qui compte n&rsquo;est pas votre titre, mais <strong>la stabilit&eacute; et la v&eacute;rifiabilit&eacute; de votre revenu aujourd&rsquo;hui</strong>. Bonne nouvelle&nbsp;: plusieurs banques ont des programmes pens&eacute;s pour les professions r&eacute;glement&eacute;es. Voici comment en tirer parti.
+      </p>
+
+      <h2>Ce que les pr&ecirc;teurs entendent par &laquo;&nbsp;professionnel&nbsp;&raquo;</h2>
+      <p>
+        Les grandes banques canadiennes (et certaines caisses) offrent des <strong>programmes pour professionnels</strong> destin&eacute;s aux membres de professions encadr&eacute;es par un ordre ou un coll&egrave;ge&nbsp;: m&eacute;decins, dentistes, pharmaciens, optom&eacute;tristes, v&eacute;t&eacute;rinaires, avocats, comptables professionnels agr&eacute;&eacute;s, et souvent ing&eacute;nieurs, architectes ou infirmi&egrave;res praticiennes. La liste exacte varie d&rsquo;un pr&ecirc;teur &agrave; l&rsquo;autre. Les avantages possibles&nbsp;:
+      </p>
+      <ul>
+        <li><strong>Revenu futur pris en compte</strong>&nbsp;: un contrat de travail sign&eacute; ou une lettre d&rsquo;offre peut suffire, m&ecirc;me si l&rsquo;emploi commence dans quelques semaines.</li>
+        <li><strong>Exigence d&rsquo;anciennet&eacute; assouplie</strong>&nbsp;: pas toujours besoin des deux ans d&rsquo;historique demand&eacute;s aux autres salari&eacute;s.</li>
+        <li><strong>Marges de cr&eacute;dit professionnelles</strong> &agrave; taux r&eacute;duit, utiles pour l&rsquo;installation ou l&rsquo;achat d&rsquo;une clinique (attention toutefois &agrave; leur effet sur votre ratio ATD).</li>
+        <li><strong>Remises en argent ou rabais de taux</strong> dans certains cas.</li>
+      </ul>
+      <p>
+        Ces programmes ne contournent pas les r&egrave;gles f&eacute;d&eacute;rales&nbsp;: vous devez toujours r&eacute;ussir le <InternalLink slug="stress-test-hypothecaire-canada-immigrant-guide">test de r&eacute;sistance</InternalLink> et respecter les ratios ABD/ATD. Avec moins de 20&nbsp;% de mise de fonds, le pr&ecirc;t doit &ecirc;tre assur&eacute; par la SCHL, Sagen ou Canada Guaranty, selon leurs propres crit&egrave;res.
+      </p>
+
+      <h2>Le permis d&rsquo;exercice&nbsp;: votre document le plus important</h2>
+      <p>
+        Pour un professionnel form&eacute; &agrave; l&rsquo;&eacute;tranger, le statut aupr&egrave;s de l&rsquo;ordre professionnel provincial change tout. Le pr&ecirc;teur voudra savoir si vous pouvez <strong>exercer et facturer</strong> l&eacute;galement dans la province o&ugrave; vous achetez.
+      </p>
+      <table>
+        <thead>
+          <tr>
+            <th>Situation</th>
+            <th>Lecture du pr&ecirc;teur</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr><td><strong>Permis complet / inscription au tableau</strong></td><td>Dossier le plus solide&nbsp;: acc&egrave;s aux programmes professionnels si le revenu est document&eacute;.</td></tr>
+          <tr><td><strong>Permis restrictif, temporaire ou conditionnel</strong> (pratique supervis&eacute;e, permis restrictif au Qu&eacute;bec, etc.)</td><td>Souvent accept&eacute; si l&rsquo;emploi est permanent et le contrat clair&nbsp;; le pr&ecirc;teur v&eacute;rifiera la date d&rsquo;expiration et les conditions.</td></tr>
+          <tr><td><strong>En cours d&rsquo;&eacute;valuation, examens &agrave; passer</strong></td><td>Le revenu futur n&rsquo;est g&eacute;n&eacute;ralement pas retenu. Seul votre emploi actuel (m&ecirc;me hors profession) compte.</td></tr>
+          <tr><td><strong>Stage, r&eacute;sidence m&eacute;dicale ou programme d&rsquo;int&eacute;gration</strong></td><td>Certains programmes pour m&eacute;decins r&eacute;sidents existent&nbsp;; ailleurs, seul le salaire de stage est retenu.</td></tr>
+        </tbody>
+      </table>
+      <p>
+        Au Qu&eacute;bec, par exemple, le <a href="https://www.cmq.org" target="_blank" rel="noopener noreferrer">Coll&egrave;ge des m&eacute;decins du Qu&eacute;bec</a>, l&rsquo;<a href="https://www.oiiq.org" target="_blank" rel="noopener noreferrer">OIIQ</a> (infirmi&egrave;res) et l&rsquo;<a href="https://www.oiq.qc.ca" target="_blank" rel="noopener noreferrer">Ordre des ing&eacute;nieurs du Qu&eacute;bec</a> d&eacute;livrent des permis dont les conditions figurent sur leur registre public. Joignez une <strong>attestation d&rsquo;inscription</strong> r&eacute;cente &agrave; votre dossier hypoth&eacute;caire&nbsp;: c&rsquo;est la premi&egrave;re chose qu&rsquo;un analyste v&eacute;rifie.
+      </p>
+
+      <WizardCta />
+
+      <h2>Revenu&nbsp;: salari&eacute;, contractuel ou incorpor&eacute;&nbsp;?</h2>
+      <p>
+        Le mode de r&eacute;mun&eacute;ration compte autant que le montant. Trois cas fr&eacute;quents chez les professionnels immigrants&nbsp;:
+      </p>
+      <ul>
+        <li><strong>Salari&eacute; (h&ocirc;pital, CISSS, firme d&rsquo;ing&eacute;nierie)</strong>&nbsp;: le cas le plus simple. Lettre d&rsquo;emploi, talons de paie et fin de la p&eacute;riode de probation id&eacute;alement. Les infirmi&egrave;res avec un poste permanent &agrave; temps plein ont g&eacute;n&eacute;ralement un dossier tr&egrave;s bien per&ccedil;u.</li>
+        <li><strong>Paiement &agrave; l&rsquo;acte ou contrat de services</strong> (m&eacute;decins, consultants)&nbsp;: plusieurs programmes acceptent un contrat avec la r&eacute;gie ou l&rsquo;&eacute;tablissement, mais d&rsquo;autres pr&ecirc;teurs exigent l&rsquo;historique fiscal normalement demand&eacute; aux <InternalLink slug="hypotheque-travailleur-autonome-freelance">travailleurs autonomes</InternalLink>.</li>
+        <li><strong>Soci&eacute;t&eacute; professionnelle incorpor&eacute;e</strong>&nbsp;: votre revenu personnel (salaire et dividendes) peut &ecirc;tre bas pour des raisons fiscales. Certains pr&ecirc;teurs ajoutent les b&eacute;n&eacute;fices non r&eacute;partis&nbsp;; pr&eacute;voyez les &eacute;tats financiers de la soci&eacute;t&eacute;.</li>
+      </ul>
+      <p>
+        Votre revenu gagn&eacute; &agrave; l&rsquo;&eacute;tranger n&rsquo;est habituellement pas retenu pour qualifier un pr&ecirc;t canadien, mais il peut expliquer l&rsquo;origine de votre &eacute;pargne. Voir notre guide sur le <InternalLink slug="hypotheque-revenu-etranger-convert">revenu &eacute;tranger</InternalLink>.
+      </p>
+
+      <h2>Statut d&rsquo;immigration et cr&eacute;dit&nbsp;: les r&egrave;gles g&eacute;n&eacute;rales s&rsquo;appliquent</h2>
+      <p>
+        &Ecirc;tre professionnel ne dispense pas des exigences li&eacute;es au statut&nbsp;:
+      </p>
+      <ul>
+        <li><strong>R&eacute;sident permanent</strong>&nbsp;: acc&egrave;s le plus large, y compris aux programmes pour <InternalLink slug="programme-schl-nouveaux-arrivants-guide-complet">nouveaux arrivants</InternalLink> si vous &ecirc;tes au pays depuis peu.</li>
+        <li><strong>Permis de travail</strong> (y compris m&eacute;decins et infirmi&egrave;res recrut&eacute;s &agrave; l&rsquo;international)&nbsp;: possible avec 5 &agrave; 10&nbsp;% de mise de fonds selon le pr&ecirc;teur et l&rsquo;assureur, &agrave; condition de respecter les exemptions de la <InternalLink slug="interdiction-achat-non-canadien-exemptions-2027">loi sur l&rsquo;interdiction d&rsquo;achat par des non-Canadiens</InternalLink>. Voir le guide <InternalLink slug="hypotheque-permis-travail-ouvert">permis de travail</InternalLink>.</li>
+        <li><strong>Cr&eacute;dit</strong>&nbsp;: un historique canadien mince est fr&eacute;quent. Ouvrez une carte de cr&eacute;dit d&egrave;s l&rsquo;arriv&eacute;e et &eacute;vitez d&rsquo;encha&icirc;ner les demandes. Le guide <InternalLink slug="construire-credit-canadien-6-mois-immigrant">construire son cr&eacute;dit en 6 mois</InternalLink> d&eacute;taille la m&eacute;thode.</li>
+      </ul>
+
+      <WizardCta variant="dark" />
+
+      <h2>Les erreurs &agrave; &eacute;viter</h2>
+      <ul>
+        <li><strong>Acheter trop t&ocirc;t, avec un revenu de transition</strong>&nbsp;: attendez d&rsquo;avoir le permis et le contrat d&eacute;finitif si possible, plut&ocirc;t que de vous qualifier sur un salaire de pr&eacute;pos&eacute; ou de technicien.</li>
+        <li><strong>S&rsquo;endetter pour l&rsquo;installation</strong>&nbsp;: une voiture neuve ou une grosse marge professionnelle avant l&rsquo;achat peut faire &eacute;chouer le ratio ATD.</li>
+        <li><strong>Accepter la premi&egrave;re offre &laquo;&nbsp;professionnelle&nbsp;&raquo;</strong>&nbsp;: les conditions varient beaucoup. Un <InternalLink slug="courtier-hypothecaire-vs-banque-immigrant">courtier hypoth&eacute;caire</InternalLink> peut comparer plusieurs programmes.</li>
+        <li><strong>Ignorer la mobilit&eacute;</strong>&nbsp;: un permis restrictif li&eacute; &agrave; un &eacute;tablissement ou une r&eacute;gion peut vous obliger &agrave; rester sur place. Choisissez un pr&ecirc;t <InternalLink slug="penalite-remboursement-anticipe-hypotheque-ird-immigrant">transf&eacute;rable</InternalLink> si un d&eacute;m&eacute;nagement est probable.</li>
+      </ul>
+
+      <h2>&Agrave; retenir</h2>
+      <ul>
+        <li>Les programmes professionnels reconnaissent un revenu futur, mais seulement si votre <strong>permis d&rsquo;exercice</strong> et votre <strong>contrat</strong> sont en r&egrave;gle.</li>
+        <li>Pr&eacute;parez&nbsp;: attestation de l&rsquo;ordre, contrat ou lettre d&rsquo;offre, talons de paie, preuve de mise de fonds et de son origine.</li>
+        <li>Les r&egrave;gles du test de r&eacute;sistance, de l&rsquo;assurance hypoth&eacute;caire et de votre statut d&rsquo;immigration s&rsquo;appliquent toujours.</li>
+        <li>Obtenez une <InternalLink slug="preapprobation-hypotheque-immigrant">pr&eacute;approbation</InternalLink> d&egrave;s que votre permis est d&eacute;livr&eacute; pour conna&icirc;tre votre budget r&eacute;el.</li>
+      </ul>
+      <p>
+        Sources officielles&nbsp;: <a href="https://www.cmhc-schl.gc.ca/consommateurs/acheter-une-maison" target="_blank" rel="noopener noreferrer">SCHL &ndash; Acheter une maison</a>, <a href="https://www.canada.ca/fr/immigration-refugies-citoyennete/services/travailler-canada/professions-reglementees.html" target="_blank" rel="noopener noreferrer">IRCC &ndash; Professions r&eacute;glement&eacute;es au Canada</a> et <a href="https://www.canada.ca/fr/agence-consommation-matiere-financiere/services/hypotheques.html" target="_blank" rel="noopener noreferrer">ACFC &ndash; Hypoth&egrave;ques</a>.
+      </p>
+
+      <WizardCta variant="dark" />
+    </>
+  ),
+
   "acheter-maison-neuve-sur-plan-preconstruction-immigrant": (
     <>
       <p>

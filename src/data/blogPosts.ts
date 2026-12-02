@@ -1,5 +1,5 @@
 // ============================================
-// BLOG POSTS METADATA — 63 articles
+// BLOG POSTS METADATA — 64 articles
 // Data-driven: each post has metadata + markdown-like content sections
 // ============================================
 
@@ -701,6 +701,17 @@ export const blogPosts: BlogPost[] = [
     readTime: "10 min",
     wizardVariant: undefined,
     relatedSlugs: ["rabais-tps-premier-acheteur-maison-neuve-2026-immigrant", "offre-achat-conditions-inspection-preachat-immigrant", "premier-chez-soi-schl-amortissement-30-ans-guide", "frais-caches-achat-maison-immigrant-checklist"],
+  },
+  // ====== ARTICLE #64 — PROFESSIONNELS RÉGLEMENTÉS ======
+  {
+    slug: "hypotheque-professionnel-reglemente-medecin-infirmiere-ingenieur-immigrant",
+    title: "Hypothèque pour Professionnel Réglementé Immigrant : Médecin, Infirmière, Ingénieur",
+    subtitle: "Programmes professionnels des banques, permis restrictif ou conditionnel, revenu de résidence ou de stage : comment faire reconnaître votre potentiel de revenu par un prêteur.",
+    description: "Guide hypothécaire pour les professionnels formés à l'étranger au Canada : programmes pour médecins, dentistes, pharmaciens, infirmières et ingénieurs, impact du permis d'exercice (ordre professionnel), revenu en période de probation, de stage ou de pratique supervisée, et préparation du dossier.",
+    category: "Situation Spéciale",
+    readTime: "10 min",
+    wizardVariant: "professionnel-reglemente",
+    relatedSlugs: ["hypotheque-permis-travail-ouvert", "preapprobation-hypotheque-immigrant", "hypotheque-revenu-etranger-convert", "programme-schl-nouveaux-arrivants-guide-complet"],
   },
 ];
 
