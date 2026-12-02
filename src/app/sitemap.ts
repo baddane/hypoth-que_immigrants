@@ -2,6 +2,7 @@ import type { MetadataRoute } from "next";
 import { blogPosts } from "@/data/blogPosts";
 import { wizardVariants } from "@/data/wizardVariants";
 import { SITE_URL } from "@/lib/constants";
+import { blogSeo } from "@/data/blogSeo";
 
 const BASE_URL = SITE_URL;
 
@@ -13,8 +14,6 @@ export default function sitemap(): MetadataRoute.Sitemap {
     { url: `${BASE_URL}/faq`, lastModified: new Date(), changeFrequency: "monthly", priority: 0.7 },
     { url: `${BASE_URL}/about`, lastModified: new Date(), changeFrequency: "monthly", priority: 0.5 },
     { url: `${BASE_URL}/contact`, lastModified: new Date(), changeFrequency: "monthly", priority: 0.5 },
-    { url: `${BASE_URL}/mentions-legales`, lastModified: new Date(), changeFrequency: "yearly", priority: 0.3 },
-    { url: `${BASE_URL}/politique-confidentialite`, lastModified: new Date(), changeFrequency: "yearly", priority: 0.3 },
   ];
 
   const wizardPages: MetadataRoute.Sitemap = wizardVariants.map((v) => ({
@@ -26,7 +25,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
 
   const blogPages: MetadataRoute.Sitemap = blogPosts.map((post) => ({
     url: `${BASE_URL}/blog/${post.slug}`,
-    lastModified: new Date(),
+    lastModified: new Date(blogSeo[post.slug]?.updated ?? blogSeo[post.slug]?.published ?? "2026-03-22"),
     changeFrequency: "monthly" as const,
     priority: 0.7,
   }));

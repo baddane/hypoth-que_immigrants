@@ -9,7 +9,7 @@ import { SITE_URL, SITE_NAME } from "@/lib/constants";
 export const metadata: Metadata = {
   metadataBase: new URL(SITE_URL),
   title: {
-    default: "Hypothèque Immigrants Canada | Obtenir Préapprobation Gratuite | guide-hypotheque.ca",
+    default: "Hypothèque pour immigrants au Canada : guide et outils",
     template: "%s | guide-hypotheque.ca",
   },
   description:

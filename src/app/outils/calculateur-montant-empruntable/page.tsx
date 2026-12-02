@@ -2,6 +2,9 @@
 
 import Link from "next/link";
 import { useState } from "react";
+import ToolGuide from "@/components/ToolGuide";
+import { capaciteSections, capaciteFaq, SOURCES } from "@/data/toolGuides";
+
 
 function formatCurrency(n: number) {
   return n.toLocaleString("fr-CA", { style: "currency", currency: "CAD", maximumFractionDigits: 0 });
@@ -224,19 +227,16 @@ export default function CalculateurMontantEmpruntable() {
           </div>
         )}
 
-        <div className="bg-white rounded-2xl p-8 shadow-sm mb-8">
-          <h2 className="text-xl font-extrabold text-midnight mb-4">Comment est calcul&eacute; le montant empruntable ?</h2>
-          <p className="text-base text-gray-600 mb-4">
-            Les banques canadiennes utilisent deux ratios pour d&eacute;terminer votre capacit&eacute; d&rsquo;emprunt :
-          </p>
-          <ul className="list-disc pl-6 text-base text-gray-600 space-y-2 mb-4">
-            <li><strong>ABD (Amortissement Brut de la Dette)</strong> : vos frais de logement ne doivent pas d&eacute;passer 39 % de votre revenu brut</li>
-            <li><strong>ATD (Amortissement Total de la Dette)</strong> : logement + toutes vos dettes ne doivent pas d&eacute;passer 44 %</li>
-          </ul>
-          <p className="text-base text-gray-600">
-            De plus, vous devez passer le <Link href="/outils/simulateur-stress-test" className="text-gold hover:underline font-semibold">stress test</Link> au taux de qualification du BSIF (votre taux + 2 % ou 5,25 %, le plus &eacute;lev&eacute;).
-          </p>
-        </div>
+        <ToolGuide
+          sections={capaciteSections}
+          faq={capaciteFaq}
+          sources={[SOURCES.bsif]}
+          related={[
+            { label: "Préapprobation hypothécaire : étapes et documents", href: "/blog/preapprobation-hypotheque-immigrant" },
+            { label: "Puis-je me permettre une maison au Canada ?", href: "/blog/puis-je-me-permettre-maison-canada-guide-realiste" },
+            { label: "Frais d'achat d'une maison : la liste complète", href: "/blog/frais-caches-achat-maison-immigrant-checklist" },
+          ]}
+        />
 
         <div className="text-center space-x-6">
           <Link href="/outils/simulateur-stress-test" className="text-base text-gold font-semibold hover:underline">

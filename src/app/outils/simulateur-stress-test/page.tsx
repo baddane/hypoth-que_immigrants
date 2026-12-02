@@ -2,6 +2,9 @@
 
 import Link from "next/link";
 import { useState } from "react";
+import ToolGuide from "@/components/ToolGuide";
+import { stressSections, stressFaq, SOURCES } from "@/data/toolGuides";
+
 
 function formatCurrency(n: number) {
   return n.toLocaleString("fr-CA", { style: "currency", currency: "CAD", maximumFractionDigits: 0 });
@@ -251,6 +254,17 @@ export default function SimulateurStressTest() {
             </Link>.
           </p>
         </div>
+
+        <ToolGuide
+          sections={stressSections}
+          faq={stressFaq}
+          sources={[SOURCES.bsif]}
+          related={[
+            { label: "Test de résistance hypothécaire : comment le réussir", href: "/blog/stress-test-hypothecaire-canada-immigrant-guide" },
+            { label: "Calculateur de capacité d'emprunt", href: "/outils/calculateur-montant-empruntable" },
+            { label: "Taux fixe ou variable : lequel choisir", href: "/blog/hypotheque-taux-fixe-variable-immigrant" },
+          ]}
+        />
 
         <div className="text-center">
           <Link href="/outils/calculateur-prime-schl" className="text-base text-gold font-semibold hover:underline">
