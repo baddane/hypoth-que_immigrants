@@ -321,7 +321,7 @@ function LeadsTab({ leads, replies, password, onToggle, onRemove, onReplied, set
                   <a href={`mailto:${l.email}`} className="font-normal text-gold hover:underline">{l.email}</a>
                 </p>
                 <p className="text-base text-gray-500 mt-1">
-                  {l.telephone && (<><a href={`tel:${l.telephone}`} className="text-gold hover:underline">{l.telephone}</a>{" · "}</>)}
+                  {l.telephone && (<>{l.telephone}{" · "}</>)}
                   {[l.province, l.statut].filter(Boolean).join(" · ") || "—"}
                 </p>
                 <p className="text-sm text-gray-500 mt-2 flex flex-wrap gap-2">

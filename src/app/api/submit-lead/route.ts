@@ -44,6 +44,8 @@ export async function POST(request: NextRequest) {
       );
     }
 
+    // Plus de champ téléphone dans le questionnaire (règle : tout par e-mail).
+    // Un ancien client en cache peut encore en envoyer un : on le garde s'il est valide.
     const telephone = typeof lead.telephone === "string" ? lead.telephone.trim() : "";
     if (telephone && !isValidPhone(telephone)) {
       return NextResponse.json(
