@@ -212,23 +212,6 @@ export default function WizardCore({
               {formErrors.email && <p className="text-xs text-red mt-1">{formErrors.email}</p>}
             </div>
 
-            <div>
-              <label htmlFor="telephone" className="block text-sm font-medium text-ink mb-1.5">
-                Téléphone <span className="font-normal text-grey">(facultatif)</span>
-              </label>
-              <input
-                id="telephone"
-                type="tel"
-                inputMode="tel"
-                autoComplete="tel"
-                value={formData.telephone}
-                onChange={(e) => setFormData({ ...formData, telephone: e.target.value })}
-                className={inputClass(formErrors.telephone)}
-                placeholder="+1 (xxx) xxx-xxxx"
-              />
-              {formErrors.telephone && <p className="text-xs text-red mt-1">{formErrors.telephone}</p>}
-            </div>
-
             <label className="flex items-start gap-3">
               <input
                 type="checkbox"
