@@ -2,12 +2,17 @@ import type { Metadata } from "next";
 import WizardCore from "@/components/WizardCore";
 
 export const metadata: Metadata = {
-  title: "Wizard Hypothèque — Préapprobation Gratuite en 5 Minutes",
+  title: "Questionnaire hypothécaire gratuit pour immigrants",
   alternates: { canonical: "/wizard" },
   description:
-    "Répondez à 7 questions simples et recevez des offres hypothécaires personnalisées de courtiers spécialisés pour immigrants au Canada.",
+    "Répondez à quelques questions sur votre statut, votre province et votre budget : vous recevez par e-mail les programmes et guides qui correspondent à votre situation.",
 };
 
 export default function WizardPage() {
-  return <WizardCore />;
+  return (
+    <>
+      <h1 className="sr-only">Questionnaire hypothécaire gratuit pour immigrants au Canada</h1>
+      <WizardCore />
+    </>
+  );
 }

@@ -5,6 +5,18 @@ import { notFound } from "next/navigation";
 import type { Metadata } from "next";
 import { SITE_URL, SITE_NAME } from "@/lib/constants";
 import ChecklistCapture from "@/components/ChecklistCapture";
+import { blogSeo } from "@/data/blogSeo";
+
+function datesOf(slug: string) {
+  const seo = blogSeo[slug];
+  const published = seo?.published ?? "2026-03-22";
+  const updated = seo?.updated ?? published;
+  return { published, updated };
+}
+
+function moisAnnee(iso: string) {
+  return new Date(`${iso}T12:00:00Z`).toLocaleDateString("fr-CA", { month: "long", year: "numeric", timeZone: "UTC" });
+}
 
 type Props = {
   params: Promise<{ slug: string }>;
@@ -18,8 +30,10 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
   const { slug } = await params;
   const post = getPostBySlug(slug);
   if (!post) return {};
+  const { published, updated } = datesOf(post.slug);
   return {
-    title: post.title,
+    // Titre court pour Google, sans le suffixe de marque (le H1 garde le titre long).
+    title: { absolute: blogSeo[post.slug]?.seoTitle ?? post.title },
     description: post.description,
     alternates: {
       canonical: `/blog/${post.slug}`,
@@ -31,8 +45,8 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
       siteName: SITE_NAME,
       type: "article",
       locale: "fr_CA",
-      publishedTime: "2026-01-15T00:00:00.000Z",
-      modifiedTime: "2026-03-28T00:00:00.000Z",
+      publishedTime: `${published}T00:00:00.000Z`,
+      modifiedTime: `${updated}T00:00:00.000Z`,
       section: post.category,
     },
     twitter: {
@@ -49,6 +63,7 @@ export default async function BlogPostPage({ params }: Props) {
   if (!post) notFound();
 
   const content = blogContentMap[slug];
+  const { published, updated } = datesOf(slug);
   const relatedPosts = getRelatedPosts(slug, 4);
   const wizardHref = post.wizardVariant ? `/wizard/${post.wizardVariant}` : "/wizard";
 
@@ -73,7 +88,7 @@ export default async function BlogPostPage({ params }: Props) {
         <div className="flex flex-wrap items-center gap-3 font-mono text-xs uppercase tracking-widest text-grey mb-10 pb-8 border-b border-sand">
           <span>{post.readTime} de lecture</span>
           <span className="text-sand">&bull;</span>
-          <span>Mis à jour mars 2026</span>
+          <span>{updated !== published ? `Mis à jour ${moisAnnee(updated)}` : `Publié ${moisAnnee(published)}`}</span>
           <span className="text-sand">&bull;</span>
           <span>guide-hypotheque.ca</span>
         </div>
@@ -180,8 +195,8 @@ export default async function BlogPostPage({ params }: Props) {
                 inLanguage: "fr-CA",
                 url: `${SITE_URL}/blog/${post.slug}`,
                 mainEntityOfPage: { "@type": "WebPage", "@id": `${SITE_URL}/blog/${post.slug}` },
-                datePublished: "2026-01-15",
-                dateModified: "2026-03-28",
+                datePublished: published,
+                dateModified: updated,
                 image: `${SITE_URL}/opengraph-image`,
                 articleSection: post.category,
                 author: { "@type": "Organization", name: SITE_NAME, url: SITE_URL },

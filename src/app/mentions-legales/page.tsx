@@ -1,7 +1,9 @@
 import type { Metadata } from "next";
 
 export const metadata: Metadata = {
-  title: "Mentions Légales",
+  title: "Mentions légales",
+  description: "Mentions légales de guide-hypotheque.ca : éditeur, hébergement et nature informative du site.",
+  robots: { index: false, follow: true },
   alternates: { canonical: "/mentions-legales" },
 };
 

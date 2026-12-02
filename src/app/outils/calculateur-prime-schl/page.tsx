@@ -2,6 +2,9 @@
 
 import Link from "next/link";
 import { useState } from "react";
+import ToolGuide from "@/components/ToolGuide";
+import { primeSections, primeFaq, SOURCES } from "@/data/toolGuides";
+
 
 const premiumRates = [
   { minDown: 5, maxDown: 9.99, rate: 4.0 },
@@ -16,6 +19,7 @@ function formatCurrency(n: number) {
 export default function CalculateurPrimeSCHL() {
   const [price, setPrice] = useState("");
   const [downPercent, setDownPercent] = useState("5");
+  const [amort, setAmort] = useState("25");
   const [result, setResult] = useState<null | {
     downPayment: number;
     mortgage: number;
@@ -36,12 +40,13 @@ export default function CalculateurPrimeSCHL() {
     const downPayment = Math.round(p * dp / 100);
     const mortgage = p - downPayment;
     const tier = premiumRates.find((t) => dp >= t.minDown && dp <= t.maxDown);
-    const premiumRate = tier?.rate ?? 0;
+    // Surprime SCHL de 0,20 % quand l'amortissement dépasse 25 ans.
+    const premiumRate = (tier?.rate ?? 0) + (amort === "30" ? 0.2 : 0);
     const premiumAmount = Math.round(mortgage * premiumRate / 100);
     const totalMortgage = mortgage + premiumAmount;
     // Rough monthly estimate at 5% over 25 years
     const monthlyRate = 0.05 / 12;
-    const months = 25 * 12;
+    const months = parseInt(amort) * 12;
     const monthlyCost = Math.round(totalMortgage * (monthlyRate * Math.pow(1 + monthlyRate, months)) / (Math.pow(1 + monthlyRate, months) - 1));
 
     setResult({ downPayment, mortgage, premiumRate, premiumAmount, totalMortgage, monthlyCost });
@@ -67,7 +72,7 @@ export default function CalculateurPrimeSCHL() {
         </p>
 
         <div className="bg-white rounded-2xl p-8 shadow-sm mb-8">
-          <div className="grid md:grid-cols-2 gap-6 mb-6">
+          <div className="grid md:grid-cols-3 gap-6 mb-6">
             <div>
               <label htmlFor="price" className="block text-base font-medium mb-2 text-midnight">Prix de la propriété ($)</label>
               <input
@@ -91,6 +96,18 @@ export default function CalculateurPrimeSCHL() {
                 <option value="5">5 % — Prime 4,00 %</option>
                 <option value="10">10 % — Prime 3,10 %</option>
                 <option value="15">15 % — Prime 2,80 %</option>
+              </select>
+            </div>
+            <div>
+              <label htmlFor="amort" className="block text-base font-medium mb-2 text-midnight">Amortissement</label>
+              <select
+                id="amort"
+                value={amort}
+                onChange={(e) => setAmort(e.target.value)}
+                className="w-full border border-gray-200 rounded-lg px-4 py-3 text-lg focus:outline-none focus:border-gold"
+              >
+                <option value="25">25 ans</option>
+                <option value="30">30 ans (surprime de 0,20 %)</option>
               </select>
             </div>
           </div>
@@ -125,7 +142,7 @@ export default function CalculateurPrimeSCHL() {
               </div>
             </div>
             <div className="bg-cream rounded-xl p-4 text-center mb-6">
-              <p className="text-sm text-gray-500 mb-1">Paiement mensuel estimé (taux 5 %, 25 ans)</p>
+              <p className="text-sm text-gray-500 mb-1">Paiement mensuel estimé (taux 5 %, {amort} ans)</p>
               <p className="text-3xl font-extrabold text-gold">{formatCurrency(result.monthlyCost)} / mois</p>
             </div>
             <div className="text-center">
@@ -140,32 +157,16 @@ export default function CalculateurPrimeSCHL() {
           </div>
         )}
 
-        {/* Info section */}
-        <div className="bg-white rounded-2xl p-8 shadow-sm mb-8">
-          <h2 className="text-xl font-extrabold text-midnight mb-4">Comment fonctionne la prime SCHL ?</h2>
-          <p className="text-base text-gray-600 mb-4">
-            L&apos;assurance SCHL (CMHC) est obligatoire quand votre mise de fonds est inférieure à 20 %. Elle protège le prêteur en cas de défaut de paiement. Le coût est ajouté à votre hypothèque et réparti sur vos paiements mensuels.
-          </p>
-          <table className="w-full text-base mb-4">
-            <thead>
-              <tr>
-                <th className="text-left py-2 px-3 bg-cream font-semibold text-midnight">Mise de fonds</th>
-                <th className="text-left py-2 px-3 bg-cream font-semibold text-midnight">Taux de prime</th>
-              </tr>
-            </thead>
-            <tbody>
-              <tr><td className="py-2 px-3 border-b border-gray-100">5 % à 9,99 %</td><td className="py-2 px-3 border-b border-gray-100">4,00 %</td></tr>
-              <tr><td className="py-2 px-3 border-b border-gray-100">10 % à 14,99 %</td><td className="py-2 px-3 border-b border-gray-100">3,10 %</td></tr>
-              <tr><td className="py-2 px-3">15 % à 19,99 %</td><td className="py-2 px-3">2,80 %</td></tr>
-            </tbody>
-          </table>
-          <p className="text-base text-gray-600">
-            Pour en savoir plus, lisez notre{" "}
-            <Link href="/blog/assurance-hypothecaire-schl-primes-guide-2026" className="text-gold hover:underline font-semibold">
-              guide complet de l&apos;assurance SCHL
-            </Link>.
-          </p>
-        </div>
+        <ToolGuide
+          sections={primeSections}
+          faq={primeFaq}
+          sources={[SOURCES.schlCouts, SOURCES.schlPrimesPro]}
+          related={[
+            { label: "Primes d'assurance SCHL 2026 : guide simplifié", href: "/blog/assurance-hypothecaire-schl-primes-guide-2026" },
+            { label: "Programme SCHL pour nouveaux arrivants", href: "/blog/programme-schl-nouveaux-arrivants-guide-complet" },
+            { label: "Calculateur de capacité d'emprunt", href: "/outils/calculateur-montant-empruntable" },
+          ]}
+        />
 
         <div className="text-center">
           <Link href="/blog" className="text-base text-gold font-semibold hover:underline">

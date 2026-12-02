@@ -1,12 +1,12 @@
 import type { Metadata } from "next";
 
 export const metadata: Metadata = {
-  title: "Combien puis-je emprunter ? Calculateur de capacité hypothécaire",
+  title: { absolute: "Capacité d'emprunt hypothécaire : calculateur 2026" },
   description:
-    "Estimez gratuitement le montant que vous pouvez emprunter selon vos revenus, vos dettes et votre mise de fonds : prix de propriété maximal et prime SCHL.",
+    "Combien puis-je emprunter pour une maison ? Calculez votre capacité d'emprunt hypothécaire avec le test de résistance, les ratios ABD/ATD et un exemple chiffré.",
   alternates: { canonical: "/outils/calculateur-montant-empruntable" },
   openGraph: {
-    title: "Combien puis-je emprunter ? Calculateur de capacité hypothécaire",
+    title: "Capacité d'emprunt hypothécaire : calculateur 2026",
     description:
       "Estimez gratuitement le montant que vous pouvez emprunter selon vos revenus, vos dettes et votre mise de fonds : prix de propriété maximal et prime SCHL.",
     url: "/outils/calculateur-montant-empruntable",
