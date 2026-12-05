@@ -73,11 +73,11 @@ export const blogPosts: BlogPost[] = [
   // ====== ARTICLE #6 ======
   {
     slug: "preapprobation-hypotheque-immigrant",
-    title: "Préapprobation Hypothèque Immigrant : Comment Obtenir et Combien de Temps",
-    subtitle: "Étapes pour obtenir une préapprobation rapidement. Ce que les banques vérifient vraiment.",
-    description: "Guide préapprobation hypothécaire pour immigrants au Canada. Étapes, délais, documents requis, ce que les banques vérifient.",
+    title: "Préapprobation hypothécaire : durée, calcul du montant et documents",
+    subtitle: "Préapprobation, préautorisation ou préqualification : ce que le prêteur vérifie, comment il fixe votre plafond, et ce qui change pour un nouvel arrivant.",
+    description: "Préapprobation hypothécaire au Canada : taux réservé 60 à 130 jours, calcul ABD/ATD et test de résistance, documents, exemple chiffré et cas des nouveaux arrivants.",
     category: "Processus",
-    readTime: "8 min",
+    readTime: "10 min",
     wizardVariant: undefined,
     relatedSlugs: ["hypotheque-timeline-fermeture-immigrant", "hypotheque-travailleur-temporaire-5pourcent", "hypotheque-sans-historique-credit"],
   },

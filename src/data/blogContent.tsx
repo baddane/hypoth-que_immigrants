@@ -10,7 +10,7 @@ const WizardCta = ({ variant = "light" }: { variant?: "light" | "dark" }) => (
       {variant === "dark" ? "Prêt à passer à l\u2019action ?" : "Découvrez vos options personnalisées"}
     </p>
     <p className={`text-xs mb-3 ${variant === "dark" ? "text-gray-400" : "text-gray-500"}`}>
-      Notre wizard gratuit analyse votre situation en 5 minutes et vous connecte aux meilleurs courtiers.
+      Notre questionnaire gratuit analyse votre situation en 5 minutes et vous envoie vos options par e-mail.
     </p>
     <Link href="/wizard" className="inline-block bg-gold text-ink px-6 py-2.5 rounded-lg text-sm font-semibold hover:bg-white hover:text-gold border border-gold transition">
       Commencer le Wizard &rarr;
@@ -834,43 +834,206 @@ export const blogContentMap: Record<string, React.ReactNode> = {
   "preapprobation-hypotheque-immigrant": (
     <>
       <p>
-        La <strong>préapprobation hypothécaire</strong> est la première étape concrète vers l&apos;achat de votre propriété.
-        Elle vous donne un montant maximum d&apos;emprunt et verrouille votre taux pendant 90 à 130 jours.
+        Avant de visiter des maisons, la plupart des acheteurs demandent une <strong>préapprobation hypothécaire</strong>, qu&apos;on appelle aussi
+        préautorisation ou prêt préétabli selon les institutions. Elle vous dit combien un prêteur serait prêt à vous prêter, à quel taux, et pendant combien de temps ce taux reste réservé.
+        Ce guide explique ce qu&apos;elle contient vraiment, ce qu&apos;elle ne garantit pas, comment le prêteur calcule votre montant maximal, et ce qui change quand on est arrivé récemment au Canada.
       </p>
 
-      <h2 className="text-xl font-extrabold text-midnight">Qu&apos;est-ce qu&apos;une préapprobation ?</h2>
+      <h2 className="text-xl font-extrabold text-midnight">Préapprobation hypothécaire : la réponse courte</h2>
       <p>
-        Contrairement à la préqualification (estimation rapide), la préapprobation implique une <strong>vérification complète</strong> de
-        votre dossier par le prêteur selon les normes de la <a href="https://www.cmhc-schl.gc.ca" target="_blank" rel="noopener noreferrer" className="text-gold hover:text-gold-dark underline">SCHL</a>.
+        La préapprobation est une première analyse de votre dossier par un prêteur : il vérifie habituellement votre crédit, vos revenus, vos dettes et votre mise de fonds,
+        puis fixe un montant maximal et réserve un taux d&apos;intérêt <strong>pendant 60 à 130 jours selon le prêteur</strong>, d&apos;après l&apos;
+        <a href="https://www.canada.ca/fr/agence-consommation-matiere-financiere/services/hypotheques/preautorisation-qualifier-hypotheque.html" target="_blank" rel="noopener noreferrer" className="text-gold hover:text-gold-dark underline">Agence de la consommation en matière financière du Canada (ACFC)</a>.
+        Elle ne garantit pas le prêt : l&apos;approbation finale dépend encore de la propriété choisie, de sa valeur et de votre situation au moment de l&apos;achat.
       </p>
-      <ul className="space-y-2">
-        <li><strong>Vérification du crédit :</strong> Score ou crédit alternatif</li>
-        <li><strong>Vérification des revenus :</strong> Lettre d&apos;emploi, talons de paie, T4</li>
-        <li><strong>Calcul des ratios :</strong> ABD max 35% / ATD max 42% (Nouveaux Arrivants)</li>
-        <li><strong>Verrouillage du taux :</strong> 90 à 130 jours selon la banque</li>
-      </ul>
+
+      <h2 className="text-xl font-extrabold text-midnight">Préqualification, préautorisation, préapprobation : quelle différence ?</h2>
+      <p>
+        Ces mots désignent des étapes que chaque prêteur définit à sa façon. L&apos;ACFC le dit elle-même : le processus peut porter d&apos;autres noms
+        (« processus préalable », « préadmissibilité hypothécaire ») et les prêteurs n&apos;en fixent pas les étapes ni les critères de la même manière.
+        En pratique, on retrouve deux niveaux :
+      </p>
+      <div className="overflow-x-auto">
+        <table className="w-full text-left border-collapse text-base">
+          <thead>
+            <tr className="bg-cream">
+              <th className="py-2 px-3 border-b border-gray-200">&nbsp;</th>
+              <th className="py-2 px-3 border-b border-gray-200">Préqualification (estimation)</th>
+              <th className="py-2 px-3 border-b border-gray-200">Préapprobation / préautorisation</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr><td className="py-2 px-3 border-b border-gray-100 font-semibold">Ce que vous fournissez</td><td className="py-2 px-3 border-b border-gray-100">Revenus et dettes déclarés</td><td className="py-2 px-3 border-b border-gray-100">Pièces justificatives (identité, emploi, mise de fonds, dettes)</td></tr>
+            <tr><td className="py-2 px-3 border-b border-gray-100 font-semibold">Vérification du crédit</td><td className="py-2 px-3 border-b border-gray-100">Souvent aucune</td><td className="py-2 px-3 border-b border-gray-100">Habituellement oui</td></tr>
+            <tr><td className="py-2 px-3 border-b border-gray-100 font-semibold">Taux réservé</td><td className="py-2 px-3 border-b border-gray-100">Non</td><td className="py-2 px-3 border-b border-gray-100">Oui, de 60 à 130 jours selon le prêteur</td></tr>
+            <tr><td className="py-2 px-3 font-semibold">Utilité</td><td className="py-2 px-3">Se faire une idée du budget</td><td className="py-2 px-3">Magasiner avec un plafond crédible et un taux protégé</td></tr>
+          </tbody>
+        </table>
+      </div>
+      <p>
+        Ce tableau résume l&apos;usage courant, pas une définition officielle : demandez toujours au prêteur ce que couvre exactement son document, si votre crédit a été vérifié
+        et jusqu&apos;à quelle date le taux est réservé. Pour une première estimation sans démarche, le{" "}
+        <Link href="/outils/calculateur-montant-empruntable" className="text-gold hover:underline font-semibold">calculateur de capacité d&apos;emprunt</Link> fait le même calcul qu&apos;une préqualification.
+      </p>
 
       <WizardCta />
 
-      <h2 className="text-xl font-extrabold text-midnight">Documents requis pour la préapprobation</h2>
+      <h2 className="text-xl font-extrabold text-midnight">Comment le prêteur calcule votre montant maximal</h2>
+      <p>
+        Le montant inscrit sur une préapprobation ne vient pas du prix des maisons du quartier : il découle de trois calculs que tous les prêteurs font.
+      </p>
       <ul className="space-y-2">
-        <li>Passeport valide + carte RP ou permis de travail</li>
-        <li>Lettre d&apos;emploi (date d&apos;embauche, salaire, poste)</li>
-        <li>2 derniers talons de paie</li>
-        <li>Relevés bancaires des 3 derniers mois</li>
-        <li>Preuve de mise de fonds (source des fonds)</li>
-        <li>Si pas de crédit canadien : <InternalLink slug="hypotheque-sans-historique-credit">preuves alternatives</InternalLink> (loyer, factures, épargne)</li>
-      </ul>
-
-      <h2 className="text-xl font-extrabold text-midnight">Délais typiques</h2>
-      <ul className="space-y-2">
-        <li><strong>Préapprobation en ligne :</strong> 1 à 3 jours ouvrables</li>
-        <li><strong>Préapprobation en succursale :</strong> 3 à 5 jours ouvrables</li>
-        <li><strong>Avec courtier :</strong> Souvent plus rapide car le courtier prépare votre dossier</li>
+        <li>
+          <strong>Le taux de qualification (test de résistance).</strong> Votre paiement n&apos;est pas calculé à votre taux réel, mais au plus élevé entre
+          votre taux contractuel majoré de 2 % et 5,25 %. C&apos;est la règle du{" "}
+          <a href="https://www.osfi-bsif.gc.ca/fr/surveillance/institutions-financieres/banques/taux-admissible-minimal-pour-prets-hypothecaires-non-assures" target="_blank" rel="noopener noreferrer" className="text-gold hover:text-gold-dark underline">BSIF</a>{" "}
+          pour les prêts non assurés, et la{" "}
+          <a href="https://www.cmhc-schl.gc.ca/fr/professionnels/financement-de-projets-et-financement-hypothecaire/assurance-pret-hypothecaire/calcul-des-rapports-abd-et-atd" target="_blank" rel="noopener noreferrer" className="text-gold hover:text-gold-dark underline">SCHL</a>{" "}
+          applique le même taux aux prêts qu&apos;elle assure, qu&apos;ils soient à taux fixe ou variable. Détails dans notre guide du{" "}
+          <InternalLink slug="stress-test-hypothecaire-canada-immigrant-guide">stress test hypothécaire</InternalLink>.
+        </li>
+        <li>
+          <strong>Le ratio ABD (amortissement brut de la dette).</strong> Capital et intérêts, taxes foncières et chauffage, plus 50 % des frais de copropriété le cas échéant.
+          Pour un prêt assuré par la SCHL, la limite est de <strong>39 %</strong> du revenu brut.
+        </li>
+        <li>
+          <strong>Le ratio ATD (amortissement total de la dette).</strong> Les mêmes frais plus vos autres dettes : prêt auto, prêt étudiant, et au moins 3 % du solde impayé
+          des cartes de crédit et marges non garanties. Limite SCHL : <strong>44 %</strong>.
+        </li>
       </ul>
       <p>
-        Pour connaître le <InternalLink slug="hypotheque-timeline-fermeture-immigrant">processus complet de la préapprobation à la fermeture</InternalLink>,
-        consultez notre guide timeline.
+        La SCHL précise que ces ratios sont des lignes directrices et que d&apos;autres exigences peuvent s&apos;appliquer. Pour un prêt non assuré (mise de fonds de 20 % ou plus),
+        chaque prêteur fixe ses propres limites. Vous pouvez tester vos chiffres avec le{" "}
+        <Link href="/outils/calculateur-abd-atd" className="text-gold hover:underline font-semibold">calculateur ABD/ATD</Link> et le{" "}
+        <Link href="/outils/simulateur-stress-test" className="text-gold hover:underline font-semibold">simulateur de stress test</Link>.
+      </p>
+
+      <h2 className="text-xl font-extrabold text-midnight">Exemple chiffré : un ménage à 110 000 $ de revenu</h2>
+      <p>
+        Prenons un couple qui gagne 110 000 $ bruts par an (environ 9 167 $ par mois), rembourse 450 $ par mois de prêt auto,
+        et prévoit 450 $ par mois de taxes foncières et de chauffage. Le prêteur lui propose un taux de 4,6 % sur 25 ans.
+      </p>
+      <ul className="space-y-2">
+        <li>Taux de qualification : 4,6 % + 2 % = 6,6 %, plus élevé que 5,25 %.</li>
+        <li>Plafond ABD : 39 % × 9 167 $ − 450 $ = environ 3 125 $ de paiement hypothécaire par mois.</li>
+        <li>Plafond ATD : 44 % × 9 167 $ − 450 $ − 450 $ = environ 3 133 $. C&apos;est donc l&apos;ABD qui limite.</li>
+        <li>Un paiement de 3 125 $ à 6,6 % sur 25 ans correspond à un prêt d&apos;environ 458 000 $.</li>
+        <li>Au taux réel de 4,6 %, ce même prêt coûterait environ 2 575 $ par mois : l&apos;écart, c&apos;est la marge de sécurité qu&apos;impose le test.</li>
+      </ul>
+      <p>
+        Avec 50 000 $ de mise de fonds, le prix maximal estimé tourne autour de 508 000 $, avant la prime d&apos;assurance SCHL, qui s&apos;ajoute au prêt et réduit d&apos;autant
+        le prix accessible (voir le <Link href="/outils/calculateur-prime-schl" className="text-gold hover:underline font-semibold">calculateur de prime SCHL</Link>).
+        Ce sont des ordres de grandeur calculés avec un paiement mensuel simple : chaque prêteur applique sa propre méthode de calcul des revenus, des taxes et du chauffage.
+      </p>
+
+      <h2 className="text-xl font-extrabold text-midnight">Les documents demandés</h2>
+      <p>D&apos;après l&apos;ACFC, le prêteur demande en général :</p>
+      <ul className="space-y-2">
+        <li>une preuve d&apos;identité ;</li>
+        <li>une preuve d&apos;emploi, par exemple un talon de paie récent (beaucoup de prêteurs demandent aussi une lettre d&apos;emploi indiquant poste, salaire et date d&apos;embauche) ;</li>
+        <li>la preuve des fonds pour la mise de fonds et les frais de clôture ;</li>
+        <li>le détail de vos autres actifs ;</li>
+        <li>le détail de vos dettes et obligations : cartes de crédit, pension alimentaire, prêt auto, marge de crédit, prêt étudiant ;</li>
+        <li>pour un travailleur autonome, les avis de cotisation de l&apos;ARC des deux dernières années ;</li>
+        <li>parfois, des relevés bancaires et de placements récents.</li>
+      </ul>
+      <p>
+        Rassemblez ces pièces avant de lancer la demande : un dossier complet évite les allers-retours. Notre{" "}
+        <Link href="/outils/checklist-documents" className="text-gold hover:underline font-semibold">checklist des documents</Link> les reprend une par une.
+      </p>
+
+      <WizardCta />
+
+      <h2 className="text-xl font-extrabold text-midnight">Mise de fonds : le minimum à prévoir</h2>
+      <p>
+        Selon la{" "}
+        <a href="https://cmhc-schl.gc.ca/consommateurs/acheter-une-maison/assurance-pret-hypothecaire-pour-les-consommateurs/suisje-admissible-a-lassurance-pret" target="_blank" rel="noopener noreferrer" className="text-gold hover:text-gold-dark underline">SCHL</a>,
+        la mise de fonds minimale est de 5 % jusqu&apos;à 500 000 $ de prix, puis de 10 % sur la partie qui dépasse 500 000 $, et le prix doit être inférieur à 1 500 000 $
+        pour un prêt assuré de propriétaire-occupant. Pour une maison à 600 000 $, le minimum est donc de 25 000 $ + 10 000 $ = 35 000 $.
+        En dessous de 20 % de mise de fonds, le prêt doit être assuré, d&apos;où la prime.
+      </p>
+      <p>
+        La SCHL rappelle aussi que les frais de clôture peuvent représenter de 1,5 % à 4 % du prix d&apos;achat : le prêteur voudra voir que vous les avez en plus de la mise de fonds.
+        Si l&apos;argent vient de l&apos;étranger, préparez la trace complète des virements (voir{" "}
+        <InternalLink slug="transferer-mise-de-fonds-etranger-canada">transférer sa mise de fonds de l&apos;étranger</InternalLink>).
+      </p>
+
+      <h2 className="text-xl font-extrabold text-midnight">Nouvel arrivant : ce qui change pour la préapprobation</h2>
+      <p>
+        Les règles de calcul sont les mêmes pour tous. Ce qui change, c&apos;est la façon de prouver les trois éléments que le prêteur examine.
+      </p>
+      <ul className="space-y-2">
+        <li>
+          <strong>Le crédit.</strong> Sans historique canadien, le prêteur ne trouve rien ou presque au bureau de crédit. Certains prêteurs et assureurs acceptent d&apos;autres preuves
+          de bonne gestion : voir <InternalLink slug="hypotheque-sans-historique-credit">hypothèque sans historique de crédit</InternalLink> et{" "}
+          <InternalLink slug="construire-credit-canadien-6-mois-immigrant">bâtir son crédit au Canada</InternalLink>.
+        </li>
+        <li>
+          <strong>Le revenu.</strong> Le prêteur regarde votre emploi au Canada, sa nature (permanent, période d&apos;essai, contrat) et, selon les cas, votre statut d&apos;immigration.
+          Voir <InternalLink slug="hypotheque-travailleur-temporaire-5pourcent">hypothèque avec un permis de travail temporaire</InternalLink> et{" "}
+          <InternalLink slug="hypotheque-nouveau-resident-permanent-guide-complet">nouveau résident permanent</InternalLink>.
+        </li>
+        <li>
+          <strong>La mise de fonds.</strong> Des fonds arrivés récemment de l&apos;étranger doivent être documentés de leur origine jusqu&apos;à votre compte canadien.
+        </li>
+        <li>
+          <strong>Le droit d&apos;acheter.</strong> Certains acheteurs qui ne sont ni citoyens ni résidents permanents sont visés par l&apos;interdiction fédérale d&apos;achat :
+          vérifiez votre cas avec l&apos;outil <Link href="/outils/eligibilite-achat-non-canadien" className="text-gold hover:underline font-semibold">éligibilité achat non-canadien</Link>.
+        </li>
+      </ul>
+      <p>
+        Les assureurs prévoient des conditions propres aux nouveaux arrivants : elles sont détaillées dans notre guide du{" "}
+        <InternalLink slug="programme-schl-nouveaux-arrivants-guide-complet">programme SCHL pour nouveaux arrivants</InternalLink>.
+      </p>
+
+      <h2 className="text-xl font-extrabold text-midnight">Les 5 étapes, de la demande à l&apos;offre d&apos;achat</h2>
+      <ol className="list-decimal pl-6 space-y-2">
+        <li><strong>Estimer</strong> votre capacité avec un calculateur, pour savoir si le projet tient avant de faire vérifier votre crédit.</li>
+        <li><strong>Rassembler</strong> les documents listés plus haut, y compris la preuve d&apos;origine de la mise de fonds.</li>
+        <li><strong>Demander</strong> la préapprobation à une banque, une caisse ou par l&apos;intermédiaire d&apos;un courtier (voir <InternalLink slug="courtier-hypothecaire-vs-banque-immigrant">courtier ou banque</InternalLink>).</li>
+        <li><strong>Lire</strong> le document : montant maximal, taux, date d&apos;expiration de la réservation, conditions à remplir.</li>
+        <li><strong>Magasiner sous le plafond</strong>, puis faire une offre d&apos;achat conditionnelle au financement (voir <InternalLink slug="offre-achat-conditions-inspection-preachat-immigrant">offre d&apos;achat et conditions</InternalLink>).</li>
+      </ol>
+      <p>
+        Pour les délais entre l&apos;offre et la signature chez le notaire, consultez le guide{" "}
+        <InternalLink slug="hypotheque-timeline-fermeture-immigrant">combien de temps pour obtenir une hypothèque</InternalLink>.
+      </p>
+
+      <h2 className="text-xl font-extrabold text-midnight">Pourquoi une préapprobation peut ne pas aboutir</h2>
+      <p>
+        L&apos;ACFC insiste : le prêteur peut refuser l&apos;hypothèque même après une préapprobation. Les causes les plus courantes sont prévisibles :
+      </p>
+      <ul className="space-y-2">
+        <li>la propriété est évaluée à un prix inférieur à l&apos;offre, ce qui change le montant prêté et la mise de fonds nécessaire ;</li>
+        <li>votre situation a changé : nouvel emploi, fin de contrat, nouvelle dette (auto, meubles à crédit) ;</li>
+        <li>la réservation de taux a expiré et les taux ont monté ;</li>
+        <li>une pièce du dossier n&apos;a pas pu être confirmée.</li>
+      </ul>
+      <p>
+        Dans ces cas, l&apos;ACFC indique que le prêteur peut proposer un prêt plus petit, un taux plus élevé, une mise de fonds plus importante ou un cosignataire
+        (voir <InternalLink slug="hypotheque-cosignataire-parent-immigrant">cosignataire</InternalLink>). La règle d&apos;or entre la préapprobation et la clôture :
+        ne rien changer à votre situation financière sans en parler au prêteur.
+      </p>
+
+      <h2 className="text-xl font-extrabold text-midnight">Questions fréquentes sur la préapprobation hypothécaire</h2>
+      <p><strong>Combien de temps dure une préapprobation hypothécaire ?</strong><br />
+        Le taux est réservé de 60 à 130 jours selon le prêteur, d&apos;après l&apos;ACFC. Passé ce délai, il faut la renouveler, avec le taux du moment.</p>
+      <p><strong>La préapprobation garantit-elle que j&apos;obtiendrai le prêt ?</strong><br />
+        Non. Elle fixe un maximum, pas un prêt acquis. L&apos;approbation finale dépend de la propriété, de sa valeur, de votre mise de fonds et de votre situation au moment de l&apos;achat.</p>
+      <p><strong>Préapprobation et préautorisation, est-ce la même chose ?</strong><br />
+        Oui dans la plupart des cas : ce sont des noms différents pour la même démarche, que chaque prêteur organise à sa façon. La préqualification, elle, est généralement une simple estimation.</p>
+      <p><strong>Le prêteur vérifie-t-il mon dossier de crédit ?</strong><br />
+        Habituellement oui, selon l&apos;ACFC. Le document d&apos;autorisation que vous signez le précise : lisez-le avant de multiplier les demandes auprès de plusieurs prêteurs.</p>
+      <p><strong>Puis-je obtenir une préapprobation sans historique de crédit canadien ?</strong><br />
+        C&apos;est possible chez certains prêteurs, avec d&apos;autres preuves de bonne gestion financière. Les conditions varient selon le prêteur et l&apos;assureur : un courtier peut vous orienter.</p>
+      <p><strong>Quel revenu faut-il pour emprunter 400 000 $ ?</strong><br />
+        Cela dépend du taux, des taxes et de vos dettes. Avec un taux de qualification de 6,6 % sur 25 ans, 450 $ de taxes et chauffage et aucune autre dette, il faut environ 98 000 $ de revenu brut
+        pour respecter un ABD de 39 %. C&apos;est une estimation : refaites le calcul avec vos chiffres dans le calculateur de capacité d&apos;emprunt.</p>
+
+      <p className="text-sm text-gray-500">
+        Sources consultées le 5 décembre 2026 : ACFC, « Obtenir une préapprobation hypothécaire » (page modifiée le 15 octobre 2025) ; SCHL, « Calcul des rapports ABD et ATD » ;
+        SCHL, « Suis-je admissible à l&apos;assurance prêt hypothécaire ? » ; BSIF, « Taux admissible minimal pour les prêts hypothécaires non assurés ».
+        Ce guide est informatif et ne remplace pas l&apos;analyse d&apos;un prêteur.
       </p>
 
       <WizardCta variant="dark" />
