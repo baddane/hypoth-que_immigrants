@@ -29,7 +29,7 @@ Source : audit OpenSEO + Search Console du 02/12/2026 (fil « Remonter le SEO de
 
 | # | Action | Page | Requête cible (volume mensuel Canada FR, difficulté) | Statut |
 |---|---|---|---|---|
-| 1 | Étoffer | preapprobation-hypotheque-immigrant | préapprobation hypothécaire (720, KD 8) ; préautorisation (480) ; préqualification (320) | à faire |
+| 1 | Étoffer | preapprobation-hypotheque-immigrant | préapprobation hypothécaire (720, KD 8) ; préautorisation (480) ; préqualification (320) | fait 2026-12-05 |
 | 2 | Étoffer | renouvellement-hypothecaire-guide-eviter-choc-paiement | renouvellement hypothécaire (154 impr. en 3 mois, pos. 61) | à faire |
 | 3 | Étoffer | marge-credit-hypothecaire-heloc-immigrant-guide | marge hypothécaire (480, KD 0) | à faire |
 | 4 | Étoffer | courtier-hypothecaire-vs-banque-immigrant | courtier hypothécaire ou banque ; agent hypothécaire (210) | à faire |
