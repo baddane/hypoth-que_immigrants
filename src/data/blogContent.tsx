@@ -3287,64 +3287,210 @@ export const blogContentMap: Record<string, React.ReactNode> = {
   // ====== ARTICLE #43 — RENOUVELLEMENT ======
   "renouvellement-hypothecaire-guide-eviter-choc-paiement": (
     <>
-      <h2>Qu&rsquo;est-ce que le renouvellement hypoth&eacute;caire ?</h2>
       <p>
-        Au Canada, le terme hypoth&eacute;caire dure g&eacute;n&eacute;ralement <strong>5 ans</strong>, m&ecirc;me si l&rsquo;amortissement s&rsquo;&eacute;tale sur 25 ou 30 ans. &Agrave; la fin de chaque terme, vous devez <strong>renouveler</strong> votre hypoth&egrave;que — c&rsquo;est-&agrave;-dire n&eacute;gocier un nouveau taux avec votre pr&ecirc;teur actuel ou un autre.
+        À la fin de chaque terme, votre prêt hypothécaire doit être <strong>renouvelé</strong> : nouveau taux, nouveau terme, parfois nouveau prêteur.
+        C’est le moment où l’on peut économiser le plus, ou payer le plus cher sans s’en rendre compte, parce que beaucoup de ménages signent la lettre de leur banque sans comparer.
+        Ce guide explique comment fonctionne le renouvellement hypothécaire au Canada, quand commencer, comment négocier, ce que coûte un changement de prêteur, et que faire si le nouveau paiement ne passe plus dans le budget.
+      </p>
+
+      <h2 className="text-xl font-extrabold text-midnight">Renouvellement hypothécaire : la réponse courte</h2>
+      <p>
+        Le renouvellement intervient à la fin du terme (souvent 5 ans), alors que l’amortissement continue de courir sur 25 ou 30 ans. Un prêteur sous réglementation fédérale, comme une banque, doit vous envoyer un
+        <strong> avis de renouvellement au moins 21 jours avant la fin du terme</strong>, d’après l’
+        <a href="https://www.canada.ca/fr/agence-consommation-matiere-financiere/services/hypotheques/renouveler-hypotheque.html" target="_blank" rel="noopener noreferrer" className="text-gold hover:text-gold-dark underline">Agence de la consommation en matière financière du Canada (ACFC)</a>.
+        Si vous ne faites rien, le prêt peut se renouveler automatiquement, sans que vous ayez obtenu le meilleur taux. Commencez donc à magasiner quelques mois avant l’échéance, sans attendre la lettre.
+      </p>
+
+      <h2 className="text-xl font-extrabold text-midnight">Terme et amortissement : pourquoi on renouvelle</h2>
+      <p>
+        Deux durées coexistent dans un prêt hypothécaire canadien. L’<strong>amortissement</strong> est le temps total nécessaire pour rembourser le prêt, par exemple 25 ans
+        (voir <InternalLink slug="hypotheque-amortissement-duree-choix">choisir sa durée d’amortissement</InternalLink>). Le <strong>terme</strong> est la durée pendant laquelle votre contrat actuel,
+        avec son taux et ses conditions, s’applique : un, trois, cinq ans selon ce que vous avez choisi. À la fin du terme, il reste un solde à rembourser, et il faut un nouveau contrat pour le terme suivant.
       </p>
       <p>
-        Pour les immigrants qui ont obtenu leur hypoth&egrave;que quand les taux &eacute;taient bas, le renouvellement peut entra&icirc;ner un <strong>choc de paiement</strong> important.
+        Un prêt amorti sur 25 ans avec des termes de 5 ans passe donc en moyenne par quatre renouvellements. Chacun est une occasion de changer de taux, de type de taux (fixe ou variable),
+        de fréquence de paiement, voire de prêteur.
       </p>
 
       <WizardCta />
 
-      <h2>Le choc de paiement : combien de plus ?</h2>
-      <p>Voici l&rsquo;impact d&rsquo;un renouvellement pour une hypoth&egrave;que de 400 000 $ (amortissement restant 20 ans) :</p>
-      <table>
-        <thead>
-          <tr><th>Ancien taux</th><th>Nouveau taux</th><th>Augmentation mensuelle</th></tr>
-        </thead>
-        <tbody>
-          <tr><td>2,50 %</td><td>4,50 %</td><td>+430 $/mois</td></tr>
-          <tr><td>3,00 %</td><td>4,50 %</td><td>+310 $/mois</td></tr>
-          <tr><td>3,50 %</td><td>4,50 %</td><td>+200 $/mois</td></tr>
-          <tr><td>4,00 %</td><td>4,50 %</td><td>+100 $/mois</td></tr>
-        </tbody>
-      </table>
-      <p>
-        Simulez votre propre situation avec notre <a href="/outils/simulateur-stress-test" className="text-gold hover:underline font-semibold">simulateur de stress test</a>.
-      </p>
-
-      <h2>Comment pr&eacute;parer votre renouvellement</h2>
-      <ul>
-        <li><strong>Commencez 120 jours avant</strong> : la plupart des pr&ecirc;teurs offrent de r&eacute;server un taux 120 jours &agrave; l&rsquo;avance. Si les taux baissent, vous obtiendrez le taux le plus bas</li>
-        <li><strong>Magasinez</strong> : ne signez pas l&rsquo;offre automatique de votre banque. Un <InternalLink slug="courtier-hypothecaire-vs-banque-immigrant">courtier hypoth&eacute;caire</InternalLink> peut vous obtenir un meilleur taux</li>
-        <li><strong>Am&eacute;liorez votre dossier</strong> : payez des dettes, am&eacute;liorez votre score de cr&eacute;dit avant le renouvellement</li>
-        <li><strong>Consid&eacute;rez le transfert</strong> : changer de pr&ecirc;teur co&ucirc;te parfois des frais, mais l&rsquo;&eacute;conomie sur 5 ans peut &ecirc;tre substantielle</li>
-      </ul>
-
-      <h2>Fixe ou variable au renouvellement ?</h2>
-      <p>
-        Le choix entre <InternalLink slug="hypotheque-taux-fixe-variable-immigrant">taux fixe et variable</InternalLink> d&eacute;pend de votre tol&eacute;rance au risque et des pr&eacute;visions de la Banque du Canada :
-      </p>
-      <ul>
-        <li><strong>Fixe</strong> : s&eacute;curit&eacute; totale sur 5 ans, id&eacute;al si les taux sont bas et risquent de monter</li>
-        <li><strong>Variable</strong> : g&eacute;n&eacute;ralement un taux de d&eacute;part plus bas, mais qui fluctue avec le taux directeur</li>
-        <li><strong>Court terme (1-2 ans)</strong> : si vous anticipez une baisse des taux, vous renouvelez plus rapidement</li>
+      <h2 className="text-xl font-extrabold text-midnight">Ce que doit contenir l’avis de renouvellement</h2>
+      <p>Selon l’ACFC, l’avis qu’un prêteur fédéral vous envoie au moins 21 jours avant la fin du terme doit indiquer :</p>
+      <ul className="space-y-2">
+        <li>le solde du prêt à la date du renouvellement ;</li>
+        <li>le taux d’intérêt proposé, la fréquence des paiements et la durée du terme ;</li>
+        <li>tous les frais applicables ;</li>
+        <li>l’assurance que le taux offert n’augmentera pas d’ici la date de renouvellement.</li>
       </ul>
       <p>
-        Pour plus d&rsquo;informations, consultez le site de l&rsquo;<a href="https://www.canada.ca/fr/agence-consommation-matiere-financiere/services/hypotheques/renouveler-hypotheque.html" target="_blank" rel="noopener noreferrer">ACFC — Renouveler votre hypoth&egrave;que</a>.
+        Le même délai de 21 jours s’applique si le prêteur décide de <strong>ne pas renouveler</strong> votre prêt. L’avis peut être papier ou électronique, si vous avez accepté les communications électroniques.
+        Vingt et un jours, c’est court pour comparer des offres et faire approuver un dossier ailleurs : c’est pourquoi l’ACFC recommande de commencer plusieurs mois avant.
       </p>
 
-      <h2>Si vous ne pouvez plus payer</h2>
-      <p>Si l&rsquo;augmentation de paiement est trop lourde, vous avez des options :</p>
-      <ul>
-        <li><strong>Prolonger l&rsquo;amortissement</strong> : &eacute;taler le solde sur une plus longue p&eacute;riode pour r&eacute;duire les paiements</li>
-        <li><strong>Refinancer</strong> : acc&eacute;der &agrave; l&rsquo;&eacute;quit&eacute; pour consolider des dettes &agrave; int&eacute;r&ecirc;t &eacute;lev&eacute;</li>
-        <li><strong>Vendre et r&eacute;duire</strong> : si votre propri&eacute;t&eacute; a pris de la valeur, downsizer peut &ecirc;tre judicieux</li>
-        <li><strong>Parler &agrave; votre pr&ecirc;teur</strong> : les banques pr&eacute;f&egrave;rent n&eacute;gocier plut&ocirc;t que saisir</li>
+      <h2 className="text-xl font-extrabold text-midnight">Exemple chiffré : le choc de paiement au renouvellement</h2>
+      <p>
+        Prenons un ménage qui a emprunté <strong>450 000 $</strong> en 2021, amorti sur 25 ans, à un taux fixe de 2,09 % sur 5 ans. Son paiement mensuel est d’environ <strong>1 925 $</strong>.
+        Après 5 ans, il reste environ <strong>377 700 $</strong> à rembourser, sur les 20 ans d’amortissement restants. Voici le nouveau paiement selon le taux obtenu au renouvellement :
+      </p>
+      <div className="overflow-x-auto">
+        <table className="w-full text-left border-collapse text-base">
+          <thead>
+            <tr className="bg-cream">
+              <th className="py-2 px-3 border-b border-gray-200">Taux au renouvellement</th>
+              <th className="py-2 px-3 border-b border-gray-200">Paiement mensuel (20 ans restants)</th>
+              <th className="py-2 px-3 border-b border-gray-200">Hausse par mois</th>
+              <th className="py-2 px-3 border-b border-gray-200">Intérêts payés sur 5 ans</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr><td className="py-2 px-3 border-b border-gray-100">3,79 %</td><td className="py-2 px-3 border-b border-gray-100">≈ 2 241 $</td><td className="py-2 px-3 border-b border-gray-100">+ 316 $</td><td className="py-2 px-3 border-b border-gray-100">≈ 64 800 $</td></tr>
+            <tr><td className="py-2 px-3 border-b border-gray-100">4,29 %</td><td className="py-2 px-3 border-b border-gray-100">≈ 2 339 $</td><td className="py-2 px-3 border-b border-gray-100">+ 414 $</td><td className="py-2 px-3 border-b border-gray-100">≈ 73 600 $</td></tr>
+            <tr><td className="py-2 px-3">4,79 %</td><td className="py-2 px-3">≈ 2 439 $</td><td className="py-2 px-3">+ 514 $</td><td className="py-2 px-3">≈ 82 400 $</td></tr>
+          </tbody>
+        </table>
+      </div>
+      <p>
+        Deux leçons. D’abord, l’écart entre l’offre automatique et une offre négociée compte : un quart de point de moins (4,04 % au lieu de 4,29 %) réduit le paiement d’environ 49 $ par mois,
+        soit près de <strong>3 000 $ sur un terme de 5 ans</strong>. Ensuite, le choc se prépare : un ménage qui sait qu’il passera de 1 925 $ à 2 339 $ peut ajuster son budget un an à l’avance,
+        rembourser une dette ou constituer un coussin.
+      </p>
+      <p className="text-base text-gray-600">
+        Calculs illustratifs (capitalisation semestrielle, paiements mensuels) ; les taux du tableau sont des hypothèses, pas des taux du marché. Refaites le calcul avec vos chiffres dans le
+        {" "}<a href="/outils/calculateur-montant-empruntable" className="text-gold hover:underline font-semibold">calculateur de montant empruntable</a> et vérifiez vos ratios avec le
+        {" "}<a href="/outils/calculateur-abd-atd" className="text-gold hover:underline font-semibold">calculateur ABD/ATD</a>.
+      </p>
+
+      <h2 className="text-xl font-extrabold text-midnight">Le calendrier : quand faire quoi</h2>
+      <ol className="list-decimal pl-6 space-y-2">
+        <li><strong>6 à 12 mois avant</strong> : relisez votre contrat (date de fin du terme, solde estimé, pénalité en cas de sortie anticipée) et estimez votre nouveau paiement avec deux ou trois taux plausibles.</li>
+        <li><strong>4 à 6 mois avant</strong> : demandez des offres à d’autres prêteurs et à un courtier. Plusieurs prêteurs permettent de réserver un taux quelques mois à l’avance ; la durée de cette réservation varie selon l’institution, demandez-la par écrit.</li>
+        <li><strong>2 à 3 mois avant</strong> : présentez la meilleure offre concurrente à votre prêteur actuel. L’ACFC rappelle que vous pouvez obtenir un taux plus bas que celui de la lettre, en montrant des offres d’autres prêteurs ou d’un courtier.</li>
+        <li><strong>À réception de l’avis (21 jours avant au minimum)</strong> : comparez-le ligne par ligne à vos offres, puis signez le renouvellement ou lancez le transfert.</li>
+      </ol>
+
+      <h2 className="text-xl font-extrabold text-midnight">Négocier avec son prêteur actuel</h2>
+      <p>
+        La lettre de renouvellement n’est pas un tarif imposé. Pour négocier efficacement :
+      </p>
+      <ul className="space-y-2">
+        <li><strong>Arrivez avec une offre écrite</strong> d’un autre prêteur ou d’un courtier, pour le même terme et le même type de taux.</li>
+        <li><strong>Comparez le coût total</strong>, pas seulement le taux : frais, conditions de remboursement anticipé, possibilité de transférer le prêt si vous déménagez.</li>
+        <li><strong>Profitez du moment pour ajuster</strong> : l’ACFC suggère de se demander si vous pouvez payer plus pour rembourser plus vite, changer la fréquence des paiements ou faire des versements supplémentaires.</li>
+        <li><strong>Révisez vos assurances</strong> : l’ACFC recommande aussi de vérifier si vous avez encore besoin de l’assurance vie, maladie grave, invalidité ou perte d’emploi liée au prêt.</li>
       </ul>
       <p>
-        N&rsquo;attendez pas le dernier moment. Consultez notre guide <InternalLink slug="hypotheque-refinancement-renouvellement-immigrant">refinancement et renouvellement</InternalLink> pour toutes les options.
+        Un <InternalLink slug="courtier-hypothecaire-vs-banque-immigrant">courtier hypothécaire</InternalLink> compare plusieurs prêteurs pour vous ; c’est souvent le moyen le plus simple d’obtenir l’offre concurrente qui sert de levier.
+        Pour comprendre ce qui fait bouger les taux, lisez <InternalLink slug="taux-hypothecaires-comprendre-choisir-guide">comprendre et choisir son taux hypothécaire</InternalLink>.
+      </p>
+
+      <h2 className="text-xl font-extrabold text-midnight">Changer de prêteur au renouvellement : coûts et règles</h2>
+      <p>
+        Vous pouvez transférer le même montant de prêt à un nouveau prêteur, qui doit toutefois approuver votre demande selon ses propres critères. L’ACFC énumère les frais possibles :
+      </p>
+      <ul className="space-y-2">
+        <li>frais de quittance et d’enregistrement du nouveau prêteur ;</li>
+        <li>frais de transfert ou de cession de votre prêteur actuel ;</li>
+        <li>évaluation de la propriété, si elle est exigée ;</li>
+        <li>honoraires d’un notaire ou d’un avocat pour les documents d’enregistrement (au Québec, c’est le notaire) ;</li>
+        <li>remboursement ou transfert des autres prêts garantis par l’hypothèque, comme une marge de crédit.</li>
+      </ul>
+      <p>
+        Demandez au nouveau prêteur s’il prend en charge une partie de ces frais. Si votre prêt est assuré (prime SCHL ou autre assureur), remettez-lui le numéro de votre certificat d’assurance :
+        l’ACFC précise qu’une nouvelle prime peut être due si vous augmentez le prêt ou prolongez l’amortissement.
+      </p>
+      <p><strong>Le test de résistance ne s’applique plus aux « transferts directs ».</strong>{" "}
+        Depuis le 21 novembre 2024, le{" "}
+        <a href="https://www.osfi-bsif.gc.ca/fr/consignes/repertoire-consignes/bsif-exempte-prets-hypothecaires-non-assures-qui-font-lobjet-dun-transfert-direct-du-tam-prescrit" target="_blank" rel="noopener noreferrer" className="text-gold hover:text-gold-dark underline">Bureau du surintendant des institutions financières (BSIF)</a>{" "}
+        n’attend plus des institutions fédérales qu’elles appliquent le taux admissible minimal à un prêt non assuré qui passe directement d’une institution fédérale à une autre au renouvellement,
+        à condition que ni le montant du prêt ni l’amortissement restant n’augmentent. Le solde peut augmenter de 3 000 $ au plus pour couvrir les frais de transaction, sans retrait de valeur nette.
+        Le prêteur doit tout de même analyser votre dossier. Le{" "}
+        <a href="https://www.canada.ca/fr/ministere-finances/nouvelles/2024/12/transferts-directs--et-assurance-de-portefeuille.html" target="_blank" rel="noopener noreferrer" className="text-gold hover:text-gold-dark underline">ministère des Finances</a>{" "}
+        a étendu ce principe à certains prêts assurés à compter du 16 décembre 2024, si l’échéancier d’amortissement initial a été respecté.
+      </p>
+      <p>
+        En dehors de ces cas (prêt augmenté, amortissement allongé, prêteur non fédéral), le nouveau prêteur peut vous qualifier au taux du{" "}
+        <InternalLink slug="stress-test-hypothecaire-canada-immigrant-guide">test de résistance</InternalLink> : le plus élevé entre votre taux contractuel majoré de 2 % et 5,25 %, selon le BSIF.
+      </p>
+
+      <h2 className="text-xl font-extrabold text-midnight">Fixe, variable ou terme court ?</h2>
+      <div className="overflow-x-auto">
+        <table className="w-full text-left border-collapse text-base">
+          <thead>
+            <tr className="bg-cream">
+              <th className="py-2 px-3 border-b border-gray-200">Option</th>
+              <th className="py-2 px-3 border-b border-gray-200">Avantage</th>
+              <th className="py-2 px-3 border-b border-gray-200">Risque</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr><td className="py-2 px-3 border-b border-gray-100 font-semibold">Taux fixe 5 ans</td><td className="py-2 px-3 border-b border-gray-100">Paiement connu pour tout le terme</td><td className="py-2 px-3 border-b border-gray-100">Pénalité de sortie souvent plus lourde</td></tr>
+            <tr><td className="py-2 px-3 border-b border-gray-100 font-semibold">Taux variable</td><td className="py-2 px-3 border-b border-gray-100">Suit les baisses du taux directeur</td><td className="py-2 px-3 border-b border-gray-100">Paiement ou amortissement qui bouge à la hausse</td></tr>
+            <tr><td className="py-2 px-3 font-semibold">Terme court (1 à 3 ans)</td><td className="py-2 px-3">Renégocier plus tôt</td><td className="py-2 px-3">S’exposer plus souvent au taux du moment</td></tr>
+          </tbody>
+        </table>
+      </div>
+      <p>
+        Le bon choix dépend surtout de votre marge budgétaire : si une hausse de 300 $ par mois vous mettrait en difficulté, la stabilité vaut plus qu’un écart de taux.
+        Le détail est dans notre guide <InternalLink slug="hypotheque-taux-fixe-variable-immigrant">taux fixe ou variable</InternalLink>. Avant de rompre un terme en cours pour profiter d’un taux, calculez la{" "}
+        <InternalLink slug="penalite-remboursement-anticipe-hypotheque-ird-immigrant">pénalité de remboursement anticipé</InternalLink> : à l’échéance, il n’y en a pas.
+      </p>
+
+      <h2 className="text-xl font-extrabold text-midnight">Si le nouveau paiement ne passe plus</h2>
+      <p>
+        L’ACFC conseille de communiquer avec votre institution <strong>dès que possible</strong> et indique que les institutions fédérales devraient offrir des mesures d’allègement adaptées à votre situation.
+        Parmi les options qu’elle liste dans{" "}
+        <a href="https://www.canada.ca/fr/agence-consommation-matiere-financiere/services/hypotheques/options-allegement.html" target="_blank" rel="noopener noreferrer" className="text-gold hover:text-gold-dark underline">Options d’allègement hypothécaire</a> :
+      </p>
+      <ul className="space-y-2">
+        <li>prolonger l’amortissement pour réduire le paiement ;</li>
+        <li>passer d’un taux variable à un taux fixe, ou combiner plusieurs taux ;</li>
+        <li>reporter des paiements (généralement jusqu’à 4 mois) ou sauter un paiement ;</li>
+        <li>réemprunter un remboursement anticipé déjà fait ;</li>
+        <li>en dernier recours, vendre selon un plan de vente (habituellement 90 jours ou moins).</li>
+      </ul>
+      <p>
+        La{" "}
+        <a href="https://www.canada.ca/fr/agence-consommation-matiere-financiere/services/industrie/ligne-directrices-commissaire/prets-hypothecaires-circonstances-exceptionnelles.html" target="_blank" rel="noopener noreferrer" className="text-gold hover:text-gold-dark underline">ligne directrice de l’ACFC</a>{" "}
+        sur les prêts hypothécaires dans des circonstances exceptionnelles ajoute qu’un prêteur ne devrait pas vous offrir un taux moins favorable au renouvellement parce que vous ne pouvez pas changer de prêteur,
+        et qu’un allongement d’amortissement devrait être le plus court possible. Un refinancement (emprunter davantage pour consolider des dettes) est une autre piste, avec ses propres règles :
+        voyez <InternalLink slug="hypotheque-refinancement-renouvellement-immigrant">refinancement et renouvellement</InternalLink> et la{" "}
+        <InternalLink slug="marge-credit-hypothecaire-heloc-immigrant-guide">marge de crédit hypothécaire</InternalLink>.
+      </p>
+
+      <h2 className="text-xl font-extrabold text-midnight">Nouvel arrivant : ce qui change au premier renouvellement</h2>
+      <p>
+        Si vous avez acheté peu après votre arrivée, le premier renouvellement est souvent le moment où votre dossier est le plus solide : historique de crédit canadien de plusieurs années,
+        emploi stable, parfois résidence permanente obtenue entre-temps. C’est un argument de négociation, et une raison de comparer les prêteurs plutôt que de signer d’office.
+      </p>
+      <ul className="space-y-2">
+        <li><strong>Vérifiez votre dossier de crédit</strong> avant de magasiner, auprès d’Equifax et de TransUnion (voir <InternalLink slug="construire-credit-canadien-6-mois-immigrant">construire son crédit canadien</InternalLink>).</li>
+        <li><strong>Un changement de statut</strong> (passage d’un permis de travail à la résidence permanente) peut élargir le nombre de prêteurs prêts à vous financer ; signalez-le.</li>
+        <li><strong>Si votre prêt a été accordé par un prêteur non fédéral</strong> (certaines caisses ou prêteurs alternatifs), l’exemption de test de résistance décrite plus haut ne s’applique pas d’office : demandez au nouveau prêteur comment il qualifiera votre dossier.</li>
+      </ul>
+
+      <h2 className="text-xl font-extrabold text-midnight">Questions fréquentes sur le renouvellement hypothécaire</h2>
+      <p><strong>Quand ma banque doit-elle m’envoyer l’avis de renouvellement ?</strong><br />
+        Au moins 21 jours avant la fin du terme, pour un prêteur sous réglementation fédérale, d’après l’ACFC. N’attendez pas cet avis pour comparer : commencez plusieurs mois avant.</p>
+      <p><strong>Que se passe-t-il si je ne réponds pas à la lettre de renouvellement ?</strong><br />
+        Le prêt peut se renouveler automatiquement pour un autre terme, aux conditions proposées, qui ne sont pas forcément les meilleures. L’avis précise si c’est le cas.</p>
+      <p><strong>Dois-je repasser le test de résistance si je change de prêteur ?</strong><br />
+        Pas pour un transfert direct entre institutions fédérales, sans hausse du montant ni de l’amortissement (BSIF, depuis le 21 novembre 2024 ; mesure étendue à certains prêts assurés depuis le 16 décembre 2024). Le prêteur analyse tout de même votre dossier.</p>
+      <p><strong>Combien coûte un changement de prêteur ?</strong><br />
+        Cela dépend des prêteurs : frais de quittance et d’enregistrement, frais de transfert, évaluation, notaire. Demandez un chiffrage écrit et si le nouveau prêteur en rembourse une partie.</p>
+      <p><strong>Y a-t-il une pénalité au renouvellement ?</strong><br />
+        Non si vous changez de prêteur à l’échéance du terme. Une pénalité s’applique quand on rompt le contrat avant la fin du terme.</p>
+      <p><strong>Puis-je emprunter davantage au moment du renouvellement ?</strong><br />
+        Oui, mais c’est alors un refinancement : le prêteur requalifie votre dossier, et en cas de prêt assuré une nouvelle prime peut être due si le montant ou l’amortissement augmente (ACFC).</p>
+
+      <p>
+        Vous préparez un renouvellement ou un premier achat ? Le <a href="/wizard" className="text-gold hover:underline font-semibold">questionnaire gratuit</a> fait le point sur votre dossier et vous envoie un diagnostic par e-mail.
+      </p>
+
+      <p className="text-base text-gray-500">
+        Sources consultées le 8 décembre 2026 : ACFC, « Renouveler votre hypothèque » (page modifiée le 15 octobre 2025) ; ACFC, « Options d’allègement hypothécaire » (modifiée le 15 octobre 2025) ;
+        ACFC, « Ligne directrice sur les prêts hypothécaires existants des consommateurs dans des circonstances exceptionnelles » ; BSIF, lettre du 21 novembre 2024 sur les transferts directs ;
+        BSIF, « Taux admissible minimal pour les prêts hypothécaires non assurés » (modifiée le 29 janvier 2026) ; ministère des Finances, « Transferts directs et assurance de portefeuille » (décembre 2024).
+        Ce guide est informatif et ne remplace pas l’analyse d’un prêteur.
       </p>
 
       <WizardCta variant="dark" />

@@ -480,7 +480,7 @@ export const blogPosts: BlogPost[] = [
     subtitle: "Préparez votre renouvellement et minimisez l'impact sur votre budget.",
     description: "Guide complet du renouvellement hypothécaire au Canada. Comment se préparer, négocier un meilleur taux, éviter le choc de paiement et les options si vous ne pouvez plus payer.",
     category: "Gestion",
-    readTime: "10 min",
+    readTime: "12 min",
     relatedSlugs: ["hypotheque-refinancement-renouvellement-immigrant", "hypotheque-taux-fixe-variable-immigrant", "courtier-hypothecaire-vs-banque-immigrant"],
   },
   // ====== ARTICLE #44 — TAUX HYPOTHÉCAIRES COMPRENDRE ET CHOISIR ======

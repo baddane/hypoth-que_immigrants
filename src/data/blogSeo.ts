@@ -45,7 +45,7 @@ export const blogSeo: Record<string, { seoTitle: string; published: string; upda
   "immeuble-locatif-2-4-logements-schl-income-property-immigrant": { seoTitle: "Acheter un immeuble de 2 à 4 logements avec la SCHL", published: "2026-04-05" },
   "premier-chez-soi-schl-amortissement-30-ans-guide": { seoTitle: "Amortissement 30 ans pour premier acheteur : le guide", published: "2026-04-05" },
   "puis-je-me-permettre-maison-canada-guide-realiste": { seoTitle: "Puis-je me permettre une maison au Canada ?", published: "2026-04-05" },
-  "renouvellement-hypothecaire-guide-eviter-choc-paiement": { seoTitle: "Renouvellement hypothécaire : éviter le choc de paiement", published: "2026-04-05" },
+  "renouvellement-hypothecaire-guide-eviter-choc-paiement": { seoTitle: "Renouvellement hypothécaire : délais, négociation, choc", published: "2026-04-05", updated: "2026-12-08" },
   "taux-hypothecaires-comprendre-choisir-guide": { seoTitle: "Taux hypothécaires au Canada : comprendre et choisir", published: "2026-04-05" },
   "taux-directeur-banque-canada-juin-2026-impact-immigrant": { seoTitle: "Taux directeur à 2,25 % : ce que change juin 2026", published: "2026-06-27" },
   "plan-immigration-2026-2028-impact-hypotheque-nouveaux-arrivants": { seoTitle: "Plan d'immigration 2026-2028 : impact sur l'hypothèque", published: "2026-06-27" },
