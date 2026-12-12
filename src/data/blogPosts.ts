@@ -574,10 +574,10 @@ export const blogPosts: BlogPost[] = [
   {
     slug: "marge-credit-hypothecaire-heloc-immigrant-guide",
     title: "Marge de Crédit Hypothécaire (HELOC) pour Immigrants : Guide Complet",
-    subtitle: "Accédez à la valeur nette de votre maison sans la revendre. Règle du 65 %, admissibilité et pièges à éviter.",
-    description: "Guide de la marge de crédit hypothécaire (HELOC) pour immigrants au Canada. Règle du 65 % de l'OSFI, admissibilité, comparaison avec le refinancement et erreurs fréquentes à éviter.",
+    subtitle: "Accédez à la valeur nette de votre maison sans la revendre : plafonds de 65 % et 80 %, coûts réels, admissibilité et pièges à éviter.",
+    description: "Marge de crédit hypothécaire (HELOC) au Canada : jusqu'à 65 % de la valeur, valeur nette de 20 % ou 35 %, test de résistance, frais, exemple chiffré et comparaison avec le refinancement.",
     category: "Financement",
-    readTime: "9 min",
+    readTime: "10 min",
     wizardVariant: undefined,
     relatedSlugs: ["hypotheque-refinancement-renouvellement-immigrant", "hypotheque-taux-fixe-variable-immigrant", "hypotheque-reer-rap-immigrant-premier-achat"],
   },
