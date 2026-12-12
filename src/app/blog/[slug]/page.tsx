@@ -5,6 +5,7 @@ import { notFound } from "next/navigation";
 import type { Metadata } from "next";
 import { SITE_URL, SITE_NAME } from "@/lib/constants";
 import ChecklistCapture from "@/components/ChecklistCapture";
+import PartnerBox from "@/components/PartnerBox";
 import { blogSeo } from "@/data/blogSeo";
 
 function datesOf(slug: string) {
@@ -128,6 +129,8 @@ export default async function BlogPostPage({ params }: Props) {
             )}
           </div>
         </article>
+
+        <PartnerBox cle={slug} />
 
         <ChecklistCapture source="capture-article" />
 
