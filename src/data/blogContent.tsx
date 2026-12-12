@@ -3985,118 +3985,247 @@ export const blogContentMap: Record<string, React.ReactNode> = {
   "marge-credit-hypothecaire-heloc-immigrant-guide": (
     <>
       <p>
-        Apr&egrave;s quelques ann&eacute;es de propri&eacute;t&eacute;, beaucoup d&rsquo;immigrants d&eacute;couvrent que la valeur de leur maison a grimp&eacute; &mdash; parfois de fa&ccedil;on spectaculaire dans des march&eacute;s tendus comme Toronto ou Vancouver &mdash; sans savoir qu&rsquo;il est possible d&rsquo;acc&eacute;der &agrave; cette valeur nette sans revendre. La <strong>marge de cr&eacute;dit hypoth&eacute;caire</strong> (HELOC, pour <em>home equity line of credit</em>) permet exactement cela. Voici comment elle fonctionne, qui y est vraiment admissible et les pi&egrave;ges les plus fr&eacute;quents pour un nouvel arrivant.
+        Après quelques années de remboursement, une partie de votre maison vous appartient vraiment : c’est la <strong>valeur nette</strong>. La <strong>marge de crédit hypothécaire</strong>
+        (en anglais <em>HELOC</em>, pour <em>home equity line of credit</em>) permet d’emprunter sur cette valeur sans vendre ni refaire tout son prêt.
+        Ce guide explique comment elle fonctionne, combien on peut obtenir, ce qu’elle coûte vraiment, comment elle se compare au refinancement, et à partir de quand elle devient accessible quand on a acheté avec une petite mise de fonds, comme beaucoup de nouveaux arrivants.
       </p>
 
-      <h2>Qu&rsquo;est-ce qu&rsquo;une marge de cr&eacute;dit hypoth&eacute;caire</h2>
+      <h2 className="text-xl font-extrabold text-midnight">Marge de crédit hypothécaire : la réponse courte</h2>
       <p>
-        Une HELOC est un cr&eacute;dit renouvelable garanti par la valeur nette de votre propri&eacute;t&eacute; (la diff&eacute;rence entre la valeur marchande et le solde de votre hypoth&egrave;que). Contrairement &agrave; un pr&ecirc;t traditionnel, vous ne payez des int&eacute;r&ecirc;ts que sur le montant r&eacute;ellement utilis&eacute;, et vous pouvez rembourser puis remprunter librement, un peu comme une carte de cr&eacute;dit &agrave; taux beaucoup plus bas. Deux formes existent au Canada&nbsp;:
+        Une marge de crédit hypothécaire est un crédit renouvelable garanti par votre maison. D’après l’
+        <a href="https://www.canada.ca/fr/agence-consommation-matiere-financiere/services/hypotheques/marge-credit-hypothecaire.html" target="_blank" rel="noopener noreferrer" className="text-gold hover:text-gold-dark underline">Agence de la consommation en matière financière du Canada (ACFC)</a>,
+        on peut emprunter <strong>jusqu’à 65 % de la valeur de la maison</strong> ; il faut plus de 35 % de valeur nette pour une marge autonome, et 20 % pour une marge combinée à une hypothèque.
+        Le taux est généralement variable, et l’on ne paie des intérêts que sur le montant utilisé. Il faut réussir le test de résistance pour l’obtenir.
       </p>
-      <ul>
-        <li><strong>HELOC autonome</strong> &mdash; un produit s&eacute;par&eacute; de votre hypoth&egrave;que, offert par la plupart des banques et coop&eacute;ratives de cr&eacute;dit.</li>
-        <li><strong>Hypoth&egrave;que avec marge int&eacute;gr&eacute;e</strong> (<em>readvanceable mortgage</em>) &mdash; un produit combin&eacute; comme le Scotia STEP, le CIBC Home Power Plan ou le TD Marge Flexible Domicile, o&ugrave; la marge de cr&eacute;dit se lib&egrave;re automatiquement au fur et &agrave; mesure que vous remboursez le capital de votre hypoth&egrave;que.</li>
+
+      <h2 className="text-xl font-extrabold text-midnight">Comment fonctionne une marge de crédit hypothécaire</h2>
+      <p>
+        Le prêteur vous accorde une <strong>limite</strong>, par exemple 60 000 $. Vous retirez ce dont vous avez besoin, quand vous en avez besoin, vous remboursez, et le montant remboursé redevient disponible.
+        C’est le principe d’une marge de crédit ordinaire, à une différence près : la maison sert de garantie, ce qui permet au prêteur de proposer un taux plus bas qu’un crédit non garanti.
+      </p>
+      <p>
+        Selon l’ACFC, le taux est en général variable et fondé sur le <strong>taux préférentiel du prêteur</strong>, auquel on ajoute souvent une marge (l’ACFC donne l’exemple du taux préférentiel plus 1 %).
+        Ce taux bouge lorsque la Banque du Canada modifie son taux directeur. Côté paiements, le prêteur peut n’exiger que les intérêts, ou une partie du capital en plus des intérêts.
+        L’ACFC le rappelle sans détour : si vous ne payez que les intérêts, vous ne remboursez pas la dette.
+      </p>
+      <p>Deux formes existent :</p>
+      <ul className="space-y-2">
+        <li>
+          <strong>La marge autonome</strong> : un produit distinct, qui peut exister sans hypothèque ou à côté d’une hypothèque détenue ailleurs. Il faut plus de 35 % de valeur nette.
+        </li>
+        <li>
+          <strong>La marge combinée à une hypothèque</strong>, parfois appelée « hypothèque réoctroyable » : la marge et le prêt hypothécaire sont réunis chez <strong>le même prêteur</strong>,
+          et le crédit disponible augmente à mesure que vous remboursez le capital de l’hypothèque. Il faut au moins 20 % de valeur nette.
+        </li>
       </ul>
-      <p>
-        Le taux d&rsquo;int&eacute;r&ecirc;t est g&eacute;n&eacute;ralement variable, bas&eacute; sur le taux pr&eacute;f&eacute;rentiel des banques &mdash; consultez notre guide sur les <InternalLink slug="hypotheque-taux-fixe-variable-immigrant">taux fixes et variables</InternalLink> pour comprendre comment ce taux &eacute;volue.
-      </p>
-
-      <h2>Combien pouvez-vous emprunter &mdash; la r&egrave;gle du 65&nbsp;%</h2>
-      <p>
-        Le <a href="https://www.osfi-bsif.gc.ca/en/guidance/guidance-library/final-revised-guideline-b-20-residential-mortgage-underwriting-practices-procedures" target="_blank" rel="noopener noreferrer">Bureau du surintendant des institutions financi&egrave;res (BSIF)</a> impose une limite stricte&nbsp;: la portion non amortissante d&rsquo;une HELOC ne peut d&eacute;passer <strong>65&nbsp;% de la valeur de la propri&eacute;t&eacute;</strong>. Au-del&agrave; de ce seuil, tout cr&eacute;dit suppl&eacute;mentaire garanti par la maison doit &ecirc;tre amorti comme une hypoth&egrave;que classique.
-      </p>
-      <table>
-        <thead>
-          <tr>
-            <th>Type de produit</th>
-            <th>Valeur nette minimale requise</th>
-            <th>Limite maximale de la HELOC</th>
-          </tr>
-        </thead>
-        <tbody>
-          <tr>
-            <td><strong>HELOC autonome</strong> (sans hypoth&egrave;que active)</td>
-            <td>35&nbsp;% de la valeur de la propri&eacute;t&eacute;</td>
-            <td>65&nbsp;% de la valeur (LTV)</td>
-          </tr>
-          <tr>
-            <td><strong>HELOC combin&eacute;e &agrave; une hypoth&egrave;que</strong></td>
-            <td>20&nbsp;% de la valeur de la propri&eacute;t&eacute;</td>
-            <td>65&nbsp;% en marge + solde hypoth&eacute;caire, jusqu&rsquo;&agrave; 80&nbsp;% combin&eacute;</td>
-          </tr>
-        </tbody>
-      </table>
-      <p>
-        En clair&nbsp;: avec une mise de fonds de 5&nbsp;% ou 10&nbsp;% comme le permet le <InternalLink slug="programme-schl-nouveaux-arrivants-guide-complet">programme SCHL Nouveaux Arrivants</InternalLink>, vous n&rsquo;avez pas encore assez de valeur nette pour ouvrir une HELOC. Il faut g&eacute;n&eacute;ralement plusieurs ann&eacute;es de remboursement du capital &mdash; ou une hausse notable de la valeur marchande &mdash; avant d&rsquo;atteindre le seuil des 20&nbsp;%.
-      </p>
 
       <WizardCta />
 
-      <h2>Admissibilit&eacute; pour un immigrant r&eacute;cent</h2>
+      <h2 className="text-xl font-extrabold text-midnight">Combien peut-on emprunter : 65 % et 80 %</h2>
       <p>
-        Le statut d&rsquo;immigration n&rsquo;affecte pas directement les r&egrave;gles d&rsquo;admissibilit&eacute; &agrave; une HELOC&nbsp;: un pr&ecirc;teur applique les m&ecirc;mes crit&egrave;res &agrave; tout propri&eacute;taire, qu&rsquo;il soit citoyen, r&eacute;sident permanent ou travailleur temporaire. Ce qui limite r&eacute;ellement l&rsquo;acc&egrave;s pour un nouvel arrivant, ce sont trois facteurs concrets&nbsp;:
+        Deux plafonds se superposent. Le premier vient de la
+        <a href="https://www.osfi-bsif.gc.ca/fr/print/pdf/node/574" target="_blank" rel="noopener noreferrer" className="text-gold hover:text-gold-dark underline"> ligne directrice B-20 du Bureau du surintendant des institutions financières (BSIF)</a> :
+        la partie <strong>non amortie</strong> (renouvelable) d’un crédit garanti par une maison est limitée à <strong>65 % de la valeur</strong> du bien.
+        Une somme au-delà de 65 % peut être accordée, mais elle doit être amortie, c’est-à-dire remboursée selon un calendrier comme une hypothèque.
       </p>
-      <ul>
-        <li><strong>La valeur nette accumul&eacute;e</strong> &mdash; comme vu ci-dessus, il faut du temps ou une mise de fonds substantielle pour d&eacute;passer 20&nbsp;% de valeur nette.</li>
-        <li><strong>Le dossier de cr&eacute;dit et le revenu</strong> &mdash; le pr&ecirc;teur r&eacute;&eacute;value votre <InternalLink slug="hypotheque-score-credit-minimum-immigrant">score de cr&eacute;dit</InternalLink> et votre capacit&eacute; de remboursement au moment de la demande, comme pour tout nouveau cr&eacute;dit.</li>
-        <li><strong>Le stress test</strong> &mdash; les HELOC sont aussi soumises au taux de qualification major&eacute;, m&ecirc;me si le taux contractuel est plus bas.</li>
+      <p>
+        Le second est le seuil de <strong>80 %</strong> : un prêt dont le rapport prêt-valeur dépasse 80 % doit être assuré, et l’ACFC indique qu’on peut généralement emprunter jusqu’à 80 % de la valeur de sa maison
+        en mobilisant sa valeur nette. Dans une marge combinée, l’hypothèque et la marge réunies restent donc sous 80 % de la valeur, et la portion renouvelable sous 65 %.
+      </p>
+      <div className="overflow-x-auto">
+        <table>
+          <thead>
+            <tr>
+              <th>Produit</th>
+              <th>Valeur nette exigée (ACFC)</th>
+              <th>Plafond</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td><strong>Marge autonome</strong></td>
+              <td>Plus de 35 % de la valeur</td>
+              <td>65 % de la valeur pour la marge</td>
+            </tr>
+            <tr>
+              <td><strong>Marge combinée à une hypothèque</strong></td>
+              <td>20 % de la valeur</td>
+              <td>Total sous 80 %, dont au plus 65 % en crédit renouvelable</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+
+      <h2 className="text-xl font-extrabold text-midnight">Exemple chiffré : ce que coûte vraiment la marge</h2>
+      <p>
+        Prenons l’exemple de l’ACFC : une maison évaluée à <strong>500 000 $</strong>, avec <strong>200 000 $</strong> encore dus sur l’hypothèque. La valeur nette est de 300 000 $, soit 60 % de la valeur.
+      </p>
+      <ul className="space-y-2">
+        <li>Plafond global de 80 % : 400 000 $. Moins le solde de 200 000 $, il reste <strong>jusqu’à 200 000 $</strong> de crédit envisageable.</li>
+        <li>Plafond renouvelable de 65 % : 325 000 $. La partie renouvelable ne peut pas dépasser ce montant : tout ce qui dépasse 65 % de la valeur (ici les 75 000 $ entre 325 000 $ et 400 000 $) doit être amorti, ce que l’hypothèque de 200 000 $, elle-même amortie, couvre déjà.</li>
+        <li>Le prêteur fixe ensuite la limite réelle selon votre revenu, vos dettes et le test de résistance : le plafond réglementaire est un maximum, pas un droit.</li>
       </ul>
       <p>
-        Pour la plupart des immigrants ayant achet&eacute; avec 5&nbsp;% de mise de fonds, la HELOC devient une option r&eacute;aliste seulement apr&egrave;s quelques ann&eacute;es &mdash; souvent en m&ecirc;me temps que la p&eacute;riode o&ugrave; le dossier de cr&eacute;dit canadien est bien &eacute;tabli, comme d&eacute;crit dans notre guide pour <InternalLink slug="construire-credit-canadien-6-mois-immigrant">construire son cr&eacute;dit canadien</InternalLink>.
+        Supposons maintenant que vous utilisiez <strong>40 000 $</strong> pour une rénovation, à un taux hypothétique de 7 % (à remplacer par le taux qu’on vous propose). Calcul indicatif :
+      </p>
+      <div className="overflow-x-auto">
+        <table>
+          <thead>
+            <tr>
+              <th>Façon de rembourser</th>
+              <th>Paiement mensuel</th>
+              <th>Intérêts payés sur 5 ans</th>
+              <th>Dette restante après 5 ans</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td>Intérêts seulement, à 7 %</td>
+              <td>environ 233 $</td>
+              <td>environ 14 000 $</td>
+              <td>40 000 $</td>
+            </tr>
+            <tr>
+              <td>Remboursement complet en 5 ans, à 7 %</td>
+              <td>environ 792 $</td>
+              <td>environ 7 500 $</td>
+              <td>0 $</td>
+            </tr>
+            <tr>
+              <td>Intérêts seulement, si le taux passe à 9 %</td>
+              <td>environ 300 $</td>
+              <td>jusqu’à 18 000 $</td>
+              <td>40 000 $</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+      <p>
+        La leçon : la marge est bon marché <em>par mois</em>, mais elle coûte cher si l’on se contente du paiement minimum. Fixez-vous un calendrier de remboursement dès le premier retrait,
+        comme le recommande l’ACFC, et vérifiez que le paiement complet tient dans vos ratios avec le <a href="/outils/calculateur-abd-atd" className="text-gold hover:underline font-semibold">calculateur ABD/ATD</a>.
       </p>
 
-      <h2>HELOC, refinancement ou pr&ecirc;t personnel&nbsp;: quelle option choisir</h2>
-      <table>
-        <thead>
-          <tr>
-            <th>Crit&egrave;re</th>
-            <th>HELOC</th>
-            <th>Refinancement</th>
-            <th>Pr&ecirc;t personnel</th>
-          </tr>
-        </thead>
-        <tbody>
-          <tr>
-            <td>Garantie</td>
-            <td>Valeur nette de la maison</td>
-            <td>Valeur nette de la maison</td>
-            <td>Aucune (non garanti)</td>
-          </tr>
-          <tr>
-            <td>Type de taux</td>
-            <td>Variable, sur montant utilis&eacute;</td>
-            <td>Fixe ou variable, sur montant total</td>
-            <td>Fixe, plus &eacute;lev&eacute;</td>
-          </tr>
-          <tr>
-            <td>P&eacute;nalit&eacute;</td>
-            <td>Aucune pour ouverture</td>
-            <td>P&eacute;nalit&eacute; possible si rupture du terme actuel</td>
-            <td>Aucune</td>
-          </tr>
-          <tr>
-            <td>Flexibilit&eacute;</td>
-            <td>Renouvelable, retraits multiples</td>
-            <td>Montant fixe vers&eacute; une fois</td>
-            <td>Montant fixe vers&eacute; une fois</td>
-          </tr>
-        </tbody>
-      </table>
-      <p>
-        Le <InternalLink slug="hypotheque-refinancement-renouvellement-immigrant">refinancement</InternalLink> reste souvent pr&eacute;f&eacute;rable pour un montant important et connu d&rsquo;avance (r&eacute;novation majeure, par exemple), tandis que la HELOC convient mieux &agrave; des besoins ponctuels ou r&eacute;currents o&ugrave; vous ne voulez payer des int&eacute;r&ecirc;ts que sur ce que vous utilisez r&eacute;ellement.
-      </p>
-
-      <h2>Utilisations courantes et pi&egrave;ges &agrave; &eacute;viter</h2>
-      <p>
-        Les immigrants propri&eacute;taires utilisent le plus souvent leur HELOC pour financer des r&eacute;novations, constituer la mise de fonds d&rsquo;un premier <InternalLink slug="acheter-duplex-triplex-immigrant-mise-de-fonds">immeuble locatif</InternalLink>, ou soutenir un proche parrain&eacute; nouvellement arriv&eacute;. Quelques erreurs reviennent cependant fr&eacute;quemment&nbsp;:
-      </p>
-      <ul>
-        <li><strong>Sous-estimer le risque de taux variable</strong> &mdash; une hausse du taux directeur augmente imm&eacute;diatement vos paiements d&rsquo;int&eacute;r&ecirc;t, contrairement &agrave; une hypoth&egrave;que &agrave; taux fixe.</li>
-        <li><strong>Emprunter jusqu&rsquo;&agrave; la limite des 80&nbsp;% combin&eacute;s</strong> &mdash; cela laisse tr&egrave;s peu de coussin si la valeur de la propri&eacute;t&eacute; baisse ou si vous devez vendre rapidement.</li>
-        <li><strong>Utiliser la marge pour des d&eacute;penses courantes non essentielles</strong> &mdash; une HELOC devrait financer des projets qui pr&eacute;servent ou augmentent votre valeur nette, pas combler un manque de tr&eacute;sorerie r&eacute;current.</li>
-        <li><strong>Oublier qu&rsquo;elle reste un cr&eacute;dit garanti par votre maison</strong> &mdash; en cas de d&eacute;faut de paiement prolong&eacute;, le pr&ecirc;teur peut engager une proc&eacute;dure de saisie, tout comme pour une hypoth&egrave;que.</li>
+      <h2 className="text-xl font-extrabold text-midnight">Les frais à prévoir</h2>
+      <p>L’ACFC liste les frais qui peuvent s’appliquer à l’ouverture puis pendant la vie de la marge :</p>
+      <ul className="space-y-2">
+        <li>l’évaluation de la maison ;</li>
+        <li>les frais juridiques pour enregistrer la garantie sur la propriété (au Québec, l’acte est reçu par un notaire) et la recherche de titres ;</li>
+        <li>des frais administratifs ou mensuels selon les prêteurs ;</li>
+        <li>des frais d’annulation et de quittance lorsque vous fermez la marge.</li>
       </ul>
       <p>
-        Sources officielles&nbsp;: <a href="https://www.canada.ca/en/financial-consumer-agency/services/mortgages/home-equity-line-credit.html" target="_blank" rel="noopener noreferrer">Agence de la consommation en mati&egrave;re financi&egrave;re du Canada &mdash; Marge de cr&eacute;dit garantie par la valeur domiciliaire</a> et <a href="https://www.osfi-bsif.gc.ca/en/guidance/guidance-library/final-revised-guideline-b-20-residential-mortgage-underwriting-practices-procedures" target="_blank" rel="noopener noreferrer">BSIF &mdash; Ligne directrice B-20</a>.
+        Demandez un chiffrage écrit avant de signer : pour un besoin ponctuel et modeste, ces frais peuvent annuler l’avantage du taux plus bas.
+      </p>
+
+      <h2 className="text-xl font-extrabold text-midnight">Marge de crédit, refinancement ou prêt personnel</h2>
+      <div className="overflow-x-auto">
+        <table>
+          <thead>
+            <tr>
+              <th>Critère</th>
+              <th>Marge hypothécaire</th>
+              <th>Refinancement</th>
+              <th>Prêt personnel</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td>Garantie</td>
+              <td>La maison</td>
+              <td>La maison</td>
+              <td>Aucune</td>
+            </tr>
+            <tr>
+              <td>Versement des fonds</td>
+              <td>À la demande, renouvelable</td>
+              <td>Une fois, montant fixe</td>
+              <td>Une fois, montant fixe</td>
+            </tr>
+            <tr>
+              <td>Taux</td>
+              <td>Généralement variable, sur le montant utilisé</td>
+              <td>Fixe ou variable, sur tout le prêt</td>
+              <td>Souvent plus élevé (non garanti)</td>
+            </tr>
+            <tr>
+              <td>Remboursement</td>
+              <td>Intérêts seulement possible</td>
+              <td>Amorti, comme une hypothèque</td>
+              <td>Amorti sur quelques années</td>
+            </tr>
+            <tr>
+              <td>Point de vigilance</td>
+              <td>Discipline de remboursement</td>
+              <td>Pénalité si l’on rompt le terme en cours</td>
+              <td>Coût total</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+      <p>
+        Le <InternalLink slug="hypotheque-refinancement-renouvellement-immigrant">refinancement</InternalLink> convient mieux à un gros montant connu d’avance, que l’on veut rembourser sur une longue durée.
+        Le meilleur moment pour l’envisager est souvent l’échéance du terme, sans pénalité : voir notre guide du <InternalLink slug="renouvellement-hypothecaire-guide-eviter-choc-paiement">renouvellement hypothécaire</InternalLink>.
+        La marge convient à des besoins étalés ou incertains (travaux par étapes, coussin pour imprévus) où l’on ne veut payer des intérêts que sur ce qui sert vraiment.
+      </p>
+
+      <h2 className="text-xl font-extrabold text-midnight">Nouvel arrivant : quand la marge devient-elle possible ?</h2>
+      <p>
+        Le statut d’immigration n’est pas un critère en soi : le prêteur examine la valeur nette, le revenu, les dettes et le dossier de crédit, comme pour tout propriétaire. Mais trois réalités repoussent souvent l’échéance pour un nouvel arrivant :
+      </p>
+      <ul className="space-y-2">
+        <li>
+          <strong>La valeur nette de départ est faible.</strong> Avec une mise de fonds de 5 % ou 10 %, comme le permet un prêt assuré (voir le <InternalLink slug="programme-schl-nouveaux-arrivants-guide-complet">programme SCHL pour nouveaux arrivants</InternalLink>),
+          vous êtes loin des 20 % exigés pour une marge combinée. Il faut des années de remboursement, une hausse de la valeur de la maison, ou des remboursements anticipés pour y arriver.
+        </li>
+        <li>
+          <strong>Le dossier de crédit est jeune.</strong> La marge est un nouveau crédit : le prêteur regarde votre <InternalLink slug="hypotheque-score-credit-minimum-immigrant">pointage de crédit</InternalLink> au moment de la demande.
+          Quelques années d’historique canadien propre changent beaucoup la réponse (voir <InternalLink slug="construire-credit-canadien-6-mois-immigrant">construire son crédit canadien</InternalLink>).
+        </li>
+        <li>
+          <strong>Le test de résistance s’applique.</strong> L’ACFC indique qu’il faut prouver sa capacité de payer à un taux admissible. Pour les prêts non assurés, le BSIF fixe ce taux au plus élevé entre votre taux contractuel majoré de 2 % et 5,25 %.
+          Testez votre marge de manœuvre avec le <a href="/outils/simulateur-stress-test" className="text-gold hover:underline font-semibold">simulateur de test de résistance</a>.
+        </li>
+      </ul>
+      <p>
+        Une bonne pratique : demander, dès l’achat, si le prêteur propose une hypothèque réoctroyable, sans l’activer tout de suite. Elle pourra servir plus tard, quand la valeur nette aura atteint 20 %, sans avoir à changer de prêteur.
+      </p>
+
+      <h2 className="text-xl font-extrabold text-midnight">Utilisations sensées et pièges à éviter</h2>
+      <p>
+        Les usages qui ont du sens sont ceux qui préservent ou augmentent votre patrimoine : des rénovations, un coussin pour un vrai imprévu, ou la mise de fonds d’un <InternalLink slug="acheter-duplex-triplex-immigrant-mise-de-fonds">duplex ou triplex</InternalLink> si le projet tient debout sans cette marge.
+        Les pièges que l’ACFC signale sont, eux, toujours les mêmes :
+      </p>
+      <ul className="space-y-2">
+        <li><strong>La hausse des taux</strong> : le taux suit le taux préférentiel, et votre paiement monte aussitôt (voir <InternalLink slug="hypotheque-taux-fixe-variable-immigrant">taux fixe ou variable</InternalLink>).</li>
+        <li><strong>Le paiement minimum</strong> : payer seulement les intérêts ne fait pas baisser la dette.</li>
+        <li><strong>L’accès trop facile</strong> : une marge toujours disponible pousse à financer des dépenses courantes avec sa maison.</li>
+        <li><strong>La baisse de la valeur nette</strong> : si le marché recule alors que la marge est pleine, il reste peu de marge de manœuvre pour vendre ou renouveler.</li>
+        <li><strong>La garantie</strong> : en cas de défaut, le prêteur peut prendre possession de la maison. Et si vous vendez, la marge doit être remboursée.</li>
+      </ul>
+
+      <h2 className="text-xl font-extrabold text-midnight">Questions fréquentes sur la marge de crédit hypothécaire</h2>
+      <p><strong>Quel pourcentage de ma maison puis-je emprunter avec une marge hypothécaire ?</strong><br />
+        Jusqu’à 65 % de la valeur pour la partie renouvelable, selon l’ACFC et la ligne directrice B-20 du BSIF. Combinée à une hypothèque, la dette totale reste généralement sous 80 % de la valeur.</p>
+      <p><strong>Faut-il passer le test de résistance pour une marge de crédit hypothécaire ?</strong><br />
+        Oui. L’ACFC précise qu’il faut démontrer sa capacité de faire les paiements à un taux admissible pour être approuvé par une banque.</p>
+      <p><strong>Le taux d’une marge hypothécaire est-il fixe ?</strong><br />
+        Généralement non : il est variable et fondé sur le taux préférentiel du prêteur, souvent majoré. Il change quand la Banque du Canada modifie son taux directeur.</p>
+      <p><strong>Puis-je ouvrir une marge si j’ai acheté avec 5 % de mise de fonds ?</strong><br />
+        Pas tout de suite : il faut au moins 20 % de valeur nette pour une marge combinée, et plus de 35 % pour une marge autonome. On y arrive par le remboursement du capital, la hausse de la valeur ou des remboursements anticipés.</p>
+      <p><strong>Quelle différence entre une marge hypothécaire et un refinancement ?</strong><br />
+        La marge est renouvelable et l’on ne paie des intérêts que sur ce qu’on utilise. Le refinancement remplace votre prêt par un prêt plus gros, versé en une fois et amorti ; rompu en cours de terme, il peut entraîner une pénalité.</p>
+      <p><strong>Que se passe-t-il si je vends la maison ?</strong><br />
+        Le solde de la marge doit être remboursé à la vente, comme l’hypothèque, et des frais de quittance peuvent s’appliquer.</p>
+
+      <p>
+        Vous voulez savoir où en est votre dossier avant de demander une marge ou d’acheter ? Le <a href="/wizard" className="text-gold hover:underline font-semibold">questionnaire gratuit</a> fait le point sur votre situation et vous envoie un diagnostic par e-mail.
+      </p>
+
+      <p className="text-base text-gray-500">
+        Sources consultées le 12 décembre 2026 : ACFC, « Marges de crédit hypothécaires » (page modifiée le 15 octobre 2025) ; ACFC, « Emprunter sur la valeur nette de votre maison » (modifiée le 15 octobre 2025) ;
+        BSIF, ligne directrice B-20 « Pratiques et procédures de souscription de prêts hypothécaires résidentiels » ; BSIF, « Clarification on the Treatment of Innovative Real Estate Secured Lending Products under Guideline B-20 » ;
+        BSIF, « Taux admissible minimal pour les prêts hypothécaires non assurés » (modifiée le 29 janvier 2026). L’exemple chiffré utilise un taux hypothétique et donne des ordres de grandeur.
+        Ce guide est informatif et ne remplace pas l’analyse d’un prêteur.
       </p>
 
       <WizardCta variant="dark" />

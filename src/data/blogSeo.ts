@@ -54,7 +54,7 @@ export const blogSeo: Record<string, { seoTitle: string; published: string; upda
   "revision-interdiction-achat-non-canadien-2027-nouvelles-regles": { seoTitle: "Fin de l'interdiction d'achat pour non-Canadiens en 2027 ?", published: "2026-06-27" },
   "numero-assurance-sociale-nas-hypotheque-immigrant": { seoTitle: "NAS temporaire (série 9) et hypothèque : ce qu'il faut savoir", published: "2026-07-14" },
   "hypotheque-nouveau-resident-permanent-guide-complet": { seoTitle: "Hypothèque pour nouveau résident permanent", published: "2026-07-16" },
-  "marge-credit-hypothecaire-heloc-immigrant-guide": { seoTitle: "Marge de crédit hypothécaire (HELOC) : le guide", published: "2026-07-20" },
+  "marge-credit-hypothecaire-heloc-immigrant-guide": { seoTitle: "Marge de crédit hypothécaire : 65 %, coûts, admissibilité", published: "2026-07-20", updated: "2026-12-12" },
   "hypotheque-saskatchewan-immigrants-regina-saskatoon": { seoTitle: "Hypothèque en Saskatchewan (Regina, Saskatoon)", published: "2026-07-28" },
   "hypotheque-nouvelle-ecosse-immigrants-halifax-atlantique": { seoTitle: "Hypothèque en Nouvelle-Écosse et au Canada atlantique", published: "2026-08-26" },
   "offre-achat-conditions-inspection-preachat-immigrant": { seoTitle: "Offre d'achat : conditions, inspection et financement", published: "2026-09-30" },
