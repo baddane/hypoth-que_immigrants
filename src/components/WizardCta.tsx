@@ -24,7 +24,7 @@ export default function WizardCta({
         {title ?? (isDark ? "Prêt à passer à l'action ?" : "Découvrez vos options personnalisées")}
       </p>
       <p className={`text-sm mb-3 ${isDark ? "text-gray-400" : "text-gray-500"}`}>
-        {description ?? "Notre wizard gratuit analyse votre situation en 5 minutes et vous connecte aux meilleurs courtiers spécialisés."}
+        {description ?? "Notre wizard gratuit analyse votre situation en 5 minutes et vous envoie par e-mail les programmes adaptés à votre statut."}
       </p>
       <Link
         href={href}

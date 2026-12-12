@@ -227,18 +227,35 @@ export const outreachContacts: OutreachContact[] = [
   },
 ];
 
+// Message de démarchage des courtiers (révisé le 12/12/2026).
+// Règles : honnête sur le volume (site récent), contrepartie dès la première
+// demande (jamais de dossier offert), consentement écrit du demandeur, et
+// renvoi aux règles de l'autorité du courtier. Au Québec, la rétribution
+// d'une indication de client par un non-inscrit est encadrée par l'AMF : on y
+// propose l'encart mis en avant (publicité à prix fixe) plutôt que la
+// rémunération par dossier. Jamais d'appel ni de WhatsApp : tout par e-mail.
 export const OUTREACH_DEFAULT_SUBJECT =
-  "Partenariat — leads hypothécaires qualifiés (immigrants au Canada)";
+  "Demandes d'hypothèque de nouveaux arrivants : proposition de partenariat";
 
 export const OUTREACH_DEFAULT_BODY = `Bonjour {{partner}},
 
-Nous exploitons **guide-hypotheque.ca**, un guide de référence pour les immigrants qui cherchent une hypothèque au Canada. Nous générons des leads qualifiés (préapprobation, profil, statut d'immigration, province) et cherchons des partenaires pour la mise en relation.
+Nous publions **guide-hypotheque.ca**, un guide en français consacré à l'hypothèque des nouveaux arrivants au Canada : statut d'immigration, crédit sans historique canadien, mise de fonds venue de l'étranger, programmes SCHL. Le site propose des calculateurs (montant empruntable, prime SCHL, test de résistance) et un questionnaire de préapprobation.
 
-Seriez-vous ouverts à un échange sur un partenariat (commission par lead ou par dossier financé) ?
+À la fin de ce questionnaire, le demandeur peut accepter, par une case qu'il coche lui-même, d'être mis en relation avec **un seul** courtier. Nous cherchons ce courtier pour les dossiers de votre région.
 
-Au plaisir d'échanger,
-L'équipe Guide Hypothèque
-guide-hypotheque.ca
+Ce que vous recevez pour chaque demande, par e-mail : statut d'immigration, province, revenu, mise de fonds, état du crédit, temps passé au Canada, coordonnées et accord écrit du demandeur. Une demande n'est transmise qu'à un seul cabinet.
+
+Deux formules, au choix :
+
+- **Par demande transmise** : 50 $ CA par demande qualifiée, facturés chaque mois. Vous ne payez que ce que vous recevez.
+- **Encart mis en avant** : votre cabinet présenté sur les guides de votre province, 99 $ CA par mois, sans engagement de durée.
+
+Le site est récent : nous ne promettons pas de volume. C'est pourquoi la première formule ne vous engage à rien tant qu'aucune demande n'arrive. Nous vous laissons vérifier laquelle convient aux règles de votre autorité (FSRA, BCFSA, AMF…), qui encadrent la rémunération des indications de clients.
+
+Si l'une des deux vous intéresse, répondez simplement à cet e-mail en indiquant la ou les provinces couvertes et la langue de travail de votre équipe.
+
+**L'équipe guide-hypotheque.ca**
+contact@guide-hypotheque.ca
 
 ---
-Vous recevez ce message car votre organisation propose un programme de partenariat/affiliation hypothécaire. Pour ne plus être contacté, répondez simplement « STOP ».`;
+Vous recevez ce message parce que votre cabinet accompagne des nouveaux arrivants dans leur projet hypothécaire. Pour ne plus être contacté, répondez « STOP ».`;
