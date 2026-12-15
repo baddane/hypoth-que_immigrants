@@ -32,7 +32,7 @@ Source : audit OpenSEO + Search Console du 02/12/2026 (fil « Remonter le SEO de
 | 1 | Étoffer | preapprobation-hypotheque-immigrant | préapprobation hypothécaire (720, KD 8) ; préautorisation (480) ; préqualification (320) | fait 2026-12-05 |
 | 2 | Étoffer | renouvellement-hypothecaire-guide-eviter-choc-paiement | renouvellement hypothécaire (154 impr. en 3 mois, pos. 61) | fait 2026-12-08 |
 | 3 | Étoffer | marge-credit-hypothecaire-heloc-immigrant-guide | marge hypothécaire (480, KD 0) | fait 2026-12-12 |
-| 4 | Étoffer | courtier-hypothecaire-vs-banque-immigrant | courtier hypothécaire ou banque ; agent hypothécaire (210) | à faire |
+| 4 | Étoffer | courtier-hypothecaire-vs-banque-immigrant | courtier hypothécaire ou banque ; agent hypothécaire (210) | fait 2026-12-15 |
 | 5 | Créer | transferer-hypotheque-portabilite | transférer une hypothèque (110, KD 0) ; transfert prime SCHL | à faire |
 | 6 | Étoffer | hypotheque-francophone-quebec | hypothèque Québec, notaire, taxe de bienvenue | à faire |
 | 7 | Étoffer | assurance-hypothecaire-schl-primes-guide-2026 | prime SCHL (590, KD 13) — renvoyer vers le calculateur | à faire |

@@ -349,12 +349,12 @@ export const blogPosts: BlogPost[] = [
   {
     slug: "courtier-hypothecaire-vs-banque-immigrant",
     title: "Courtier Hypothécaire vs Banque : Quel Choix pour un Immigrant au Canada",
-    subtitle: "Un courtier accède à 30+ prêteurs et comprend mieux les dossiers atypiques d'immigrants.",
-    description: "Comparaison courtier hypothécaire vs banque pour immigrants. Avantages, coûts, accès aux prêteurs et pourquoi un courtier spécialisé change tout.",
+    subtitle: "Qui paie le courtier, ce qu'il doit vous divulguer, ce que vaut une deuxième offre et comment vérifier son permis.",
+    description: "Courtier hypothécaire ou banque : rémunération, obligations (AMF, ARSF), exemple chiffré de deux offres, cas des nouveaux arrivants et vérification du permis.",
     category: "Processus",
-    readTime: "8 min",
+    readTime: "12 min",
     wizardVariant: undefined,
-    relatedSlugs: ["preapprobation-hypotheque-immigrant", "hypotheque-taux-fixe-variable-immigrant", "hypotheque-travailleur-temporaire-5pourcent"],
+    relatedSlugs: ["preapprobation-hypotheque-immigrant", "hypotheque-taux-fixe-variable-immigrant", "penalite-remboursement-anticipe-hypotheque-ird-immigrant"],
   },
   // ====== ARTICLE #30 — APRÈS FAILLITE ======
   {
