@@ -33,7 +33,7 @@ export const blogSeo: Record<string, { seoTitle: string; published: string; upda
   "acheter-duplex-triplex-immigrant-mise-de-fonds": { seoTitle: "Acheter un duplex ou triplex : mise de fonds et financement", published: "2026-04-04" },
   "construire-credit-canadien-6-mois-immigrant": { seoTitle: "Bâtir son crédit au Canada en 6 mois : plan d'action", published: "2026-04-04" },
   "transferer-mise-de-fonds-etranger-canada": { seoTitle: "Transférer sa mise de fonds de l'étranger : preuves exigées", published: "2026-04-04" },
-  "courtier-hypothecaire-vs-banque-immigrant": { seoTitle: "Courtier hypothécaire ou banque : que choisir ?", published: "2026-04-04" },
+  "courtier-hypothecaire-vs-banque-immigrant": { seoTitle: "Courtier hypothécaire ou banque : qui choisir en 2026 ?", published: "2026-04-04", updated: "2026-12-15" },
   "hypotheque-apres-faillite-mauvais-credit-immigrant": { seoTitle: "Hypothèque après une faillite ou avec un mauvais crédit", published: "2026-04-04" },
   "assurance-habitation-immigrant-guide": { seoTitle: "Assurance habitation : ce qu'il faut avant la signature", published: "2026-04-04" },
   "hypotheque-refugie-personne-protegee-canada": { seoTitle: "Hypothèque pour réfugié ou personne protégée au Canada", published: "2026-04-04" },

@@ -2385,61 +2385,167 @@ export const blogContentMap: Record<string, React.ReactNode> = {
   "courtier-hypothecaire-vs-banque-immigrant": (
     <>
       <p>
-        La plupart des immigrants vont directement à leur banque pour demander une hypothèque. Pourtant, un
-        <strong> courtier hypothécaire</strong> accède à 30+ prêteurs et peut souvent obtenir de <strong>meilleurs taux
-        et conditions</strong>, surtout pour les dossiers atypiques d&apos;immigrants.
+        Pour financer un premier achat au Canada, deux portes s’offrent à vous : aller voir directement une banque ou une caisse, ou passer par un <strong>courtier hypothécaire</strong>, qui présente votre dossier à plusieurs prêteurs.
+        Ce guide compare les deux de façon concrète : qui fait quoi, qui paie qui, ce que la loi impose au courtier, un exemple chiffré de ce que rapporte la comparaison des offres, et les situations où l’une ou l’autre option est la plus logique quand on est nouvel arrivant.
       </p>
 
-      <h2 className="text-xl font-extrabold text-midnight">Courtier vs banque : comparaison</h2>
+      <h2 className="text-xl font-extrabold text-midnight">Courtier hypothécaire ou banque : la réponse courte</h2>
+      <p>
+        Un courtier hypothécaire est un intermédiaire autorisé qui compare les offres de <strong>plusieurs prêteurs</strong> ; une banque ne vous propose que <strong>ses propres produits</strong>.
+        Dans la plupart des cas, le courtier est rémunéré par le prêteur, mais ce n’est pas automatique : au Québec, l’
+        <a href="https://lautorite.qc.ca/grand-public/finances-personnelles/prets-hypothecaires/le-courtier-hypothecaire-residentiel" target="_blank" rel="noopener noreferrer" className="text-gold hover:text-gold-dark underline">Autorité des marchés financiers (AMF)</a> l’oblige à vous expliquer <strong>par écrit</strong> comment il est payé avant de vous servir.
+        Le bon réflexe, quel que soit votre choix : obtenir au moins deux offres écrites et les comparer sur le taux, les pénalités et les privilèges de remboursement.
+      </p>
+
+      <h2 className="text-xl font-extrabold text-midnight">Ce que fait un courtier, ce que fait la banque</h2>
+      <p>
+        L’<a href="https://www.canada.ca/fr/agence-consommation-matiere-financiere/services/hypotheques/choisir-hypotheque.html" target="_blank" rel="noopener noreferrer" className="text-gold hover:text-gold-dark underline">Agence de la consommation en matière financière du Canada (ACFC)</a> le résume simplement :
+        les prêts hypothécaires sont offerts par les banques, les coopératives de crédit et d’autres institutions financières, et les courtiers hypothécaires « offrent également des prêts en reliant les emprunteurs avec les prêteurs hypothécaires ».
+        Le courtier ne prête donc pas lui-même : l’AMF précise d’ailleurs que votre courtier hypothécaire ne peut pas vous prêter d’argent.
+      </p>
+      <p>
+        <strong>À la banque</strong>, vous traitez avec un employé (conseiller en succursale ou spécialiste hypothécaire qui se déplace) qui ne peut proposer que les produits de son employeur. Il peut négocier un rabais sur le taux affiché, mais il ne vous dira pas que le prêteur d’en face fait mieux.
+      </p>
+      <p>
+        <strong>Chez un courtier</strong>, vous remplissez une seule demande, il analyse votre profil, puis la soumet au prêteur, ou aux prêteurs, dont les critères conviennent : grandes banques, prêteurs dits monolignes (qui ne font que de l’hypothèque), coopératives et, pour les dossiers refusés ailleurs, prêteurs alternatifs.
+        L’AMF ajoute qu’un courtier peut même vous déconseiller d’emprunter si vous n’en avez pas les moyens.
+      </p>
+      <p>
+        Attention au vocabulaire : « agent hypothécaire » ne désigne pas la même chose partout. En Ontario, c’est un titre réglementé (agent en hypothèques, qui travaille sous un courtier dans une maison de courtage titulaire d’un permis) ; dans le langage courant, on l’emploie aussi pour le spécialiste hypothécaire d’une banque.
+        Demandez toujours à la personne si elle travaille pour un seul prêteur ou pour vous auprès de plusieurs.
+      </p>
+
       <div className="overflow-x-auto">
-        <table className="w-full text-sm border-collapse">
+        <table className="w-full text-base border-collapse">
           <thead>
             <tr className="border-b border-gray-200">
               <th className="text-left py-2 pr-4">Critère</th>
               <th className="text-left py-2 pr-4">Courtier hypothécaire</th>
-              <th className="text-left py-2">Banque directe</th>
+              <th className="text-left py-2">Banque ou caisse en direct</th>
             </tr>
           </thead>
           <tbody className="text-gray-500">
-            <tr className="border-b border-gray-100"><td className="py-2 pr-4">Nombre de prêteurs</td><td className="pr-4">30+ prêteurs</td><td>1 seul (la banque)</td></tr>
-            <tr className="border-b border-gray-100"><td className="py-2 pr-4">Coût pour vous</td><td className="pr-4">Gratuit (payé par le prêteur)</td><td>Gratuit</td></tr>
-            <tr className="border-b border-gray-100"><td className="py-2 pr-4">Négociation de taux</td><td className="pr-4">Oui, mise en concurrence</td><td>Limitée au barème interne</td></tr>
-            <tr className="border-b border-gray-100"><td className="py-2 pr-4">Dossiers atypiques</td><td className="pr-4">Spécialisé</td><td>Critères rigides</td></tr>
-            <tr><td className="py-2 pr-4">Produits additionnels</td><td className="pr-4">Hypothèque seulement</td><td>Carte, compte, assurances</td></tr>
+            <tr className="border-b border-gray-100"><td className="py-2 pr-4">Choix de prêteurs</td><td className="pr-4">Plusieurs (au Québec, il doit vous dire par écrit combien en 12 mois)</td><td>Un seul : l’institution elle-même</td></tr>
+            <tr className="border-b border-gray-100"><td className="py-2 pr-4">Qui le paie</td><td className="pr-4">En général le prêteur ; parfois vous (à divulguer par écrit)</td><td>Salarié de l’institution</td></tr>
+            <tr className="border-b border-gray-100"><td className="py-2 pr-4">Encadrement</td><td className="pr-4">Permis ou inscription provinciale (AMF, ARSF, BCFSA, RECA…)</td><td>Règles de l’institution et de son régulateur</td></tr>
+            <tr className="border-b border-gray-100"><td className="py-2 pr-4">Dossier atypique (revenu étranger, travail autonome, crédit court)</td><td className="pr-4">Peut chercher le prêteur dont les critères conviennent</td><td>Accepté ou refusé selon la seule politique interne</td></tr>
+            <tr><td className="py-2 pr-4">Relation globale</td><td className="pr-4">Hypothèque seulement</td><td>Compte, carte, épargne, parfois rabais groupés</td></tr>
           </tbody>
         </table>
       </div>
 
       <WizardCta />
 
-      <h2 className="text-xl font-extrabold text-midnight">Pourquoi un courtier est souvent meilleur pour un immigrant</h2>
-      <ul className="space-y-2">
-        <li><strong>Connaissance des programmes :</strong> Un bon courtier connaît les programmes Nouveaux Arrivants de chaque prêteur et sait lequel correspond à votre profil</li>
-        <li><strong>Crédit alternatif :</strong> Si votre banque refuse votre dossier, un courtier peut le soumettre à d&apos;autres prêteurs qui acceptent le crédit alternatif</li>
-        <li><strong>Revenus atypiques :</strong> Revenus étrangers, travail autonome, contrats — un courtier sait quel prêteur accepte quoi</li>
-        <li><strong>Gain de temps :</strong> Une seule demande, soumise à plusieurs prêteurs simultanément</li>
-      </ul>
-
-      <h2 className="text-xl font-extrabold text-midnight">Quand aller directement à la banque</h2>
-      <ul className="space-y-2">
-        <li>Vous êtes RP depuis 2+ ans avec un emploi stable et un crédit canadien de 700+</li>
-        <li>Vous avez une relation bancaire existante avec des produits groupés avantageux</li>
-        <li>Vous voulez un <InternalLink slug="hypotheque-taux-fixe-variable-immigrant">taux promotionnel</InternalLink> exclusif à la banque</li>
-      </ul>
-
-      <h2 className="text-xl font-extrabold text-midnight">Trouver un courtier spécialisé</h2>
+      <h2 className="text-xl font-extrabold text-midnight">Qui paie le courtier, et ce qu’il doit vous dire</h2>
       <p>
-        Les courtiers sont réglementés par province. Vérifiez que votre courtier est licencié :
+        Les règles dépendent de la province, car le courtage hypothécaire est encadré province par province. Deux exemples, tirés des pages officielles des régulateurs :
       </p>
+      <p><strong>Au Québec (AMF)</strong>, depuis que l’encadrement du courtage hypothécaire a été confié à l’Autorité des marchés financiers, le courtier doit notamment :</p>
       <ul className="space-y-2">
-        <li><strong>Québec :</strong> <a href="https://www.oaciq.com/fr/pages/trouver-un-courtier" target="_blank" rel="noopener noreferrer" className="text-gold hover:text-gold-dark underline">OACIQ — Trouver un courtier</a></li>
-        <li><strong>Ontario :</strong> <a href="https://www.fsrao.ca/consumers/mortgage-brokering" target="_blank" rel="noopener noreferrer" className="text-gold hover:text-gold-dark underline">ARSF (FSRA) — Registre des courtiers</a></li>
-        <li><strong>Alberta :</strong> RECA — Real Estate Council of Alberta</li>
-        <li><strong>BC :</strong> BCFSA — BC Financial Services Authority</li>
+        <li>vous expliquer <strong>par écrit</strong>, avant de vous fournir ses services, comment il est rémunéré : commission versée par le prêteur ou paiement direct de votre part ;</li>
+        <li>vous divulguer les autres avantages, comme un boni, qu’il recevrait si vous acceptez un prêt qu’il propose ;</li>
+        <li>vous indiquer par écrit le <strong>nombre de prêteurs</strong> avec lesquels lui ou son entreprise ont fait affaire au cours des 12 derniers mois, et si un prêteur a représenté <strong>plus de 50 %</strong> de ses prêts ou renouvellements sur la période ;</li>
+        <li>vous expliquer la nature de ses services, les caractéristiques du prêt et les pénalités possibles.</li>
       </ul>
       <p>
-        Demandez spécifiquement un courtier qui a de l&apos;expérience avec les dossiers d&apos;immigrants et les programmes
-        Nouveaux Arrivants. Pour démarrer, utilisez notre <InternalLink slug="preapprobation-hypotheque-immigrant">guide de préapprobation</InternalLink>.
+        L’AMF signale aussi un piège : certaines ententes d’<strong>exclusivité</strong> prévoient des frais si vous ne retenez aucune des options proposées, par exemple 1 % du montant du prêt envisagé, et vous empêchent d’obtenir un prêt ailleurs pendant leur durée.
+        Sur un prêt de 400 000 $, ce 1 % représenterait 4 000 $. Lisez cette clause avant de signer quoi que ce soit.
+      </p>
+      <p>
+        <strong>En Ontario (ARSF)</strong>, l’<a href="https://www.fsrao.ca/fr/pour-les-consommateurs/courtage-hypothecaire/travailler-avec-un-professionnel-hypothecaire" target="_blank" rel="noopener noreferrer" className="text-gold hover:text-gold-dark underline">Autorité ontarienne de réglementation des services financiers</a> indique
+        que les courtiers sont habituellement rémunérés par une commission du prêteur, que les conflits d’intérêts doivent être divulgués par écrit, et que vous devez recevoir l’information sur le coût d’emprunt au moins deux jours ouvrables avant de signer.
+        Pour un prêt de 400 000 $ ou moins, le professionnel ne devrait pas vous demander d’avance ni de dépôt ; au-delà, des frais initiaux sont possibles, jamais en espèces, et payés à la maison de courtage.
+      </p>
+
+      <h2 className="text-xl font-extrabold text-midnight">Exemple chiffré : ce que vaut une deuxième offre</h2>
+      <p>
+        Prenons un prêt de 400 000 $ amorti sur 25 ans, terme fixe de 5 ans. Les taux ci-dessous sont <strong>hypothétiques</strong>, choisis pour illustrer l’écart : votre banque vous propose 4,29 % et un autre prêteur, trouvé par un courtier ou par vos propres démarches, 4,09 %.
+        Calcul avec la capitalisation semestrielle d’usage au Canada.
+      </p>
+      <div className="overflow-x-auto">
+        <table className="w-full text-base border-collapse">
+          <thead>
+            <tr className="border-b border-gray-200">
+              <th className="text-left py-2 pr-4">Sur le terme de 5 ans</th>
+              <th className="text-left py-2 pr-4">Offre A : 4,29 %</th>
+              <th className="text-left py-2">Offre B : 4,09 %</th>
+            </tr>
+          </thead>
+          <tbody className="text-gray-500">
+            <tr className="border-b border-gray-100"><td className="py-2 pr-4">Paiement mensuel</td><td className="pr-4">≈ 2 167 $</td><td>≈ 2 124 $</td></tr>
+            <tr className="border-b border-gray-100"><td className="py-2 pr-4">Intérêts payés en 5 ans</td><td className="pr-4">≈ 80 000 $</td><td>≈ 76 200 $</td></tr>
+            <tr><td className="py-2 pr-4">Solde restant après 5 ans</td><td className="pr-4">≈ 349 950 $</td><td>≈ 348 760 $</td></tr>
+          </tbody>
+        </table>
+      </div>
+      <p>
+        Un écart de 0,20 point représente environ <strong>3 800 $ d’intérêts en moins</strong> sur cinq ans, et un solde plus bas au <InternalLink slug="renouvellement-hypothecaire-guide-eviter-choc-paiement">renouvellement</InternalLink>.
+        Mais le taux n’est pas tout : une offre à taux plus bas peut cacher une pénalité de remboursement anticipé plus lourde ou des privilèges de paiement réduits.
+        Si vous risquez de vendre ou de refinancer avant cinq ans, lisez notre guide sur la <InternalLink slug="penalite-remboursement-anticipe-hypotheque-ird-immigrant">pénalité de remboursement anticipé</InternalLink> : quelques milliers de dollars d’écart d’intérêts peuvent être effacés par une seule pénalité.
+      </p>
+
+      <h2 className="text-xl font-extrabold text-midnight">Quand le courtier est le choix logique pour un nouvel arrivant</h2>
+      <p>Le statut d’immigration n’est pas un critère de prix, mais votre dossier ressemble rarement au dossier type. Le courtier est particulièrement utile si :</p>
+      <ul className="space-y-2">
+        <li><strong>Votre historique de crédit canadien est court.</strong> Les exigences varient d’un prêteur à l’autre ; voir <InternalLink slug="hypotheque-score-credit-minimum-immigrant">le pointage de crédit minimum</InternalLink>.</li>
+        <li><strong>Une partie de vos revenus vient de l’étranger ou d’un travail autonome.</strong> Tous les prêteurs ne retiennent pas les mêmes revenus : voir <InternalLink slug="hypotheque-revenu-etranger-convert">revenu étranger et hypothèque</InternalLink> et <InternalLink slug="hypotheque-travailleur-autonome-freelance">travailleur autonome</InternalLink>.</li>
+        <li><strong>Vous visez un programme pour nouveaux arrivants</strong> avec une petite mise de fonds : le courtier sait quels prêteurs le proposent ; voir le <InternalLink slug="programme-schl-nouveaux-arrivants-guide-complet">programme SCHL pour nouveaux arrivants</InternalLink>.</li>
+        <li><strong>Votre banque a refusé ou réduit le montant.</strong> Un refus chez un prêteur ne vaut pas refus partout ; en dernier recours, des prêteurs alternatifs existent, à un coût plus élevé (voir <InternalLink slug="hypotheque-apres-faillite-mauvais-credit-immigrant">options après un mauvais crédit</InternalLink>).</li>
+      </ul>
+
+      <h2 className="text-xl font-extrabold text-midnight">Quand aller directement à la banque a du sens</h2>
+      <ul className="space-y-2">
+        <li>Votre dossier est simple : emploi stable au Canada, crédit établi, mise de fonds documentée.</li>
+        <li>Votre banque vous offre des avantages groupés réels (frais de compte, rabais) que vous savez chiffrer.</li>
+        <li>Vous êtes prêt à faire vous-même le tour de deux ou trois institutions et à négocier. L’ACFC le conseille : allez voir d’autres prêteurs pour tenter d’obtenir le meilleur taux, et demandez un taux plus bas que le taux affiché.</li>
+      </ul>
+      <p>
+        Les deux approches se combinent très bien : obtenez une <InternalLink slug="preapprobation-hypotheque-immigrant">préapprobation</InternalLink> auprès de votre banque, puis demandez à un courtier s’il peut faire mieux. La meilleure offre devient votre levier de négociation.
+      </p>
+
+      <h2 className="text-xl font-extrabold text-midnight">Vérifier un courtier et les bonnes questions à poser</h2>
+      <p>Avant de transmettre vos documents, vérifiez que la personne et son entreprise sont autorisées à exercer :</p>
+      <ul className="space-y-2">
+        <li><strong>Québec :</strong> le <em>Registre des entreprises et des individus autorisés à exercer</em> de l’<a href="https://lautorite.qc.ca/grand-public/finances-personnelles/prets-hypothecaires/le-courtier-hypothecaire-residentiel" target="_blank" rel="noopener noreferrer" className="text-gold hover:text-gold-dark underline">AMF</a> (secteur du courtage hypothécaire).</li>
+        <li><strong>Ontario :</strong> la base de données des titulaires de permis indiquée par l’<a href="https://www.fsrao.ca/fr/pour-les-consommateurs/courtage-hypothecaire/travailler-avec-un-professionnel-hypothecaire" target="_blank" rel="noopener noreferrer" className="text-gold hover:text-gold-dark underline">ARSF</a>.</li>
+        <li><strong>Colombie-Britannique :</strong> l’outil <a href="https://www.bcfsa.ca/public-resources/mortgage-brokers/find-mortgage-broker" target="_blank" rel="noopener noreferrer" className="text-gold hover:text-gold-dark underline">Find a mortgage broker</a> de la BCFSA.</li>
+        <li><strong>Alberta :</strong> l’outil <a href="https://procheck.reca.ca/" target="_blank" rel="noopener noreferrer" className="text-gold hover:text-gold-dark underline">ProCheck</a> du RECA.</li>
+      </ul>
+      <p>Puis posez ces questions, et demandez les réponses par écrit :</p>
+      <ul className="space-y-2">
+        <li>Comment êtes-vous rémunéré, et recevez-vous un boni d’un prêteur ?</li>
+        <li>Avec combien de prêteurs avez-vous fait affaire l’an dernier, et l’un d’eux représente-t-il plus de la moitié de vos dossiers ?</li>
+        <li>Combien de propositions pourrai-je comparer ?</li>
+        <li>Y a-t-il une entente d’exclusivité ou des frais si je ne retiens aucune offre ?</li>
+        <li>Comment se calcule la pénalité de remboursement anticipé du prêt proposé ?</li>
+      </ul>
+      <p>
+        Avant tout rendez-vous, sachez ce que vous pouvez emprunter : le <a href="/outils/calculateur-montant-empruntable" className="text-gold hover:underline font-semibold">calculateur de montant empruntable</a> et le <a href="/outils/simulateur-stress-test" className="text-gold hover:underline font-semibold">simulateur de test de résistance</a> appliquent les ratios ABD 39 % / ATD 44 % et le taux admissible du BSIF.
+        Comparer le choix du taux fait aussi partie de la discussion : voir <InternalLink slug="hypotheque-taux-fixe-variable-immigrant">taux fixe ou variable</InternalLink>.
+      </p>
+
+      <h2 className="text-xl font-extrabold text-midnight">Questions fréquentes : courtier hypothécaire ou banque</h2>
+      <p><strong>Un courtier hypothécaire est-il gratuit ?</strong><br />
+        Souvent, pour l’emprunteur, car le prêteur verse une commission. Mais des frais directs sont possibles : au Québec, le courtier doit vous expliquer par écrit comment il est payé avant de vous servir ; en Ontario, des frais initiaux ne sont permis que pour un prêt de plus de 400 000 $.</p>
+      <p><strong>Un courtier obtient-il toujours un meilleur taux que ma banque ?</strong><br />
+        Non. Il élargit le choix, ce qui augmente les chances de trouver mieux, mais votre banque peut égaler ou battre l’offre, surtout si vous négociez avec une offre concurrente en main.</p>
+      <p><strong>Quelle différence entre un agent hypothécaire et un courtier hypothécaire ?</strong><br />
+        En Ontario, l’agent en hypothèques est un titre réglementé : il travaille sous un courtier, dans une maison de courtage titulaire d’un permis. Dans le langage courant, « agent hypothécaire » désigne aussi le spécialiste d’une banque, qui ne propose que les produits de son employeur.</p>
+      <p><strong>Puis-je refuser toutes les offres d’un courtier ?</strong><br />
+        Oui, mais vérifiez d’abord si vous avez signé une entente d’exclusivité : l’AMF rappelle qu’elle peut prévoir des frais, par exemple 1 % du montant du prêt envisagé, et vous interdire d’emprunter ailleurs pendant sa durée. Ces frais doivent vous être divulgués par écrit.</p>
+      <p><strong>Un nouvel arrivant peut-il passer par un courtier ?</strong><br />
+        Oui. Le courtier présente votre dossier aux prêteurs dont les critères correspondent à votre statut, à vos revenus et à votre historique de crédit. Les règles de l’assureur et du prêteur restent les mêmes.</p>
+      <p><strong>Comment vérifier qu’un courtier est autorisé ?</strong><br />
+        Consultez le registre de l’AMF au Québec, la base de données de l’ARSF en Ontario, la BCFSA en Colombie-Britannique ou ProCheck du RECA en Alberta.</p>
+
+      <p>
+        Avant de rencontrer une banque ou un courtier, faites le point sur votre dossier : le <a href="/wizard" className="text-gold hover:underline font-semibold">questionnaire gratuit</a> analyse votre situation et vous envoie un diagnostic par e-mail.
+      </p>
+
+      <p className="text-base text-gray-500">
+        Sources consultées le 15 décembre 2026 : AMF, « Le courtier hypothécaire résidentiel » ; ARSF, « Travailler avec un professionnel hypothécaire » ; ACFC, « Choisir la bonne hypothèque » (page modifiée le 15 octobre 2025) ;
+        BCFSA, « Find a mortgage broker » ; RECA, ProCheck. Les taux de l’exemple chiffré sont hypothétiques et donnent des ordres de grandeur.
+        Ce guide est informatif et ne remplace pas l’analyse d’un prêteur ou d’un courtier.
       </p>
 
       <WizardCta variant="dark" />
