@@ -19,6 +19,195 @@ const WizardCta = ({ variant = "light" }: { variant?: "light" | "dark" }) => (
 );
 
 export const blogContentMap: Record<string, React.ReactNode> = {
+  "transferer-hypotheque-portabilite": (
+    <>
+      <p>
+        Vous vendez votre maison pour en acheter une autre, vous changez de ville pour un emploi, ou vous voulez simplement quitter votre prêteur au renouvellement ?
+        « Transférer une hypothèque » recouvre en réalité trois opérations différentes : <strong>emporter</strong> votre prêt sur la nouvelle propriété (la transférabilité, ou portabilité),
+        laisser l’acheteur <strong>reprendre</strong> votre prêt (la prise en charge), ou <strong>déplacer</strong> votre prêt chez un autre prêteur (le transfert direct).
+        Ce guide explique chacune, ce qu’elle coûte, le sort de la prime d’assurance SCHL, avec un exemple chiffré et les points d’attention pour les nouveaux arrivants.
+      </p>
+
+      <h2 className="text-xl font-extrabold text-midnight">Transférer une hypothèque : la réponse courte</h2>
+      <p>
+        Oui, on peut souvent transférer une hypothèque, mais seulement si votre contrat le permet. Selon l’
+        <a href="https://www.canada.ca/fr/agence-consommation-matiere-financiere/services/hypotheques/choisir-hypotheque.html" target="_blank" rel="noopener noreferrer" className="text-gold hover:text-gold-dark underline">Agence de la consommation en matière financière du Canada (ACFC)</a>,
+        une hypothèque transférable vous permet d’emporter votre hypothèque existante sur une nouvelle maison après la vente, et peut vous éviter une pénalité de remboursement anticipé ; c’est au prêteur qu’il faut demander si la vôtre l’est, et à quelles conditions.
+        Si votre prêt est assuré par la SCHL, l’assurance elle-même peut aussi suivre, avec une remise de prime pouvant atteindre <strong>100 %</strong> si vous rachetez dans les six mois.
+      </p>
+
+      <div className="overflow-x-auto">
+        <table className="w-full text-base border-collapse">
+          <thead>
+            <tr className="border-b border-gray-200">
+              <th className="text-left py-2 pr-4">Opération</th>
+              <th className="text-left py-2 pr-4">Ce qui se passe</th>
+              <th className="text-left py-2">Pour qui</th>
+            </tr>
+          </thead>
+          <tbody className="text-gray-500">
+            <tr className="border-b border-gray-100"><td className="py-2 pr-4">Transférabilité (portabilité)</td><td className="pr-4">Votre taux, votre solde et vos conditions suivent sur la nouvelle propriété</td><td>Le vendeur qui rachète</td></tr>
+            <tr className="border-b border-gray-100"><td className="py-2 pr-4">Prise en charge</td><td className="pr-4">L’acheteur reprend votre prêt et vos paiements restants</td><td>L’acheteur de votre maison</td></tr>
+            <tr><td className="py-2 pr-4">Transfert direct chez un autre prêteur</td><td className="pr-4">Même maison, même solde, nouveau prêteur, en général au renouvellement</td><td>Le propriétaire qui reste</td></tr>
+          </tbody>
+        </table>
+      </div>
+
+      <h2 className="text-xl font-extrabold text-midnight">La transférabilité : emporter son prêt sur la nouvelle maison</h2>
+      <p>
+        La transférabilité sert surtout quand vous êtes au milieu d’un terme fixe avantageux. Sans elle, vendre la maison oblige à rembourser le prêt avant l’échéance, et l’ACFC rappelle que vous pourriez alors devoir au prêteur « des milliers de dollars en frais de pénalité ».
+        Avec elle, le contrat continue sur la nouvelle propriété : vous évitez la résiliation, et le taux obtenu il y a deux ou trois ans vous suit.
+      </p>
+      <p>Trois situations se présentent, selon le prix de la nouvelle maison :</p>
+      <ul className="space-y-2">
+        <li><strong>Le prêt nécessaire est égal au solde actuel.</strong> C’est le cas le plus simple : le prêt est reporté tel quel.</li>
+        <li><strong>Il vous faut emprunter davantage.</strong> Le prêteur ajoute un montant au taux du jour et calcule un taux combiné (on parle aussi de taux mixte) sur l’ensemble. Ce montant supplémentaire suppose une nouvelle approbation : revenus, crédit et ratios sont réexaminés.</li>
+        <li><strong>La nouvelle maison coûte moins cher que votre solde.</strong> L’ACFC prévient que vous pourriez encore devoir une pénalité sur la partie remboursée.</li>
+      </ul>
+      <p>
+        Les délais pour acheter après la vente, la façon de calculer le taux combiné et les frais d’administration varient d’un prêteur à l’autre et figurent dans votre contrat. Demandez-les <strong>par écrit</strong> avant de mettre la maison en vente, pas après.
+        Une précision importante : l’ACFC indique que le taux variable et la marge de crédit hypothécaire ne permettent pas la prise en charge ; pour la transférabilité, seule votre convention de prêt fait foi.
+      </p>
+
+      <WizardCta />
+
+      <h2 className="text-xl font-extrabold text-midnight">Transférer la prime d’assurance SCHL</h2>
+      <p>
+        Si vous avez acheté avec moins de 20 % de mise de fonds, votre prêt est probablement assuré, et vous avez payé une prime parfois supérieure à 10 000 $. Le produit
+        <a href="https://www.cmhc-schl.gc.ca/professionnels/financement-de-projets-et-financement-hypothecaire/assurance-pret-hypothecaire/aph-po-et-petits-immeubles-locatifs/schl-transferabilite" target="_blank" rel="noopener noreferrer" className="text-gold hover:text-gold-dark underline"> SCHL Transférabilité</a> permet de reporter cette assurance sur la nouvelle propriété plutôt que d’en payer une seconde en entier.
+        Les conditions publiées par la SCHL :
+      </p>
+      <ul className="space-y-2">
+        <li>le prêt initial est assuré par la SCHL et au moins un emprunteur du nouveau prêt figurait sur le prêt initial ;</li>
+        <li>l’ancienne propriété est vendue et le nouveau prêt finance l’achat de la nouvelle, située au Canada et habitable à l’année ;</li>
+        <li>la demande parvient à la SCHL <strong>dans les six mois</strong> suivant la date de clôture de la vente ;</li>
+        <li>le prêt initial est en règle, sans arriérés, et la nouvelle propriété a le même usage (occupée par le propriétaire, ou louée) ;</li>
+        <li>l’avantage n’est pas offert si le prêt assuré a été pris en charge par un tiers.</li>
+      </ul>
+      <p>La SCHL distingue deux cas :</p>
+      <ul className="space-y-2">
+        <li><strong>Transfert simple</strong> : nouveau prêt égal ou inférieur au solde, ratio prêt-valeur (RPV) égal ou inférieur, amortissement au plus égal à celui qui reste. <strong>Aucune prime</strong> n’est exigée.</li>
+        <li><strong>Transfert avec augmentation</strong> : seul l’écart est facturé. Dans l’exemple de la SCHL, un RPV qui augmente de 4 points sur une maison de 475 000 $ donne 19 000 $ ; à un taux de prime de 6,30 % sur le montant additionnel, la prime due est de 1 197 $.</li>
+      </ul>
+      <p>
+        Quand le transfert intervient dans les deux ans suivant la clôture initiale, la SCHL accorde en plus une <strong>remise sur la prime déjà payée</strong> :
+      </p>
+      <div className="overflow-x-auto">
+        <table className="w-full text-base border-collapse">
+          <thead>
+            <tr className="border-b border-gray-200">
+              <th className="text-left py-2 pr-4">Délai depuis la clôture du prêt initial</th>
+              <th className="text-left py-2">Remise sur la prime payée</th>
+            </tr>
+          </thead>
+          <tbody className="text-gray-500">
+            <tr className="border-b border-gray-100"><td className="py-2 pr-4">Jusqu’à 6 mois</td><td>100 %</td></tr>
+            <tr className="border-b border-gray-100"><td className="py-2 pr-4">Jusqu’à 12 mois</td><td>50 %</td></tr>
+            <tr className="border-b border-gray-100"><td className="py-2 pr-4">Jusqu’à 24 mois</td><td>25 %</td></tr>
+            <tr><td className="py-2 pr-4">Après 24 mois</td><td>Transfert possible, sans remise</td></tr>
+          </tbody>
+        </table>
+      </div>
+      <p>
+        L’exemple de la SCHL : un acheteur a payé 11 857,50 $ de prime il y a huit mois. Son nouveau prêt de 450 000 $, au taux de prime de 3,10 %, coûterait 13 950 $ ; la remise de 50 % (5 928,75 $) ramène la prime exigible à <strong>8 021,25 $</strong>.
+        Pour estimer votre propre prime, utilisez le <a href="/outils/calculateur-prime-schl" className="text-gold hover:underline font-semibold">calculateur de prime SCHL</a>, et voyez le barème complet dans notre guide des <InternalLink slug="assurance-hypothecaire-schl-primes-guide-2026">primes d’assurance SCHL</InternalLink>.
+        Si votre prêt est assuré par Sagen ou Canada Guaranty, renseignez-vous auprès de votre prêteur : les règles ci-dessus sont celles de la SCHL.
+      </p>
+
+      <h2 className="text-xl font-extrabold text-midnight">Exemple chiffré : transférer ou résilier ?</h2>
+      <p>
+        Prenons un cas <strong>hypothétique</strong>. Il vous reste 3 ans sur un terme fixe à 3,49 %, avec un solde de 300 000 $. Vous achetez une maison de 500 000 $ et avez besoin de 400 000 $.
+        Le taux du jour sur un terme équivalent est de 4,29 %. Calcul sur 25 ans, capitalisation semestrielle d’usage au Canada.
+      </p>
+      <div className="overflow-x-auto">
+        <table className="w-full text-base border-collapse">
+          <thead>
+            <tr className="border-b border-gray-200">
+              <th className="text-left py-2 pr-4">Sur les 3 ans restants</th>
+              <th className="text-left py-2 pr-4">Transfert avec taux combiné ≈ 3,69 %</th>
+              <th className="text-left py-2">Résiliation + nouveau prêt à 4,29 %</th>
+            </tr>
+          </thead>
+          <tbody className="text-gray-500">
+            <tr className="border-b border-gray-100"><td className="py-2 pr-4">Paiement mensuel</td><td className="pr-4">≈ 2 037 $</td><td>≈ 2 167 $</td></tr>
+            <tr className="border-b border-gray-100"><td className="py-2 pr-4">Intérêts payés en 3 ans</td><td className="pr-4">≈ 42 300 $</td><td>≈ 49 300 $</td></tr>
+            <tr><td className="py-2 pr-4">Pénalité de résiliation</td><td className="pr-4">Aucune</td><td>Au moins 2 617,50 $ (3 mois d’intérêts), souvent plus</td></tr>
+          </tbody>
+        </table>
+      </div>
+      <p>
+        Le taux combiné est ici une moyenne pondérée (300 000 $ à 3,49 % et 100 000 $ à 4,29 %) ; chaque prêteur a sa propre méthode, ce chiffre donne un ordre de grandeur.
+        Dans cet exemple, le transfert économise environ <strong>7 000 $ d’intérêts</strong> et évite une pénalité d’au moins 2 600 $. Sur un taux fixe, l’ACFC explique que la pénalité est habituellement le plus élevé de trois mois d’intérêts et du différentiel de taux d’intérêt (DTI), qui peut être bien plus lourd :
+        son propre exemple aboutit à 12 000 $ sur un solde de 200 000 $. Voir notre guide de la <InternalLink slug="penalite-remboursement-anticipe-hypotheque-ird-immigrant">pénalité de remboursement anticipé</InternalLink>.
+      </p>
+      <p>
+        L’inverse est aussi vrai : quand les taux ont baissé depuis la signature, votre ancien taux peut être plus élevé que celui du marché. Le transfert garde alors un taux défavorable, et la pénalité (souvent calculée au DTI) est elle aussi élevée. Faites calculer les deux scénarios par écrit.
+      </p>
+
+      <h2 className="text-xl font-extrabold text-midnight">La prise en charge : quand l’acheteur reprend votre prêt</h2>
+      <p>
+        Avec une hypothèque à option de prise en charge, l’acheteur de votre maison reprend le solde, le taux et les paiements restants. Selon l’ACFC, cette option est habituellement disponible avec la plupart des hypothèques à taux fixe, mais <strong>pas</strong> avec les taux variables ni les marges de crédit hypothécaires.
+        L’acheteur doit être approuvé par le prêteur, qui peut facturer des frais. Point souvent ignoré : dans certaines provinces, le vendeur peut rester personnellement responsable du prêt si l’acheteur ne paie plus. Demandez au prêteur une libération écrite.
+      </p>
+      <p>
+        Côté acheteur, reprendre un prêt à 3,49 % quand le marché est à 4,29 % peut être intéressant, mais le solde repris couvre rarement tout le prix : la différence se paie en mise de fonds ou par un second financement.
+        Et rappelez-vous que la SCHL n’offre pas la remise de prime de transférabilité sur un prêt qui a été pris en charge.
+      </p>
+
+      <h2 className="text-xl font-extrabold text-midnight">Changer de prêteur sans déménager : le transfert direct</h2>
+      <p>
+        Le troisième sens de « transférer » : vous gardez la maison, mais vous déplacez le prêt chez un prêteur qui offre un meilleur taux, en général à l’échéance du terme pour éviter toute pénalité.
+        La page de l’ACFC sur le <a href="https://www.canada.ca/fr/agence-consommation-matiere-financiere/services/hypotheques/renouveler-hypotheque.html" target="_blank" rel="noopener noreferrer" className="text-gold hover:text-gold-dark underline">renouvellement</a> liste les frais possibles :
+      </p>
+      <ul className="space-y-2">
+        <li>frais de transfert ou de cession facturés par le prêteur actuel ;</li>
+        <li>frais de quittance de l’ancienne hypothèque et d’enregistrement de la nouvelle, évaluation de la propriété, frais d’avocat ou de notaire ;</li>
+        <li>une nouvelle prime d’assurance si vous augmentez le montant ou prolongez l’amortissement.</li>
+      </ul>
+      <p>
+        L’ACFC conseille de demander au nouveau prêteur s’il paie une partie ou la totalité de ces frais ; c’est fréquent dans les offres de transfert, mais jamais garanti.
+        Bonne nouvelle pour les prêts non assurés : le <a href="https://www.osfi-bsif.gc.ca/fr/surveillance/institutions-financieres/banques/taux-admissible-minimal-pour-prets-hypothecaires-non-assures" target="_blank" rel="noopener noreferrer" className="text-gold hover:text-gold-dark underline">BSIF</a> indique qu’il ne s’attend pas à ce que les prêteurs appliquent le taux admissible minimal (le <a href="/outils/simulateur-stress-test" className="text-gold hover:underline font-semibold">test de résistance</a>) à un transfert direct au renouvellement,
+        à condition que ni le montant ni l’amortissement n’augmentent. Le nouveau prêteur garde néanmoins ses propres critères d’approbation.
+        Pour une banque sous réglementation fédérale, l’avis de renouvellement doit vous parvenir au moins 21 jours avant la fin du terme : commencez à comparer bien avant. Notre guide du <InternalLink slug="renouvellement-hypothecaire-guide-eviter-choc-paiement">renouvellement hypothécaire</InternalLink> détaille le calendrier, et celui sur le <InternalLink slug="hypotheque-refinancement-renouvellement-immigrant">refinancement</InternalLink> couvre le cas où vous voulez emprunter davantage.
+      </p>
+
+      <h2 className="text-xl font-extrabold text-midnight">Nouveaux arrivants : les points d’attention</h2>
+      <ul className="space-y-2">
+        <li><strong>Mutation ou nouvel emploi dans une autre province.</strong> La transférabilité SCHL exige une propriété au Canada et le même usage : si vous gardez l’ancienne maison pour la louer, ce n’est plus un transfert, c’est un deuxième financement.</li>
+        <li><strong>Prêt obtenu avec un programme pour nouveaux arrivants.</strong> Le montant supplémentaire d’un transfert est réévalué avec votre situation d’aujourd’hui (statut, revenus, crédit). Un historique de crédit canadien plus long joue en votre faveur ; voir le <InternalLink slug="programme-schl-nouveaux-arrivants-guide-complet">programme SCHL pour nouveaux arrivants</InternalLink>.</li>
+        <li><strong>Résident temporaire qui rachète.</strong> Acheter la nouvelle propriété reste soumis aux règles sur l’achat par des non-Canadiens : vérifiez votre situation dans notre guide de l’<InternalLink slug="interdiction-achat-non-canadien-exemptions-2027">interdiction d’achat et ses exemptions</InternalLink> avant de vendre.</li>
+        <li><strong>Couple dont un seul conjoint rachète.</strong> La SCHL exige qu’au moins un emprunteur du nouveau prêt figure sur l’ancien ; si tous n’y figurent pas, l’avantage est attribué au premier qui le demande.</li>
+      </ul>
+
+      <h2 className="text-xl font-extrabold text-midnight">Questions fréquentes : transférer une hypothèque</h2>
+      <p><strong>Comment savoir si mon hypothèque est transférable ?</strong><br />
+        Lisez votre convention de prêt et demandez à votre prêteur, par écrit, s’il accepte le transfert, dans quel délai entre la vente et l’achat, et comment il calcule le taux combiné. L’ACFC renvoie systématiquement à cette vérification auprès du prêteur.</p>
+      <p><strong>Quel est le délai pour transférer la prime SCHL ?</strong><br />
+        La demande doit être reçue par la SCHL dans les six mois suivant la clôture de la vente de la propriété initiale. La remise sur la prime déjà payée dépend, elle, du temps écoulé depuis la clôture du prêt initial : 100 % jusqu’à 6 mois, 50 % jusqu’à 12 mois, 25 % jusqu’à 24 mois.</p>
+      <p><strong>Peut-on transférer une hypothèque à taux variable ?</strong><br />
+        L’ACFC précise que la prise en charge n’est pas offerte avec les taux variables ni les marges de crédit hypothécaires. Pour la transférabilité, tout dépend de votre contrat : certaines conventions la permettent, d’autres non.</p>
+      <p><strong>Faut-il repasser le test de résistance pour transférer son hypothèque chez un autre prêteur ?</strong><br />
+        Pour un prêt non assuré, le BSIF n’attend pas des prêteurs qu’ils appliquent le taux admissible minimal à un transfert direct au renouvellement sans hausse du montant ni de l’amortissement. Si vous empruntez davantage, la qualification complète revient.</p>
+      <p><strong>Qui paie les frais quand on change de prêteur ?</strong><br />
+        En principe vous : quittance, enregistrement, évaluation, notaire ou avocat, et frais du prêteur actuel. L’ACFC recommande de demander au nouveau prêteur d’en prendre une partie ou la totalité à sa charge.</p>
+      <p><strong>Transférer son hypothèque évite-t-il toute pénalité ?</strong><br />
+        Pas toujours. Si la nouvelle maison exige un prêt plus petit que votre solde, l’ACFC indique qu’une pénalité peut rester due sur la partie remboursée. Des frais d’administration peuvent aussi s’appliquer.</p>
+
+      <p>
+        Avant de vendre, faites le point sur ce que vous pourrez emprunter pour la prochaine maison : le <a href="/outils/calculateur-montant-empruntable" className="text-gold hover:underline font-semibold">calculateur de montant empruntable</a> applique les ratios ABD 39 % / ATD 44 %,
+        et le <a href="/wizard" className="text-gold hover:underline font-semibold">questionnaire gratuit</a> analyse votre situation et vous envoie un diagnostic par e-mail.
+      </p>
+
+      <p className="text-base text-gray-500">
+        Sources consultées le 19 décembre 2026 : SCHL, « SCHL Transférabilité » (page et fiche produit) ; ACFC, « Choisir la bonne hypothèque », « Renouveler votre hypothèque », « Résilier votre hypothèque » et « Frais hypothécaires : pénalités pour remboursements anticipés » (pages modifiées le 15 octobre 2025) ;
+        BSIF, « Taux admissible minimal pour les prêts hypothécaires non assurés » (page modifiée le 29 janvier 2026). Les taux de l’exemple chiffré sont hypothétiques et donnent des ordres de grandeur.
+        Ce guide est informatif et ne remplace pas l’analyse d’un prêteur ou d’un courtier.
+      </p>
+
+      <WizardCta variant="dark" />
+    </>
+  ),
+
   "hypotheque-professionnel-reglemente-medecin-infirmiere-ingenieur-immigrant": (
     <>
       <p>
