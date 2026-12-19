@@ -713,6 +713,17 @@ export const blogPosts: BlogPost[] = [
     wizardVariant: "professionnel-reglemente",
     relatedSlugs: ["hypotheque-permis-travail-ouvert", "preapprobation-hypotheque-immigrant", "hypotheque-revenu-etranger-convert", "programme-schl-nouveaux-arrivants-guide-complet"],
   },
+  // ====== ARTICLE #65 — TRANSFÉRER SON HYPOTHÈQUE ======
+  {
+    slug: "transferer-hypotheque-portabilite",
+    title: "Transférer son Hypothèque : Portabilité, Prise en Charge et Changement de Prêteur",
+    subtitle: "Emporter son taux sur la nouvelle maison, transférer la prime SCHL avec remise, laisser l'acheteur reprendre le prêt ou changer de prêteur au renouvellement.",
+    description: "Transférer une hypothèque au Canada : portabilité, taux combiné, transfert de la prime SCHL (remise jusqu'à 100 %), prise en charge, changement de prêteur, exemple chiffré et FAQ.",
+    category: "Gestion",
+    readTime: "11 min",
+    wizardVariant: undefined,
+    relatedSlugs: ["penalite-remboursement-anticipe-hypotheque-ird-immigrant", "renouvellement-hypothecaire-guide-eviter-choc-paiement", "assurance-hypothecaire-schl-primes-guide-2026", "hypotheque-refinancement-renouvellement-immigrant"],
+  },
 ];
 
 // Helper: get post by slug

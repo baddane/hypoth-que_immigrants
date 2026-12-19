@@ -121,6 +121,7 @@ export const partenairesParPage: Record<string, string[]> = {
   "frais-caches-achat-maison-immigrant-checklist": ["squareone", "nesto"],
   "preapprobation-hypotheque-immigrant": ["nesto", "borrowell"],
   "courtier-hypothecaire-vs-banque-immigrant": FINANCEMENT,
+  "transferer-hypotheque-portabilite": FINANCEMENT,
   "taux-hypothecaires-comprendre-choisir-guide": FINANCEMENT,
   "hypotheque-taux-fixe-variable-immigrant": FINANCEMENT,
   "renouvellement-hypothecaire-guide-eviter-choc-paiement": FINANCEMENT,
