@@ -7,7 +7,7 @@ export const blogSeo: Record<string, { seoTitle: string; published: string; upda
   "hypotheque-sans-historique-credit": { seoTitle: "Hypothèque sans historique de crédit au Canada", published: "2026-03-22" },
   "hypotheque-permis-travail-ouvert": { seoTitle: "Hypothèque avec un permis de travail ouvert", published: "2026-03-22" },
   "hypotheque-etudiant-permis-postdiplome": { seoTitle: "Hypothèque après le permis postdiplôme (PTPD)", published: "2026-03-22" },
-  "hypotheque-francophone-quebec": { seoTitle: "Hypothèque au Québec pour immigrant francophone", published: "2026-03-22" },
+  "hypotheque-francophone-quebec": { seoTitle: "Hypothèque au Québec : notaire, taxe de bienvenue, crédit", published: "2026-03-22", updated: "2026-12-22" },
   "preapprobation-hypotheque-immigrant": { seoTitle: "Préapprobation hypothécaire : délais, calcul et documents", published: "2026-03-22", updated: "2026-12-05" },
   "hypotheque-conjoint-chomeur-revenu": { seoTitle: "Hypothèque avec un seul revenu : conjoint sans emploi", published: "2026-03-22" },
   "hypotheque-revenu-etranger-convert": { seoTitle: "Revenu étranger et hypothèque au Canada : ce qui compte", published: "2026-03-22" },
