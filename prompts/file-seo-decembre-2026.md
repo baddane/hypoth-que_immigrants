@@ -34,7 +34,7 @@ Source : audit OpenSEO + Search Console du 02/12/2026 (fil « Remonter le SEO de
 | 3 | Étoffer | marge-credit-hypothecaire-heloc-immigrant-guide | marge hypothécaire (480, KD 0) | fait 2026-12-12 |
 | 4 | Étoffer | courtier-hypothecaire-vs-banque-immigrant | courtier hypothécaire ou banque ; agent hypothécaire (210) | fait 2026-12-15 |
 | 5 | Créer | transferer-hypotheque-portabilite | transférer une hypothèque (110, KD 0) ; transfert prime SCHL | fait 2026-12-19 |
-| 6 | Étoffer | hypotheque-francophone-quebec | hypothèque Québec, notaire, taxe de bienvenue | à faire |
+| 6 | Étoffer | hypotheque-francophone-quebec | hypothèque Québec, notaire, taxe de bienvenue | fait 2026-12-22 |
 | 7 | Étoffer | assurance-hypothecaire-schl-primes-guide-2026 | prime SCHL (590, KD 13) — renvoyer vers le calculateur | à faire |
 | 8 | Étoffer | puis-je-me-permettre-maison-canada-guide-realiste | combien puis-je emprunter maison (156 impr., pos. 54) | à faire |
 | 9 | Étoffer | programme-schl-nouveaux-arrivants-guide-complet | prêt hypothécaire nouveaux arrivants (73 impr., pos. 43) | à faire |

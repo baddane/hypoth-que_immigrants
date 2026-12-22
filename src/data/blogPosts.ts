@@ -62,11 +62,11 @@ export const blogPosts: BlogPost[] = [
   // ====== ARTICLE #5 ======
   {
     slug: "hypotheque-francophone-quebec",
-    title: "Hypothèque Immigrant Québec : Guide Spécifique pour Francophones",
-    subtitle: "Règles Québec, banques locales et programmes d'aide. Tout ce qu'un francophone doit savoir.",
-    description: "Guide hypothèque spécifique pour immigrants francophones au Québec. Desjardins, notaire, taxe de bienvenue, programmes d'aide provinciaux.",
+    title: "Hypothèque au Québec : notaire, taxe de bienvenue et crédit premier acheteur",
+    subtitle: "Qualification, mise de fonds, rôle du notaire, barème des droits de mutation 2027 et crédit d'impôt pour accès à la propriété, avec un exemple chiffré.",
+    description: "Hypothèque au Québec : règles de qualification, notaire obligatoire, calcul de la taxe de bienvenue 2027, crédit premier acheteur jusqu'à 5 875 $, exemple chiffré à Laval et Montréal.",
     category: "Province",
-    readTime: "10 min",
+    readTime: "11 min",
     wizardVariant: "quebec",
     relatedSlugs: ["hypotheque-alberta-immigrants-calgary-edmonton", "hypotheque-ontario-immigrants-toronto", "hypotheque-bc-immigrants-vancouver-victoria"],
   },

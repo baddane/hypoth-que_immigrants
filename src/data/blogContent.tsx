@@ -973,45 +973,198 @@ export const blogContentMap: Record<string, React.ReactNode> = {
   "hypotheque-francophone-quebec": (
     <>
       <p>
-        Le Québec offre un marché immobilier plus accessible que Toronto ou Vancouver, avec des particularités uniques
-        pour les immigrants francophones. Voici tout ce que vous devez savoir pour acheter au Québec.
+        Acheter une maison au Québec ressemble à un achat ailleurs au Canada pour le financement : mêmes règles fédérales de qualification, même assurance prêt hypothécaire sous 20 % de mise de fonds.
+        Mais la transaction, elle, suit des règles propres à la province : c&apos;est un <strong>notaire</strong> qui signe l&apos;acte d&apos;hypothèque, la municipalité vous envoie la <strong>taxe de bienvenue</strong> quelques semaines après l&apos;achat,
+        et depuis 2026 Québec rembourse une bonne partie de cette taxe aux premiers acheteurs. Ce guide reprend chaque étape, avec un exemple chiffré à Laval et à Montréal, puis les points propres aux nouveaux arrivants.
       </p>
 
-      <h2 className="text-xl font-extrabold text-midnight">Desjardins : votre allié au Québec</h2>
+      <h2 className="text-xl font-extrabold text-midnight">Hypothèque au Québec : la réponse courte</h2>
       <p>
-        Le <a href="https://www.desjardins.com/particuliers/nouveaux-arrivants/" target="_blank" rel="noopener noreferrer" className="text-gold hover:text-gold-dark underline">Mouvement Desjardins</a> est
-        le plus grand groupe coopératif financier du Québec et offre des avantages uniques :
+        Pour obtenir une hypothèque au Québec, vous devez réussir les mêmes tests que partout au Canada : des ratios d&apos;endettement sous les limites (39 % et 44 % du revenu brut pour un prêt assuré par la SCHL)
+        calculés au taux de qualification du BSIF, et une mise de fonds d&apos;au moins 5 % jusqu&apos;à 500 000 $. Ce qui change au Québec, ce sont les frais : l&apos;hypothèque est obligatoirement reçue par un notaire,
+        et vous payez des droits de mutation calculés par tranches, en partie remboursables depuis 2026 si c&apos;est votre première habitation.
       </p>
-      <ul className="space-y-2">
-        <li>Service en français garanti dans toutes les caisses</li>
-        <li>Carte de crédit gratuite pour bâtir votre historique</li>
-        <li>Taux compétitifs spécifiques au marché québécois</li>
-        <li>Programme Nouveaux Arrivants avec accompagnement personnalisé</li>
-      </ul>
+
+      <div className="overflow-x-auto">
+        <table className="w-full text-base border-collapse">
+          <thead>
+            <tr className="border-b border-gray-200">
+              <th className="text-left py-2 pr-4">Étape</th>
+              <th className="text-left py-2 pr-4">Au Québec</th>
+              <th className="text-left py-2">Qui fixe la règle</th>
+            </tr>
+          </thead>
+          <tbody className="text-gray-500">
+            <tr className="border-b border-gray-100"><td className="py-2 pr-4">Qualification au prêt</td><td className="pr-4">Ratios ABD/ATD et test de résistance, comme ailleurs au Canada</td><td>SCHL, BSIF, prêteur</td></tr>
+            <tr className="border-b border-gray-100"><td className="py-2 pr-4">Mise de fonds et assurance</td><td className="pr-4">5 % jusqu&apos;à 500 000 $, 10 % au-delà ; prime d&apos;assurance si moins de 20 %</td><td>SCHL (règles fédérales)</td></tr>
+            <tr className="border-b border-gray-100"><td className="py-2 pr-4">Signature de l&apos;hypothèque</td><td className="pr-4">Acte notarié reçu par un notaire</td><td>Code civil du Québec</td></tr>
+            <tr className="border-b border-gray-100"><td className="py-2 pr-4">Taxe de bienvenue</td><td className="pr-4">Droits de mutation par tranches, payés à la municipalité</td><td>Loi provinciale, municipalités</td></tr>
+            <tr><td className="py-2 pr-4">Aide au premier acheteur</td><td className="pr-4">Crédit d&apos;impôt pour accès à la propriété (jusqu&apos;à 5 875 $) et crédit pour achat d&apos;une habitation (jusqu&apos;à 1 400 $)</td><td>Revenu Québec</td></tr>
+          </tbody>
+        </table>
+      </div>
+
+      <h2 className="text-xl font-extrabold text-midnight">Se qualifier : les mêmes règles qu&apos;ailleurs au Canada</h2>
+      <p>
+        Le prêt hypothécaire relève du droit fédéral pour sa qualification. La{" "}
+        <a href="https://www.cmhc-schl.gc.ca/fr/professionnels/financement-de-projets-et-financement-hypothecaire/assurance-pret-hypothecaire/calcul-des-rapports-abd-et-atd" target="_blank" rel="noopener noreferrer" className="text-gold hover:text-gold-dark underline">SCHL</a>{" "}
+        plafonne le ratio d&apos;amortissement brut de la dette (ABD : capital, intérêts, impôt foncier, chauffage et 50 % des charges de copropriété) à <strong>39 %</strong> du revenu brut,
+        et le ratio d&apos;amortissement total de la dette (ATD : les mêmes frais plus vos autres dettes) à <strong>44 %</strong>.
+        Ces ratios sont calculés au taux admissible : selon le{" "}
+        <a href="https://www.osfi-bsif.gc.ca/fr/surveillance/institutions-financieres/banques/taux-admissible-minimal-pour-prets-hypothecaires-non-assures" target="_blank" rel="noopener noreferrer" className="text-gold hover:text-gold-dark underline">BSIF</a>,
+        le plus élevé entre votre taux contractuel majoré de 2 % et 5,25 %. C&apos;est le <a href="/outils/simulateur-stress-test" className="text-gold hover:underline font-semibold">test de résistance</a>.
+      </p>
+      <p>
+        Pour la mise de fonds, la{" "}
+        <a href="https://cmhc-schl.gc.ca/consommateurs/acheter-une-maison/assurance-pret-hypothecaire-pour-les-consommateurs/suisje-admissible-a-lassurance-pret" target="_blank" rel="noopener noreferrer" className="text-gold hover:text-gold-dark underline">SCHL</a>{" "}
+        exige 5 % jusqu&apos;à 500 000 $ de prix, puis 10 % sur la partie qui dépasse 500 000 $, pour une propriété de moins de 1 500 000 $. Sous 20 % de mise de fonds, le prêt doit être assuré.
+        Particularité à retenir : au Québec, comme en Ontario et en Saskatchewan, la prime d&apos;assurance SCHL est soumise à la taxe de vente provinciale, et cette taxe <strong>ne peut pas être ajoutée au prêt</strong> :
+        elle se paie comptant à la clôture. Le <a href="/outils/calculateur-prime-schl" className="text-gold hover:underline font-semibold">calculateur de prime SCHL</a> estime la prime selon votre mise de fonds,
+        et notre guide de l&apos;<InternalLink slug="assurance-hypothecaire-schl-primes-guide-2026">assurance hypothécaire SCHL</InternalLink> explique le barème.
+      </p>
+      <p>
+        Les prêteurs actifs au Québec sont les mêmes grandes banques qu&apos;ailleurs, auxquelles s&apos;ajoutent les caisses Desjardins et des institutions québécoises. Toutes servent leurs clients en français, mais leurs critères
+        pour un dossier atypique (revenu récent, crédit court) varient : comparer plusieurs offres, directement ou par un courtier hypothécaire, reste la meilleure protection. Notre comparatif{" "}
+        <InternalLink slug="courtier-hypothecaire-vs-banque-immigrant">courtier ou banque</InternalLink> détaille les deux voies.
+      </p>
 
       <WizardCta />
 
-      <h2 className="text-xl font-extrabold text-midnight">Particularités du Québec</h2>
-      <ul className="space-y-2">
-        <li><strong>Notaire obligatoire :</strong> Au Québec, c&apos;est un notaire (pas un avocat) qui complète la transaction — prévoir 1 500$ à 2 500$</li>
-        <li><strong>Taxe de bienvenue :</strong> Droits de mutation immobilière calculés sur la valeur de la propriété</li>
-        <li><strong>Inspection préachat :</strong> Fortement recommandée et courante</li>
-        <li><strong>Certificat de localisation :</strong> Document obligatoire pour toute transaction</li>
-      </ul>
-
-      <h2 className="text-xl font-extrabold text-midnight">Marché immobilier québécois</h2>
+      <h2 className="text-xl font-extrabold text-midnight">Le notaire : obligatoire pour l&apos;hypothèque</h2>
       <p>
-        Le Québec offre généralement des prix plus accessibles que l&apos;<InternalLink slug="hypotheque-ontario-immigrants-toronto">Ontario</InternalLink> et
-        la <InternalLink slug="hypotheque-bc-immigrants-vancouver-victoria">Colombie-Britannique</InternalLink>.
-        Le prix médian à Montréal reste bien en dessous du plafond SCHL de 1 500 000$ pour les propriétés assurées.
+        Au Québec, une hypothèque immobilière doit être constituée par un acte notarié en minute, c&apos;est-à-dire reçu par un notaire (Code civil du Québec, art. 2693 ;{" "}
+        <a href="https://educaloi.qc.ca/capsules/les-hypotheques/" target="_blank" rel="noopener noreferrer" className="text-gold hover:text-gold-dark underline">Éducaloi</a> le résume ainsi).
+        Là où l&apos;Ontario passe par un avocat, c&apos;est donc un notaire qui reçoit l&apos;acte de vente et l&apos;acte d&apos;hypothèque, vérifie les titres, publie les actes au registre foncier et verse les fonds au vendeur.
+      </p>
+      <ul className="space-y-2">
+        <li><strong>Qui le choisit ?</strong> En général, l&apos;acheteur choisit le notaire et paie ses honoraires. Demandez une soumission écrite à deux ou trois études : les honoraires ne sont pas fixés par un barème public.</li>
+        <li><strong>Ce qu&apos;il vous demandera :</strong> pièces d&apos;identité, offre de financement du prêteur, preuve de la provenance de la mise de fonds, et le certificat de localisation de la propriété.</li>
+        <li><strong>Le certificat de localisation :</strong> préparé par un arpenteur-géomètre, il décrit la propriété et ses limites. Le prêteur et le notaire l&apos;exigent généralement ; vérifiez dans la promesse d&apos;achat qui doit fournir un certificat à jour.</li>
+      </ul>
+      <p>
+        Notre guide <InternalLink slug="notaire-vs-avocat-cloture-immobiliere-immigrant-guide">notaire ou avocat à la clôture</InternalLink> compare les deux systèmes si vous avez déjà acheté dans une autre province.
       </p>
 
-      <h2 className="text-xl font-extrabold text-midnight">Programmes d&apos;aide provinciaux</h2>
+      <h2 className="text-xl font-extrabold text-midnight">La taxe de bienvenue : calcul et barème</h2>
+      <p>
+        La « taxe de bienvenue » est le nom courant des droits sur les mutations immobilières. Selon{" "}
+        <a href="https://www.quebec.ca/gouvernement/gestion-municipale/finances-fiscalite-municipales/fiscalite/droits-mutations-immobilieres" target="_blank" rel="noopener noreferrer" className="text-gold hover:text-gold-dark underline">Québec.ca</a>,
+        c&apos;est l&apos;acheteur qui la paie, à la municipalité, et il dispose de 31 jours après l&apos;envoi du compte avant que des intérêts s&apos;appliquent. La base d&apos;imposition est la plus élevée de trois valeurs :
+        le prix payé, le prix inscrit à l&apos;acte, ou l&apos;évaluation municipale multipliée par le facteur comparatif. Les tranches sont indexées chaque année ; pour un transfert en 2027 :
+      </p>
+      <div className="overflow-x-auto">
+        <table className="w-full text-base border-collapse">
+          <thead>
+            <tr className="border-b border-gray-200">
+              <th className="text-left py-2 pr-4">Tranche de la base d&apos;imposition (2027)</th>
+              <th className="text-left py-2">Taux</th>
+            </tr>
+          </thead>
+          <tbody className="text-gray-500">
+            <tr className="border-b border-gray-100"><td className="py-2 pr-4">Jusqu&apos;à 64 400 $</td><td>0,5 %</td></tr>
+            <tr className="border-b border-gray-100"><td className="py-2 pr-4">De 64 400 $ à 322 600 $</td><td>1 %</td></tr>
+            <tr><td className="py-2 pr-4">Au-delà de 322 600 $</td><td>1,5 %</td></tr>
+          </tbody>
+        </table>
+      </div>
+      <p>
+        Une municipalité peut fixer un taux plus élevé sur la partie qui dépasse 500 000 $, jusqu&apos;à 3 %, et Montréal peut aller au-delà. Selon{" "}
+        <a href="https://montreal.ca/articles/comment-sont-calcules-les-droits-sur-les-mutations-immobilieres-9279" target="_blank" rel="noopener noreferrer" className="text-gold hover:text-gold-dark underline">montreal.ca</a>,
+        les taux montréalais de 2027 passent à 1,5 % de 322 600 $ à 552 300 $, 2 % jusqu&apos;à 1 104 700 $, 2,5 % jusqu&apos;à 2 136 500 $, 3,5 % jusqu&apos;à 3 113 000 $ et 4 % au-delà.
+        Avant de faire une offre ailleurs qu&apos;à Montréal, vérifiez sur le site de votre municipalité si elle applique un taux majoré. Notre comparatif des{" "}
+        <InternalLink slug="droits-mutation-immobiliere-province-rabais-premier-acheteur">droits de mutation par province</InternalLink> situe le Québec par rapport aux autres provinces.
+      </p>
+
+      <h2 className="text-xl font-extrabold text-midnight">Premiers acheteurs : la taxe de bienvenue remboursée en partie</h2>
+      <p>
+        Depuis l&apos;année d&apos;imposition 2026,{" "}
+        <a href="https://www.revenuquebec.ca/fr/salle-de-presse/nouvelles-fiscales/details/2026-04-21/instauration-dun-credit-dimpot-remboursable-pour-acces-a-la-propriete/" target="_blank" rel="noopener noreferrer" className="text-gold hover:text-gold-dark underline">Revenu Québec</a>{" "}
+        accorde un <strong>crédit d&apos;impôt remboursable pour accès à la propriété</strong>. Il rembourse 100 % des premiers 5 000 $ de droits de mutation et 25 % des 3 500 $ suivants, soit au plus <strong>5 875 $</strong>.
+        Il diminue de 2,35 % de la partie de la base d&apos;imposition qui dépasse 750 000 $ et disparaît à 1 000 000 $. Les principales conditions publiées :
+      </p>
       <ul className="space-y-2">
-        <li><strong>Programme d&apos;habitation abordable Québec :</strong> Aide au logement pour familles à revenu modeste</li>
-        <li><strong>Crédit d&apos;impôt pour l&apos;achat d&apos;une première habitation (Québec) :</strong> Jusqu&apos;à 1 500$ de crédit provincial</li>
-        <li><strong><InternalLink slug="hypotheque-reer-rap-immigrant-premier-achat">RAP (REER)</InternalLink> :</strong> Retrait jusqu&apos;à 60 000$ sans impôt pour premier achat</li>
+        <li>résider au Québec à la fin de l&apos;année d&apos;imposition ;</li>
+        <li>avoir acquis l&apos;habitation dans l&apos;année et avoir payé les droits de mutation en totalité ;</li>
+        <li>première habitation : ni vous ni votre conjoint ne devez avoir été propriétaires d&apos;un logement que vous occupiez pendant la période de référence, qui commence au début de la quatrième année civile précédant l&apos;achat.</li>
       </ul>
+      <p>
+        Un versement anticipé est possible si la base d&apos;imposition ne dépasse pas 1 000 000 $ et que le crédit estimé dépasse 1 000 $, avec une demande au plus tard le 1er décembre de l&apos;année.
+        S&apos;y ajoute le <a href="https://www.revenuquebec.ca/fr/citoyens/credits-dimpot/credit-dimpot-pour-achat-dune-habitation/" target="_blank" rel="noopener noreferrer" className="text-gold hover:text-gold-dark underline">crédit d&apos;impôt pour achat d&apos;une habitation</a>,
+        d&apos;au plus 1 400 $ par habitation admissible, que Revenu Québec présente comme pouvant s&apos;appliquer « également ». Les conditions détaillées des deux crédits figurent dans le formulaire TP-752.HA.
+      </p>
+      <p>
+        Côté fédéral, le RAP permet de retirer jusqu&apos;à 60 000 $ de vos REER pour la mise de fonds selon l&apos;
+        <a href="https://www.canada.ca/fr/agence-revenu/services/impot/particuliers/sujets/reer-regimes-connexes/est-regime-accession-a-propriete/comment-retirer-fonds-reer-cadre-regime-accession-a-propriete.html" target="_blank" rel="noopener noreferrer" className="text-gold hover:text-gold-dark underline">ARC</a>,
+        et il se combine avec le CELIAPP : voir notre guide <InternalLink slug="celiapp-rap-immigrant-premier-acheteur-2026">CELIAPP et RAP</InternalLink>.
+      </p>
+
+      <WizardCta />
+
+      <h2 className="text-xl font-extrabold text-midnight">Exemple chiffré : une maison à 450 000 $ à Laval</h2>
+      <p>
+        Cas <strong>hypothétique</strong> : un couple achète en 2027 une maison à 450 000 $ à Laval, sa première au Canada, avec 45 000 $ de mise de fonds (10 %). On suppose que la municipalité applique le barème de base.
+      </p>
+      <ul className="space-y-2">
+        <li><strong>Prêt et prime :</strong> 405 000 $ empruntés, soit un ratio prêt-valeur de 90 %. Selon le barème de la SCHL, la prime est de 3,10 %, soit 12 555 $, ajoutés au prêt (417 555 $). La taxe provinciale sur cette prime se paie comptant.</li>
+        <li><strong>Taxe de bienvenue :</strong> 0,5 % × 64 400 $ = 322 $ ; 1 % × 258 200 $ = 2 582 $ ; 1,5 % × 127 400 $ = 1 911 $. Total : <strong>4 815 $</strong>.</li>
+        <li><strong>Crédit pour accès à la propriété :</strong> les droits restent sous 5 000 $, le crédit les couvre donc en totalité : 4 815 $ remboursés, auxquels peut s&apos;ajouter le crédit pour achat d&apos;une habitation (au plus 1 400 $), si les conditions sont remplies.</li>
+        <li><strong>Qualification :</strong> à un taux contractuel supposé de 4,5 %, le taux admissible est de 6,5 %. Le paiement de qualification sur 25 ans est d&apos;environ 2 800 $ par mois. Avec 450 $ de taxes et de chauffage (hypothèse), il faut environ <strong>100 000 $</strong> de revenu brut annuel pour rester sous 39 % d&apos;ABD, sans autre dette.</li>
+      </ul>
+      <p>
+        <strong>Même couple, maison à 650 000 $ à Montréal :</strong> mise de fonds minimale de 25 000 $ + 15 000 $ = 40 000 $. Droits de mutation 2027 : 322 $ + 2 582 $ + 1,5 % × 229 700 $ (3 446 $) + 2 % × 97 700 $ (1 954 $) = environ <strong>8 304 $</strong>.
+        Crédit : 5 000 $ + 25 % × 3 304 $ = environ <strong>5 826 $</strong>, sans réduction puisque la base reste sous 750 000 $. Il reste près de 2 500 $ à votre charge.
+      </p>
+      <p>
+        Ces calculs sont des ordres de grandeur : la base d&apos;imposition peut dépasser le prix si l&apos;évaluation municipale ajustée est plus élevée, et chaque prêteur applique ses propres règles. Refaites-les avec vos chiffres dans le{" "}
+        <a href="/outils/calculateur-montant-empruntable" className="text-gold hover:underline font-semibold">calculateur de montant empruntable</a>.
+      </p>
+
+      <h2 className="text-xl font-extrabold text-midnight">Les autres frais à prévoir au Québec</h2>
+      <ul className="space-y-2">
+        <li><strong>Inspection préachat :</strong> non obligatoire, mais une condition d&apos;inspection dans la promesse d&apos;achat vous protège. Voir notre guide de l&apos;<InternalLink slug="offre-achat-conditions-inspection-preachat-immigrant">offre d&apos;achat et de l&apos;inspection</InternalLink>.</li>
+        <li><strong>Honoraires du notaire et frais de publication</strong> des actes au registre foncier.</li>
+        <li><strong>Ajustements à la clôture :</strong> taxes municipales et scolaires déjà payées par le vendeur, que vous lui remboursez au prorata.</li>
+        <li><strong>Assurance habitation :</strong> le prêteur exige une preuve d&apos;assurance avant de verser les fonds.</li>
+        <li><strong>Taxe de vente provinciale sur la prime SCHL</strong>, payable comptant.</li>
+      </ul>
+      <p>
+        La SCHL rappelle que les frais de clôture représentent souvent de 1,5 % à 4 % du prix d&apos;achat, en plus de la mise de fonds. Notre{" "}
+        <InternalLink slug="frais-caches-achat-maison-immigrant-checklist">liste des frais cachés</InternalLink> vous aide à n&apos;en oublier aucun.
+        Retenez surtout le calendrier : la taxe de bienvenue arrive quelques semaines après la clôture, alors que le crédit d&apos;impôt ne vous est versé qu&apos;avec la déclaration de revenus ou par versement anticipé. Il faut pouvoir l&apos;avancer.
+      </p>
+
+      <h2 className="text-xl font-extrabold text-midnight">Nouveaux arrivants au Québec : les points d&apos;attention</h2>
+      <ul className="space-y-2">
+        <li><strong>Résidents temporaires :</strong> l&apos;achat d&apos;une propriété résidentielle par des non-Canadiens est encadré par une loi fédérale, avec des exemptions selon le statut. Vérifiez votre cas dans notre guide de l&apos;<InternalLink slug="interdiction-achat-non-canadien-exemptions-2027">interdiction d&apos;achat et ses exemptions</InternalLink> avant toute promesse d&apos;achat.</li>
+        <li><strong>Propriété dans votre pays d&apos;origine :</strong> la condition de première habitation du crédit québécois porte sur la période de référence. La page de Revenu Québec ne précise pas si un logement détenu à l&apos;étranger compte : vérifiez-le avant d&apos;intégrer ce crédit dans votre budget.</li>
+        <li><strong>Mise de fonds venant de l&apos;étranger :</strong> le notaire et le prêteur demanderont d&apos;en retracer l&apos;origine. Prévoyez les relevés en amont ; voir notre guide pour <InternalLink slug="transferer-mise-de-fonds-etranger-canada">transférer une mise de fonds de l&apos;étranger</InternalLink>.</li>
+        <li><strong>Historique de crédit court :</strong> les prêteurs peuvent accepter d&apos;autres preuves selon les programmes ; voir notre guide sur l&apos;<InternalLink slug="hypotheque-sans-historique-credit">hypothèque sans historique de crédit</InternalLink>.</li>
+      </ul>
+
+      <h2 className="text-xl font-extrabold text-midnight">Questions fréquentes : hypothèque au Québec</h2>
+      <p><strong>Faut-il obligatoirement un notaire pour acheter une maison au Québec ?</strong><br />
+        Pour l&apos;hypothèque, oui : une hypothèque immobilière doit être constituée par acte notarié en minute. En pratique, le même notaire reçoit l&apos;acte de vente et l&apos;acte d&apos;hypothèque, et publie les deux au registre foncier.</p>
+      <p><strong>Comment calculer la taxe de bienvenue au Québec ?</strong><br />
+        On applique le barème par tranches à la base d&apos;imposition (le plus élevé entre le prix, le prix inscrit à l&apos;acte et l&apos;évaluation municipale ajustée). En 2027 : 0,5 % jusqu&apos;à 64 400 $, 1 % jusqu&apos;à 322 600 $, 1,5 % au-delà, avec des taux plus élevés à Montréal et dans certaines municipalités au-delà de 500 000 $. Pour une base de 350 000 $, Québec.ca donne 3 315 $.</p>
+      <p><strong>La taxe de bienvenue est-elle remboursée aux premiers acheteurs ?</strong><br />
+        En partie, depuis 2026 : le crédit d&apos;impôt remboursable pour accès à la propriété couvre 100 % des premiers 5 000 $ de droits et 25 % des 3 500 $ suivants, au plus 5 875 $, avec une réduction au-delà de 750 000 $ de base d&apos;imposition.</p>
+      <p><strong>Quand faut-il payer la taxe de bienvenue ?</strong><br />
+        Le droit est dû dès le transfert, mais la municipalité vous envoie un compte : vous avez 31 jours après l&apos;envoi de ce compte avant que des intérêts courent. Certaines municipalités permettent de payer en plusieurs versements.</p>
+      <p><strong>Les règles de qualification sont-elles différentes au Québec ?</strong><br />
+        Non. Les ratios ABD et ATD, le taux admissible du BSIF, la mise de fonds minimale et l&apos;assurance prêt hypothécaire sont les mêmes partout au Canada. La seule différence liée à l&apos;assurance : la taxe de vente provinciale sur la prime, payable comptant.</p>
+      <p><strong>Un nouvel arrivant peut-il obtenir le crédit pour accès à la propriété ?</strong><br />
+        Les conditions publiées portent sur la résidence au Québec en fin d&apos;année, le paiement des droits et l&apos;absence de logement occupé en propriété pendant la période de référence, sans condition de citoyenneté mentionnée. Vérifiez votre situation dans le formulaire TP-752.HA, surtout si vous étiez propriétaire à l&apos;étranger.</p>
+
+      <p>
+        Pour savoir où vous en êtes, le <a href="/wizard/quebec" className="text-gold hover:underline font-semibold">questionnaire gratuit pour le Québec</a> analyse votre situation et vous envoie un diagnostic par e-mail.
+      </p>
+
+      <p className="text-base text-gray-500">
+        Sources consultées le 22 décembre 2026 : Revenu Québec, « Instauration d&apos;un crédit d&apos;impôt remboursable pour accès à la propriété » (21 avril 2026), « Montant du crédit d&apos;impôt pour accès à la propriété » (page mise à jour le 28 septembre 2026),
+        « Crédit d&apos;impôt pour achat d&apos;une habitation » (31 août 2026) ; Québec.ca, « Droits sur les mutations immobilières » ; Ville de Montréal, « Comment sont calculés les droits sur les mutations immobilières » (2 décembre 2026) ;
+        SCHL, « Calcul des rapports ABD et ATD », « Coûts de l&apos;assurance prêt hypothécaire » et « Suis-je admissible à l&apos;assurance prêt hypothécaire? » ; BSIF, « Taux admissible minimal » ; ARC, « Comment retirer des fonds des REER dans le cadre du RAP » (20 janvier 2026) ; Éducaloi, « Les hypothèques ».
+        Les taux de l&apos;exemple chiffré sont hypothétiques et donnent des ordres de grandeur. Ce guide est informatif et ne remplace pas l&apos;analyse d&apos;un prêteur, d&apos;un notaire ou d&apos;un fiscaliste.
+      </p>
 
       <WizardCta variant="dark" />
     </>
