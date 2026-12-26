@@ -38,7 +38,7 @@ export const blogSeo: Record<string, { seoTitle: string; published: string; upda
   "hypotheque-apres-faillite-mauvais-credit-immigrant": { seoTitle: "Hypothèque après une faillite ou avec un mauvais crédit", published: "2026-04-04" },
   "assurance-habitation-immigrant-guide": { seoTitle: "Assurance habitation : ce qu'il faut avant la signature", published: "2026-04-04" },
   "hypotheque-refugie-personne-protegee-canada": { seoTitle: "Hypothèque pour réfugié ou personne protégée au Canada", published: "2026-04-04" },
-  "assurance-hypothecaire-schl-primes-guide-2026": { seoTitle: "Primes d'assurance SCHL 2026 : guide simplifié", published: "2026-04-05" },
+  "assurance-hypothecaire-schl-primes-guide-2026": { seoTitle: "Prime SCHL 2026 : barème, calcul et taxe au Québec", published: "2026-04-05", updated: "2026-12-26" },
   "stress-test-hypothecaire-canada-immigrant-guide": { seoTitle: "Test de résistance hypothécaire : comment le réussir", published: "2026-04-05" },
   "droits-mutation-immobiliere-province-rabais-premier-acheteur": { seoTitle: "Droits de mutation (taxe de bienvenue) par province", published: "2026-04-05" },
   "programme-schl-nouveaux-arrivants-guide-complet": { seoTitle: "Programme SCHL pour nouveaux arrivants : conditions", published: "2026-04-05" },

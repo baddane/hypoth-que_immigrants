@@ -392,11 +392,11 @@ export const blogPosts: BlogPost[] = [
   // ====== ARTICLE #35 — ASSURANCE SCHL ======
   {
     slug: "assurance-hypothecaire-schl-primes-guide-2026",
-    title: "Assurance hypothécaire SCHL : guide simplifié des primes 2026",
-    subtitle: "Tableau des primes, calcul, exemptions et tout ce que la SCHL ne vous explique pas clairement.",
-    description: "Guide simplifié de l'assurance hypothécaire SCHL 2026. Tableau des primes par mise de fonds, calcul, exemptions et programmes pour immigrants au Canada.",
+    title: "Prime SCHL 2026 : barème officiel, calcul et taxe au Québec",
+    subtitle: "Le taux selon votre mise de fonds, la surprime de 30 ans, la taxe à payer comptant et un exemple chiffré complet.",
+    description: "Prime SCHL 2026 : barème officiel par mise de fonds (4,00 %, 3,10 %, 2,80 %), calcul pas à pas, surprime 30 ans, taxe sur la prime au Québec et cas des nouveaux arrivants.",
     category: "Financement",
-    readTime: "10 min",
+    readTime: "12 min",
     wizardVariant: "resident-permanent",
     relatedSlugs: ["hypotheque-travailleur-temporaire-5pourcent", "acheter-duplex-triplex-immigrant-mise-de-fonds", "frais-caches-achat-maison-immigrant-checklist"],
   },
