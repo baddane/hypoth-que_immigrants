@@ -3084,80 +3084,188 @@ export const blogContentMap: Record<string, React.ReactNode> = {
 
   "assurance-hypothecaire-schl-primes-guide-2026": (
     <>
-      <h2>Qu&rsquo;est-ce que l&rsquo;assurance hypothécaire SCHL ?</h2>
       <p>
-        Au Canada, si votre mise de fonds est inférieure à 20 % du prix d&rsquo;achat, vous devez obligatoirement souscrire une <strong>assurance prêt hypothécaire</strong>. Cette assurance protège le prêteur (pas vous) en cas de défaut de paiement. Elle est fournie par la <strong>SCHL (Société canadienne d&rsquo;hypothèques et de logement)</strong>, aussi connue sous le nom anglais CMHC, ou par des assureurs privés comme Sagen et Canada Guaranty.
+        Vous achetez avec moins de 20 % de mise de fonds ? Votre prêt devra être assuré, et la prime d’assurance SCHL sera l’un des plus gros frais de votre achat, souvent plus de 10 000 $.
+        Ce guide donne le barème officiel, la façon exacte de calculer la prime, la surprime de l’amortissement sur 30 ans, la taxe à payer comptant au Québec, un exemple chiffré complet
+        et les points qui concernent particulièrement les nouveaux arrivants.
+      </p>
+
+      <h2 className="text-xl font-extrabold text-midnight">Prime SCHL : la réponse courte</h2>
+      <p>
+        La prime SCHL est un pourcentage du <strong>montant du prêt</strong> (pas du prix), qui dépend de votre mise de fonds : <strong>4,00 %</strong> avec 5 % à 9,99 % de mise de fonds,
+        <strong> 3,10 %</strong> avec 10 % à 14,99 %, <strong>2,80 %</strong> avec 15 % à 19,99 %, selon le
+        <a href="https://www.cmhc-schl.gc.ca/consommateurs/acheter-une-maison/assurance-pret-hypothecaire-pour-les-consommateurs/couts-de-lassurance-pret-hypothecaire-schl" target="_blank" rel="noopener noreferrer" className="text-gold hover:text-gold-dark underline"> barème publié par la SCHL</a>.
+        Elle est en général ajoutée au prêt. Au Québec, en Ontario et en Saskatchewan, une taxe provinciale s’ajoute à la prime et se paie comptant à la signature.
+        Pour votre cas précis, le <a href="/outils/calculateur-prime-schl" className="text-gold hover:underline font-semibold">calculateur de prime SCHL</a> fait le calcul en quelques secondes.
+      </p>
+
+      <h2 className="text-xl font-extrabold text-midnight">À quoi sert l’assurance prêt hypothécaire, et quand est-elle obligatoire ?</h2>
+      <p>
+        L’assurance prêt hypothécaire protège le <strong>prêteur</strong>, pas vous : si l’emprunteur ne rembourse plus, c’est l’assureur qui couvre la perte. En échange, le prêteur accepte de financer
+        jusqu’à 95 % du prix d’une maison. C’est ce qui permet d’acheter avec 5 % de mise de fonds au lieu de 20 %.
       </p>
       <p>
-        Pour les immigrants, c&rsquo;est souvent une <strong>bonne nouvelle</strong> : grâce à cette assurance, vous pouvez acheter avec seulement 5 % de mise de fonds au lieu de 20 %. Le coût de la prime est ajouté à votre hypothèque et réparti sur vos paiements mensuels.
+        L’<a href="https://www.canada.ca/fr/agence-consommation-matiere-financiere/services/hypotheques/combien-mise-de-fonds.html" target="_blank" rel="noopener noreferrer" className="text-gold hover:text-gold-dark underline">Agence de la consommation en matière financière du Canada (ACFC)</a> le
+        résume ainsi : si votre mise de fonds est inférieure à 20 % du prix d’achat, l’assurance est habituellement requise. Elle ajoute qu’un prêteur peut aussi l’exiger avec 20 % ou plus,
+        par exemple pour un travailleur autonome ou un dossier de crédit faible.
       </p>
       <p>
-        Source officielle : <a href="https://www.cmhc-schl.gc.ca/consumers/home-buying/mortgage-loan-insurance-for-consumers/cmhc-mortgage-loan-insurance-cost" target="_blank" rel="noopener noreferrer">Coût de l&rsquo;assurance prêt hypothécaire SCHL</a>.
+        La SCHL (Société canadienne d’hypothèques et de logement) n’est pas le seul assureur : des assureurs privés, comme Sagen et Canada Guaranty, offrent le même type de couverture.
+        C’est le prêteur qui choisit l’assureur, pas vous. Ce guide utilise le barème de la SCHL, la référence publique ; les autres assureurs publient leurs propres grilles.
+      </p>
+
+      <h2 className="text-xl font-extrabold text-midnight">Le barème officiel des primes SCHL</h2>
+      <p>
+        Tout part du <strong>ratio prêt-valeur (RPV)</strong> : la part du prix financée par le prêt. Avec 5 % de mise de fonds, le RPV est de 95 % ; avec 15 %, il est de 85 %.
+        Voici les taux de la SCHL pour un propriétaire-occupant (1 à 4 logements, dont un occupé par vous) :
+      </p>
+      <div className="overflow-x-auto">
+        <table className="w-full text-base border-collapse">
+          <thead>
+            <tr className="border-b border-gray-200">
+              <th className="text-left py-2 pr-4">Ratio prêt-valeur</th>
+              <th className="text-left py-2 pr-4">Mise de fonds</th>
+              <th className="text-left py-2 pr-4">Prime (amortissement 25 ans)</th>
+              <th className="text-left py-2">Prime (amortissement 30 ans)</th>
+            </tr>
+          </thead>
+          <tbody className="text-gray-500">
+            <tr className="border-b border-gray-100"><td className="py-2 pr-4">65 % ou moins</td><td className="pr-4">35 % ou plus</td><td className="pr-4">0,60 %</td><td>—</td></tr>
+            <tr className="border-b border-gray-100"><td className="py-2 pr-4">65,01 % à 75 %</td><td className="pr-4">25 % à 34,99 %</td><td className="pr-4">1,70 %</td><td>—</td></tr>
+            <tr className="border-b border-gray-100"><td className="py-2 pr-4">75,01 % à 80 %</td><td className="pr-4">20 % à 24,99 %</td><td className="pr-4">2,40 %</td><td>—</td></tr>
+            <tr className="border-b border-gray-100"><td className="py-2 pr-4">80,01 % à 85 %</td><td className="pr-4">15 % à 19,99 %</td><td className="pr-4">2,80 %</td><td>3,00 %</td></tr>
+            <tr className="border-b border-gray-100"><td className="py-2 pr-4">85,01 % à 90 %</td><td className="pr-4">10 % à 14,99 %</td><td className="pr-4">3,10 %</td><td>3,30 %</td></tr>
+            <tr className="border-b border-gray-100"><td className="py-2 pr-4">90,01 % à 95 %</td><td className="pr-4">5 % à 9,99 %</td><td className="pr-4">4,00 %</td><td>4,20 %</td></tr>
+            <tr><td className="py-2 pr-4">90,01 % à 95 %, mise de fonds non traditionnelle</td><td className="pr-4">5 % à 9,99 % (empruntée)</td><td className="pr-4">4,50 %</td><td>4,70 %</td></tr>
+          </tbody>
+        </table>
+      </div>
+      <p>
+        Les lignes de 65 % à 80 % concernent les prêts qu’un prêteur choisit de faire assurer alors que vous avez 20 % ou plus : vous n’êtes pas obligé de les payer en tant qu’acheteur.
+        La colonne « 30 ans » applique la surprime de <strong>0,20 %</strong> que la SCHL prévoit quand l’amortissement dépasse 25 ans ; elle correspond aux taux publiés pour le produit
+        <a href="https://www.cmhc-schl.gc.ca/fr/professionnels/financement-de-projets-et-financement-hypothecaire/assurance-pret-hypothecaire/aph-po-et-petits-immeubles-locatifs/premier-chez-soi" target="_blank" rel="noopener noreferrer" className="text-gold hover:text-gold-dark underline"> SCHL Premier chez-soi</a>.
+      </p>
+      <p>
+        Une <strong>mise de fonds non traditionnelle</strong> est une mise de fonds empruntée, par exemple avec un prêt personnel ou une marge de crédit non garantie. La SCHL ne l’accepte que pour
+        1 ou 2 logements, avec un RPV de 90,01 % à 95 % et de solides antécédents de crédit. Une mise de fonds tirée de vos économies, de la vente d’une propriété ou d’un don non remboursable
+        d’un proche parent est dite traditionnelle.
       </p>
 
       <WizardCta />
 
-      <h2>Tableau des primes SCHL 2026 selon la mise de fonds</h2>
+      <h2 className="text-xl font-extrabold text-midnight">Comment calculer la prime SCHL : exemple chiffré</h2>
       <p>
-        Le taux de prime dépend du <strong>ratio prêt-valeur (RPV)</strong>, c&rsquo;est-à-dire le pourcentage du prix financé par l&rsquo;hypothèque. Voici le tableau officiel simplifié :
+        Prenons l’achat d’un condo à <strong>450 000 $</strong> au Québec, avec la mise de fonds minimale de 5 % (22 500 $) et un amortissement de 25 ans.
       </p>
-      <table>
-        <thead>
-          <tr>
-            <th>Mise de fonds</th>
-            <th>Ratio prêt-valeur</th>
-            <th>Prime SCHL (% du prêt)</th>
-            <th>Exemple sur 400 000 $</th>
-          </tr>
-        </thead>
-        <tbody>
-          <tr><td>5 %</td><td>95 %</td><td>4,00 %</td><td>15 200 $</td></tr>
-          <tr><td>10 %</td><td>90 %</td><td>3,10 %</td><td>11 160 $</td></tr>
-          <tr><td>15 %</td><td>85 %</td><td>2,80 %</td><td>9 520 $</td></tr>
-          <tr><td>20 % ou plus</td><td>80 % ou moins</td><td>0 % (aucune prime)</td><td>0 $</td></tr>
-        </tbody>
-      </table>
-      <p>
-        <strong>Attention</strong> : la prime est calculée sur le <em>montant du prêt</em>, pas sur le prix de la propriété. Elle est ensuite ajoutée au solde de votre hypothèque. Par exemple, pour une maison de 400 000 $ avec 5 % de mise de fonds (20 000 $), le prêt est de 380 000 $ et la prime SCHL de 4 % = 15 200 $. Votre hypothèque totale sera donc de 395 200 $.
-      </p>
-
-      <h2>Cas spéciaux pour les immigrants</h2>
-      <p>
-        Le <strong>programme SCHL Nouveaux Arrivants</strong> permet aux résidents permanents et certains travailleurs temporaires d&rsquo;acheter avec seulement 5 % de mise de fonds, même <strong>sans historique de crédit canadien</strong>. Conditions clés :
-      </p>
-      <ul>
-        <li>Être arrivé au Canada depuis moins de 5 ans (résidents permanents) ou avoir un permis de travail valide</li>
-        <li>Avoir un emploi stable au Canada</li>
-        <li>La mise de fonds doit provenir de vos propres ressources (épargne, don familial documenté)</li>
-        <li>Maximum 25 ans d&rsquo;amortissement (30 ans si premier achat depuis décembre 2024)</li>
+      <ul className="space-y-2">
+        <li><strong>Montant du prêt</strong> : 450 000 $ − 22 500 $ = 427 500 $ (RPV de 95 %).</li>
+        <li><strong>Prime SCHL</strong> : 427 500 $ × 4,00 % = <strong>17 100 $</strong>, ajoutés au prêt.</li>
+        <li><strong>Prêt total</strong> : 427 500 $ + 17 100 $ = 444 600 $, sur lequel vous paierez des intérêts pendant toute la durée.</li>
+        <li><strong>Taxe québécoise sur la prime</strong> : 9 % × 17 100 $ = 1 539 $, à payer comptant. Pour une prime payée après le 31 décembre 2026, le taux passe à 9,975 %, soit environ 1 706 $.</li>
       </ul>
       <p>
-        Détails complets dans notre article <InternalLink slug="programme-schl-nouveaux-arrivants-guide-complet">Programme SCHL Nouveaux Arrivants</InternalLink>.
+        Si le même acheteur est admissible à l’amortissement de 30 ans (premier acheteur ou construction neuve), la prime passe à 427 500 $ × 4,20 % = 17 955 $, soit 855 $ de plus,
+        sans compter les intérêts supplémentaires d’un remboursement plus long. Notre guide sur l’<InternalLink slug="premier-chez-soi-schl-amortissement-30-ans-guide">amortissement de 30 ans pour premier acheteur</InternalLink> aide à peser ce choix.
+      </p>
+      <p>Voici ce que donne la même maison de 450 000 $ avec une mise de fonds plus élevée :</p>
+      <div className="overflow-x-auto">
+        <table className="w-full text-base border-collapse">
+          <thead>
+            <tr className="border-b border-gray-200">
+              <th className="text-left py-2 pr-4">Mise de fonds</th>
+              <th className="text-left py-2 pr-4">Prêt</th>
+              <th className="text-left py-2 pr-4">Taux de prime</th>
+              <th className="text-left py-2">Prime SCHL</th>
+            </tr>
+          </thead>
+          <tbody className="text-gray-500">
+            <tr className="border-b border-gray-100"><td className="py-2 pr-4">5 % (22 500 $)</td><td className="pr-4">427 500 $</td><td className="pr-4">4,00 %</td><td>17 100 $</td></tr>
+            <tr className="border-b border-gray-100"><td className="py-2 pr-4">10 % (45 000 $)</td><td className="pr-4">405 000 $</td><td className="pr-4">3,10 %</td><td>12 555 $</td></tr>
+            <tr className="border-b border-gray-100"><td className="py-2 pr-4">15 % (67 500 $)</td><td className="pr-4">382 500 $</td><td className="pr-4">2,80 %</td><td>10 710 $</td></tr>
+            <tr><td className="py-2 pr-4">20 % (90 000 $)</td><td className="pr-4">360 000 $</td><td className="pr-4">aucune prime obligatoire</td><td>0 $</td></tr>
+          </tbody>
+        </table>
+      </div>
+      <p>
+        <strong>L’effet de seuil à surveiller.</strong> Le taux s’applique à tout le prêt, pas à une tranche. Avec 44 000 $ de mise de fonds sur 450 000 $ (9,78 %), le prêt de 406 000 $ reste dans la
+        tranche à 4,00 % : 16 240 $ de prime. En ajoutant 1 000 $ pour atteindre 10 %, la prime tombe à 12 555 $. Ces 1 000 $ font économiser 3 685 $ de prime. Vérifiez toujours si vous êtes juste sous un seuil.
       </p>
 
-      <h2>Comment réduire le coût de l&rsquo;assurance SCHL</h2>
+      <h2 className="text-xl font-extrabold text-midnight">Mise de fonds minimale et prix maximal assurable</h2>
       <p>
-        La prime SCHL peut représenter des milliers de dollars, mais vous avez des leviers pour la réduire :
+        Selon les critères du produit <a href="https://www.cmhc-schl.gc.ca/fr/professionals/project-funding-and-mortgage-financing/mortgage-loan-insurance/mortgage-loan-insurance-homeownership-programs/purchase" target="_blank" rel="noopener noreferrer" className="text-gold hover:text-gold-dark underline">SCHL Achat</a>,
+        la mise de fonds minimale pour 1 ou 2 logements est de <strong>5 % sur les premiers 500 000 $</strong> et de <strong>10 % sur la partie qui dépasse 500 000 $</strong>. Pour 3 ou 4 logements, elle est de 10 %.
+        Le prix d’achat doit être <strong>inférieur à 1 500 000 $</strong> : au-delà, le prêt n’est pas assurable et il faut 20 % de mise de fonds.
       </p>
-      <ul>
-        <li><strong>Augmentez votre mise de fonds</strong> : passer de 5 % à 10 % réduit la prime de 4,00 % à 3,10 % — une économie de plus de 3 000 $ sur un prêt de 360 000 $</li>
-        <li><strong>Utilisez le CELIAPP + RAP</strong> : combinez le Compte d&rsquo;épargne libre d&rsquo;impôt pour l&rsquo;achat d&rsquo;une première propriété (40 000 $) et le Régime d&rsquo;accession à la propriété (60 000 $) pour constituer une mise de fonds plus importante. Voir notre <InternalLink slug="celiapp-rap-immigrant-premier-acheteur-2026">guide CELIAPP + RAP</InternalLink></li>
-        <li><strong>Visez la barre des 20 %</strong> : si vous pouvez atteindre 20 % de mise de fonds, aucune prime n&rsquo;est requise</li>
-        <li><strong>Comparez les assureurs</strong> : Sagen et Canada Guaranty offrent parfois des primes légèrement différentes de la SCHL</li>
+      <p>
+        Exemple : pour une maison à 600 000 $, la mise de fonds minimale est de 25 000 $ (5 % de 500 000 $) + 10 000 $ (10 % de 100 000 $) = 35 000 $. Le prêt de 565 000 $ correspond à un RPV d’environ 94,2 % :
+        la prime est de 4,00 %, soit 22 600 $.
+      </p>
+      <p>
+        La SCHL fixe aussi les limites de dette du dossier : ratio ABD de 39 % et ATD de 44 %, calculés au plus élevé entre votre taux contractuel majoré de 2 % et 5,25 %, et une cote de crédit
+        d’au moins 600 pour un emprunteur ou une caution. Ce sont les mêmes ratios que ceux du <InternalLink slug="stress-test-hypothecaire-canada-immigrant-guide">test de résistance hypothécaire</InternalLink>.
+      </p>
+
+      <h2 className="text-xl font-extrabold text-midnight">La taxe sur la prime : le frais que l’on oublie</h2>
+      <p>
+        La SCHL précise qu’au Québec, en Ontario et en Saskatchewan, la taxe de vente provinciale s’applique à la prime et <strong>ne peut pas être ajoutée au prêt</strong>. Elle se règle donc comptant,
+        en général chez le notaire au Québec ou chez l’avocat ailleurs, au moment de la signature.
+      </p>
+      <p>
+        Au Québec, il s’agit de la taxe sur les primes d’assurance. <a href="https://www.revenuquebec.ca/fr/salle-de-presse/nouvelles-fiscales/details/2026-04-09/uniformisation-du-taux-de-la-taxe-sur-les-primes-dassurance-avec-celui-de-la-tvq/" target="_blank" rel="noopener noreferrer" className="text-gold hover:text-gold-dark underline">Revenu Québec</a> indique
+        que son taux de 9 % passe à <strong>9,975 %</strong>, le taux de la TVQ, pour les primes payées après le 31 décembre 2026. Pour un achat signé en 2027, prévoyez donc près de 10 % de la prime en liquidités,
+        en plus de la mise de fonds, de la <InternalLink slug="droits-mutation-immobiliere-province-rabais-premier-acheteur">taxe de bienvenue</InternalLink> et des autres <InternalLink slug="frais-caches-achat-maison-immigrant-checklist">frais d’achat</InternalLink>.
+        Pour l’Ontario et la Saskatchewan, demandez le montant exact à votre prêteur ou à votre avocat.
+      </p>
+
+      <h2 className="text-xl font-extrabold text-midnight">Comment payer moins de prime SCHL</h2>
+      <ul className="space-y-2">
+        <li><strong>Franchir le seuil suivant.</strong> Passer de 9,99 % à 10 % ou de 14,99 % à 15 % de mise de fonds change le taux appliqué à tout le prêt, comme dans l’exemple ci-dessus.</li>
+        <li><strong>Grossir la mise de fonds avec le CELIAPP et le RAP.</strong> Ces deux comptes permettent d’épargner à l’abri de l’impôt pour une première propriété ; notre guide <InternalLink slug="celiapp-rap-immigrant-premier-acheteur-2026">CELIAPP et RAP</InternalLink> explique comment les combiner.</li>
+        <li><strong>Garder 25 ans si les paiements le permettent.</strong> L’amortissement de 30 ans ajoute 0,20 % de prime et des intérêts.</li>
+        <li><strong>Viser une habitation éconergétique.</strong> La SCHL annonce une remise pouvant aller jusqu’à 25 % de la prime pour une habitation éconergétique achetée avec un prêt qu’elle assure.</li>
+        <li><strong>Penser à la transférabilité.</strong> Si vous revendez pour racheter, la prime déjà payée peut suivre, avec une remise de 100 % dans les 6 mois, 50 % dans les 12 mois et 25 % dans les 24 mois suivant la clôture du prêt initial. Voir notre guide pour <InternalLink slug="transferer-hypotheque-portabilite">transférer son hypothèque</InternalLink>.</li>
       </ul>
+
+      <h2 className="text-xl font-extrabold text-midnight">Nouveaux arrivants : ce qui change pour vous</h2>
+      <ul className="space-y-2">
+        <li><strong>Vous êtes admissible.</strong> Les produits SCHL Achat et Premier chez-soi visent les citoyens canadiens, les résidents permanents et les résidents non permanents légalement autorisés à travailler au Canada, pour un logement qu’ils occupent.</li>
+        <li><strong>Pas de mise de fonds empruntée si vous n’êtes pas résident permanent.</strong> La SCHL exclut la mise de fonds non traditionnelle pour les résidents non permanents : il faut des économies, le produit d’une vente ou un don.</li>
+        <li><strong>Argent venu de l’étranger.</strong> Le prêteur demandera d’où viennent les fonds. Préparez les relevés et l’historique du transfert ; notre guide pour <InternalLink slug="transferer-mise-de-fonds-etranger-canada">transférer sa mise de fonds de l’étranger</InternalLink> détaille les preuves attendues.</li>
+        <li><strong>Peu ou pas d’historique de crédit canadien.</strong> La SCHL a des critères adaptés aux nouveaux arrivants ; voir le <InternalLink slug="programme-schl-nouveaux-arrivants-guide-complet">programme SCHL pour nouveaux arrivants</InternalLink>.</li>
+        <li><strong>Premier acheteur au Canada.</strong> La définition de la SCHL vise notamment quiconque n’a jamais acheté de propriété au Canada : beaucoup de nouveaux arrivants y entrent, et peuvent donc demander l’amortissement de 30 ans.</li>
+      </ul>
+
+      <h2 className="text-xl font-extrabold text-midnight">Questions fréquentes sur la prime SCHL</h2>
+      <p><strong>La prime SCHL est-elle calculée sur le prix ou sur le prêt ?</strong><br />
+        Sur le montant du prêt. Pour une maison de 450 000 $ avec 5 % de mise de fonds, la prime de 4,00 % s’applique aux 427 500 $ empruntés, soit 17 100 $.</p>
+      <p><strong>Doit-on payer la prime SCHL comptant ?</strong><br />
+        Non, la prime est habituellement ajoutée au prêt et remboursée avec vos paiements. Seule la taxe provinciale sur la prime (Québec, Ontario, Saskatchewan) se paie comptant.</p>
+      <p><strong>Combien coûte l’assurance SCHL avec 10 % de mise de fonds ?</strong><br />
+        3,10 % du prêt avec un amortissement de 25 ans, 3,30 % sur 30 ans. Sur une maison de 450 000 $, cela fait 12 555 $ sur 25 ans.</p>
+      <p><strong>Y a-t-il une prime SCHL avec 20 % de mise de fonds ?</strong><br />
+        Pas d’assurance obligatoire en général. Un prêteur peut toutefois exiger une assurance dans certains dossiers (travailleur autonome, crédit faible, selon l’ACFC) ou faire assurer le prêt de son côté.</p>
+      <p><strong>Quel est le prix maximal pour une hypothèque assurée ?</strong><br />
+        Selon les critères de la SCHL, le prix d’achat doit être inférieur à 1 500 000 $. Au-delà, il faut au moins 20 % de mise de fonds.</p>
+      <p><strong>La prime SCHL est-elle remboursée si je vends ?</strong><br />
+        Elle ne vous est pas versée, mais elle peut être reportée sur la propriété suivante grâce à la transférabilité SCHL, avec une remise qui dépend du délai depuis la clôture du prêt initial.</p>
+
       <p>
-        Référence : <a href="https://www.cmhc-schl.gc.ca/consumers/home-buying/mortgage-loan-insurance-for-consumers" target="_blank" rel="noopener noreferrer">Page SCHL - Assurance prêt hypothécaire pour consommateurs</a>.
+        Pour connaître le montant que vous pourrez emprunter, prime comprise, utilisez le <a href="/outils/calculateur-montant-empruntable" className="text-gold hover:underline font-semibold">calculateur de montant empruntable</a>,
+        puis le <a href="/wizard" className="text-gold hover:underline font-semibold">questionnaire gratuit</a>, qui analyse votre situation et vous envoie un diagnostic par e-mail.
       </p>
 
-      <h2>Questions fréquentes sur l&rsquo;assurance SCHL</h2>
-      <p><strong>La prime est-elle remboursable ?</strong> Non. Une fois payée, la prime n&rsquo;est pas remboursable, même si vous vendez la propriété rapidement.</p>
-      <p><strong>Peut-on transférer l&rsquo;assurance ?</strong> Oui, dans certains cas, l&rsquo;assurance SCHL est portable : si vous vendez et achetez une nouvelle propriété, vous pouvez transférer la prime restante.</p>
-      <p><strong>L&rsquo;assurance SCHL est-elle la même chose que l&rsquo;assurance habitation ?</strong> Non. L&rsquo;assurance SCHL protège le <em>prêteur</em>. L&rsquo;assurance habitation protège <em>vous et votre propriété</em>. Les deux sont obligatoires. Voir notre <InternalLink slug="assurance-habitation-immigrant-guide">guide assurance habitation</InternalLink>.</p>
-      <p><strong>Prix maximum assuré ?</strong> La SCHL assure les propriétés jusqu&rsquo;à 1,5 million de dollars (depuis décembre 2024).</p>
+      <p className="text-base text-gray-500">
+        Sources consultées le 26 décembre 2026 : SCHL, « Coûts de l’assurance prêt hypothécaire SCHL » et « Primes d’assurance prêt hypothécaire » (propriétaires-occupants et petits immeubles locatifs) ;
+        SCHL, critères des produits « SCHL Achat » et « SCHL Premier chez-soi » ; ACFC, « Combien faut-il pour une mise de fonds » (page modifiée le 15 octobre 2025) ;
+        Revenu Québec, « Uniformisation du taux de la taxe sur les primes d’assurance avec celui de la TVQ » (9 avril 2026). Les exemples chiffrés appliquent ces barèmes à des prix hypothétiques.
+        Ce guide est informatif et ne remplace pas l’analyse d’un prêteur ou d’un courtier.
+      </p>
 
       <WizardCta variant="dark" />
     </>
   ),
+
 
   "stress-test-hypothecaire-canada-immigrant-guide": (
     <>
