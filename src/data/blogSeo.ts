@@ -45,7 +45,7 @@ export const blogSeo: Record<string, { seoTitle: string; published: string; upda
   "rapport-credit-equifax-transunion-immigrant-canada": { seoTitle: "Rapport de crédit Equifax et TransUnion : le lire et l'obtenir", published: "2026-04-05" },
   "immeuble-locatif-2-4-logements-schl-income-property-immigrant": { seoTitle: "Acheter un immeuble de 2 à 4 logements avec la SCHL", published: "2026-04-05" },
   "premier-chez-soi-schl-amortissement-30-ans-guide": { seoTitle: "Amortissement 30 ans pour premier acheteur : le guide", published: "2026-04-05" },
-  "puis-je-me-permettre-maison-canada-guide-realiste": { seoTitle: "Puis-je me permettre une maison au Canada ?", published: "2026-04-05" },
+  "puis-je-me-permettre-maison-canada-guide-realiste": { seoTitle: "Combien puis-je emprunter pour une maison ? Calcul 2026", published: "2026-04-05", updated: "2026-12-29" },
   "renouvellement-hypothecaire-guide-eviter-choc-paiement": { seoTitle: "Renouvellement hypothécaire : délais, négociation, choc", published: "2026-04-05", updated: "2026-12-08" },
   "taux-hypothecaires-comprendre-choisir-guide": { seoTitle: "Taux hypothécaires au Canada : comprendre et choisir", published: "2026-04-05" },
   "taux-directeur-banque-canada-juin-2026-impact-immigrant": { seoTitle: "Taux directeur à 2,25 % : ce que change juin 2026", published: "2026-06-27" },
