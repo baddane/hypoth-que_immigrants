@@ -466,11 +466,11 @@ export const blogPosts: BlogPost[] = [
   // ====== ARTICLE #42 — ACCESSIBILITÉ / PUIS-JE ME PERMETTRE ======
   {
     slug: "puis-je-me-permettre-maison-canada-guide-realiste",
-    title: "Puis-je me permettre une maison au Canada ? Guide réaliste pour immigrants",
-    subtitle: "Évaluation honnête de votre capacité d'achat immobilier au Canada.",
-    description: "Guide réaliste pour évaluer si vous pouvez acheter une maison au Canada comme immigrant. Ratios ABD/ATD, stratégies d'accessibilité, co-emprunt et alternatives en période de crise du logement.",
+    title: "Combien puis-je emprunter pour une maison ? Le calcul réaliste",
+    subtitle: "Ratios ABD et ATD, test de résistance, revenu nécessaire selon le prix et argent comptant à prévoir, avec un exemple chiffré complet.",
+    description: "Combien puis-je emprunter pour une maison au Canada ? Le calcul des prêteurs (ABD 39 %, ATD 44 %, taux majoré de 2 % ou 5,25 %), un exemple à 100 000 $ de revenu, le salaire requis selon le prix et le cas des nouveaux arrivants.",
     category: "Processus",
-    readTime: "11 min",
+    readTime: "13 min",
     relatedSlugs: ["stress-test-hypothecaire-canada-immigrant-guide", "preapprobation-hypotheque-immigrant", "hypotheque-conjoint-chomeur-revenu"],
   },
   // ====== ARTICLE #43 — RENOUVELLEMENT ======

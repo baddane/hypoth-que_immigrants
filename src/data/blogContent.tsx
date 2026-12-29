@@ -3777,63 +3777,171 @@ export const blogContentMap: Record<string, React.ReactNode> = {
   // ====== ARTICLE #42 — PUIS-JE ME PERMETTRE ======
   "puis-je-me-permettre-maison-canada-guide-realiste": (
     <>
-      <h2>La r&eacute;alit&eacute; de l&rsquo;achat immobilier au Canada</h2>
       <p>
-        Le march&eacute; immobilier canadien reste difficile d&rsquo;acc&egrave;s. Le ratio prix/revenu se situe entre <strong>6 et 9 fois</strong> le revenu annuel selon les villes, bien au-dessus du seuil consid&eacute;r&eacute; comme abordable (3,5 fois). Mais cela ne veut pas dire que c&rsquo;est impossible — surtout avec les bons outils et une planification rigoureuse.
+        Avant de visiter des maisons, une question décide de tout : combien la banque acceptera-t-elle de vous prêter, et combien pouvez-vous vraiment payer chaque mois sans vous mettre en danger ?
+        Ce guide explique le calcul que font les prêteurs canadiens, avec un exemple chiffré complet, le revenu nécessaire selon le prix visé, l’argent comptant à prévoir en plus de la mise de fonds,
+        et les points propres aux nouveaux arrivants.
       </p>
+
+      <h2 className="text-xl font-extrabold text-midnight">Combien puis-je emprunter pour une maison : la réponse courte</h2>
       <p>
-        Avant tout, utilisez notre <a href="/outils/calculateur-montant-empruntable" className="text-gold hover:underline font-semibold">calculateur de montant empruntable</a> pour conna&icirc;tre votre capacit&eacute; r&eacute;elle.
+        Votre capacité d’emprunt est le montant dont le paiement, calculé à un taux majoré, garde vos frais de logement sous <strong>39 %</strong> de votre revenu brut (ratio ABD)
+        et l’ensemble de vos dettes sous <strong>44 %</strong> (ratio ATD). Ce sont les limites indiquées par l’
+        <a href="https://www.canada.ca/fr/agence-consommation-matiere-financiere/services/acheter-maison.html" target="_blank" rel="noopener noreferrer" className="text-gold hover:text-gold-dark underline">Agence de la consommation en matière financière du Canada (ACFC)</a>
+        et par la SCHL pour les prêts assurés. Le taux utilisé est le plus élevé entre votre taux contractuel majoré de 2 % et 5,25 %. En pratique, avec 100 000 $ de revenu brut et peu de dettes,
+        on arrive autour de 400 000 $ de prêt. Pour votre cas, le <a href="/outils/calculateur-montant-empruntable" className="text-gold hover:underline font-semibold">calculateur de montant empruntable</a> fait le calcul en une minute.
+      </p>
+
+      <h2 className="text-xl font-extrabold text-midnight">Les trois éléments que regarde le prêteur</h2>
+      <p>
+        Le prix des maisons de votre quartier n’entre pas dans le calcul. Ce qui compte, ce sont votre revenu brut, vos dettes actuelles et le taux auquel on vous « qualifie ».
+      </p>
+      <h3 className="text-lg font-bold text-midnight">1. Le ratio ABD (amortissement brut de la dette)</h3>
+      <p>
+        Selon la page de la <a href="https://www.cmhc-schl.gc.ca/fr/professionnels/financement-de-projets-et-financement-hypothecaire/assurance-pret-hypothecaire/calcul-des-rapports-abd-et-atd" target="_blank" rel="noopener noreferrer" className="text-gold hover:text-gold-dark underline">SCHL sur le calcul des rapports ABD et ATD</a>,
+        l’ABD additionne le capital et les intérêts du prêt (prime d’assurance SCHL comprise), l’impôt foncier et le chauffage, puis divise par le revenu brut. En copropriété, 50 % des frais de condo s’ajoutent.
+        La limite est de 39 %.
+      </p>
+      <h3 className="text-lg font-bold text-midnight">2. Le ratio ATD (amortissement total de la dette)</h3>
+      <p>
+        L’ATD reprend les mêmes frais de logement et y ajoute toutes vos autres dettes : prêt auto, prêt étudiant, paiements de cartes et de marges de crédit. Pour une carte ou une marge non garantie,
+        la SCHL compte au minimum <strong>3 % du solde impayé</strong> par mois, même si vous payez moins. La limite est de 44 %.
+        Le <a href="/outils/calculateur-abd-atd" className="text-gold hover:underline font-semibold">calculateur ABD/ATD</a> vous montre où vous en êtes sur chacun des deux.
+      </p>
+      <h3 className="text-lg font-bold text-midnight">3. Le taux de qualification (test de résistance)</h3>
+      <p>
+        Le paiement n’est pas calculé à votre vrai taux, mais au taux admissible minimal du
+        <a href="https://www.osfi-bsif.gc.ca/fr/surveillance/institutions-financieres/banques/taux-admissible-minimal-pour-prets-hypothecaires-non-assures" target="_blank" rel="noopener noreferrer" className="text-gold hover:text-gold-dark underline"> Bureau du surintendant des institutions financières (BSIF)</a> :
+        <strong> le plus élevé entre le taux contractuel majoré de 2 % et 5,25 %</strong>. La SCHL applique la même règle aux prêts qu’elle assure. Avec un taux offert de 4,5 %, vous êtes donc qualifié à 6,5 %.
+        Notre guide du <InternalLink slug="stress-test-hypothecaire-canada-immigrant-guide">test de résistance hypothécaire</InternalLink> détaille ce mécanisme, et le
+        <a href="/outils/simulateur-stress-test" className="text-gold hover:underline font-semibold"> simulateur de stress test</a> l’applique à vos chiffres.
       </p>
 
       <WizardCta />
 
-      <h2>&Eacute;tape 1 : Calculez votre capacit&eacute; r&eacute;elle</h2>
-      <p>Les banques utilisent deux ratios pour d&eacute;terminer combien vous pouvez emprunter :</p>
-      <ul>
-        <li><strong>ABD (39 % max)</strong> : frais de logement / revenu brut</li>
-        <li><strong>ATD (44 % max)</strong> : tous vos paiements / revenu brut</li>
+      <h2 className="text-xl font-extrabold text-midnight">Exemple chiffré : un ménage à 100 000 $ de revenu</h2>
+      <p>
+        Prenons un couple qui gagne 100 000 $ bruts par an à deux, soit 8 333 $ par mois. Il rembourse un prêt auto de 350 $ par mois et a un solde de 4 000 $ sur une carte de crédit.
+        Il a épargné 35 000 $ pour la mise de fonds. On suppose un taux contractuel de 4,5 % sur 25 ans et 425 $ par mois d’impôt foncier et de chauffage. Ces hypothèses sont à remplacer par vos vrais chiffres.
+      </p>
+      <ul className="space-y-2">
+        <li><strong>Taux de qualification</strong> : 4,5 % + 2 % = 6,5 %, plus élevé que 5,25 %.</li>
+        <li><strong>Plafond ABD</strong> : 39 % × 8 333 $ − 425 $ = 2 825 $ de paiement hypothécaire par mois.</li>
+        <li><strong>Plafond ATD</strong> : la carte compte pour 3 % × 4 000 $ = 120 $. On a donc 44 % × 8 333 $ − 425 $ − 350 $ − 120 $ = 2 772 $. C’est l’ATD qui limite.</li>
+        <li><strong>Prêt maximal</strong> : un paiement de 2 772 $ à 6,5 % sur 25 ans correspond à un prêt d’environ 410 500 $, prime SCHL comprise.</li>
+        <li><strong>Prix maximal</strong> : avec 35 000 $ de mise de fonds (environ 8 % du prix), la prime SCHL est de 4,00 % du prêt. Le prêt de base est d’environ 394 700 $, et le prix maximal d’environ <strong>430 000 $</strong>.</li>
       </ul>
       <p>
-        V&eacute;rifiez vos ratios avec notre <a href="/outils/calculateur-abd-atd" className="text-gold hover:underline font-semibold">calculateur ABD/ATD</a>. Ensuite, vous devez aussi passer le <InternalLink slug="stress-test-hypothecaire-canada-immigrant-guide">stress test hypoth&eacute;caire</InternalLink> (votre taux + 2 % ou 5,25 %, le plus &eacute;lev&eacute;).
+        Une fois le prêt accordé, le vrai paiement se calcule au taux contractuel : environ <strong>2 280 $ par mois</strong> à 4,5 %, soit près de 500 $ de moins que le paiement de qualification.
+        Cet écart est la marge de sécurité que la règle du BSIF vous impose. Ce calcul est simplifié (capitalisation mensuelle, comme notre calculateur) : chaque prêteur a sa propre méthode de calcul des revenus et des frais.
+      </p>
+      <p>
+        <strong>Ce que change le remboursement d’une dette.</strong> Au taux de qualification de 6,5 % sur 25 ans, chaque 100 $ de paiement mensuel en moins représente environ 14 800 $ de prêt en plus,
+        tant que c’est l’ATD qui limite. Dans l’exemple, solder le prêt auto ne rapporterait pourtant qu’environ 8 000 $ de capacité : une fois la dette disparue, c’est l’ABD qui devient le plafond.
+        Avant de vider votre épargne pour rembourser une dette, vérifiez lequel des deux ratios vous limite.
       </p>
 
-      <h2>&Eacute;tape 2 : Strat&eacute;gies pour am&eacute;liorer votre accessibilit&eacute;</h2>
-      <p>Si votre budget ne vous permet pas d&rsquo;acheter ce que vous souhaitez, voici des strat&eacute;gies concr&egrave;tes :</p>
-      <ul>
-        <li><strong>Co-emprunt</strong> : empruntez avec votre <InternalLink slug="hypotheque-conjoint-chomeur-revenu">conjoint(e)</InternalLink> ou un membre de la famille pour combiner les revenus</li>
-        <li><strong>Programme Premier Chez-Soi</strong> : <InternalLink slug="premier-chez-soi-schl-amortissement-30-ans-guide">amortissement 30 ans</InternalLink> pour r&eacute;duire les paiements</li>
-        <li><strong>CELIAPP + RAP</strong> : maximisez votre mise de fonds avec le <InternalLink slug="celiapp-rap-immigrant-premier-acheteur-2026">CELIAPP et le RAP</InternalLink></li>
-        <li><strong>R&eacute;duisez vos dettes</strong> : chaque 100 $ de dette mensuelle &eacute;limin&eacute;e augmente votre capacit&eacute; d&rsquo;emprunt d&rsquo;environ 15 000 &agrave; 20 000 $</li>
-        <li><strong>Achetez un duplex/triplex</strong> : les revenus locatifs sont partiellement compt&eacute;s dans votre revenu. Consultez notre guide <InternalLink slug="acheter-duplex-triplex-immigrant-mise-de-fonds">achat duplex/triplex</InternalLink></li>
+      <h2 className="text-xl font-extrabold text-midnight">Quel revenu pour acheter une maison à 350 000 $, 450 000 $ ou 550 000 $ ?</h2>
+      <p>
+        Le tableau inverse le calcul : il donne le revenu brut minimal pour que l’ABD passe, avec la mise de fonds minimale, la prime SCHL de 4,00 % ajoutée au prêt, un taux contractuel de 4,5 % (qualifié à 6,5 %)
+        sur 25 ans, et aucune autre dette. Ce sont des estimations construites sur ces hypothèses, pas des seuils officiels.
+      </p>
+      <div className="overflow-x-auto">
+        <table className="w-full text-base border-collapse">
+          <thead>
+            <tr className="border-b border-gray-200">
+              <th className="text-left py-2 pr-4">Prix</th>
+              <th className="text-left py-2 pr-4">Mise de fonds minimale</th>
+              <th className="text-left py-2 pr-4">Taxes et chauffage (hypothèse)</th>
+              <th className="text-left py-2 pr-4">Paiement au taux réel</th>
+              <th className="text-left py-2">Revenu brut estimé</th>
+            </tr>
+          </thead>
+          <tbody className="text-gray-500">
+            <tr className="border-b border-gray-100"><td className="py-2 pr-4">350 000 $</td><td className="pr-4">17 500 $</td><td className="pr-4">350 $/mois</td><td className="pr-4">≈ 1 920 $</td><td>≈ 83 000 $</td></tr>
+            <tr className="border-b border-gray-100"><td className="py-2 pr-4">450 000 $</td><td className="pr-4">22 500 $</td><td className="pr-4">400 $/mois</td><td className="pr-4">≈ 2 470 $</td><td>≈ 105 000 $</td></tr>
+            <tr className="border-b border-gray-100"><td className="py-2 pr-4">550 000 $</td><td className="pr-4">30 000 $</td><td className="pr-4">450 $/mois</td><td className="pr-4">≈ 3 010 $</td><td>≈ 126 000 $</td></tr>
+            <tr><td className="py-2 pr-4">700 000 $</td><td className="pr-4">45 000 $</td><td className="pr-4">500 $/mois</td><td className="pr-4">≈ 3 790 $</td><td>≈ 157 000 $</td></tr>
+          </tbody>
+        </table>
+      </div>
+      <p>
+        La mise de fonds minimale suit la règle de la SCHL pour 1 ou 2 logements : 5 % sur les premiers 500 000 $ et 10 % sur la partie qui dépasse. Chaque dette mensuelle relève le revenu nécessaire,
+        et une mise de fonds plus élevée le baisse deux fois : moins de prêt, et une prime SCHL plus faible. Le guide de la <InternalLink slug="assurance-hypothecaire-schl-primes-guide-2026">prime SCHL</InternalLink> donne le barème complet.
+      </p>
+
+      <h2 className="text-xl font-extrabold text-midnight">L’argent comptant à prévoir en plus de la mise de fonds</h2>
+      <p>
+        Pouvoir emprunter ne suffit pas : il faut aussi payer comptant tout ce qui ne peut pas être ajouté au prêt. L’ACFC recommande de prévoir <strong>entre 1,5 % et 4 % du prix d’achat</strong>
+        pour les frais de clôture : inspection, notaire ou avocat, droits de mutation (la « taxe de bienvenue » au Québec), ajustements de taxes, assurance habitation.
+        Sur une maison de 430 000 $, cela représente de 6 450 $ à 17 200 $.
+      </p>
+      <ul className="space-y-2">
+        <li><strong>La taxe provinciale sur la prime SCHL</strong> au Québec, en Ontario et en Saskatchewan, qui se paie comptant à la signature.</li>
+        <li><strong>Les droits de mutation</strong>, souvent le plus gros poste : voir notre guide des <InternalLink slug="droits-mutation-immobiliere-province-rabais-premier-acheteur">droits de mutation par province</InternalLink>.</li>
+        <li><strong>Une réserve pour les imprévus</strong> : réparations, déménagement, premiers meubles. Ce montant n’est fixé par aucune règle, mais un acheteur qui arrive à la signature sans aucune réserve prend un vrai risque.</li>
+      </ul>
+      <p>
+        La liste complète est dans notre <InternalLink slug="frais-caches-achat-maison-immigrant-checklist">checklist des frais cachés de l’achat</InternalLink>.
+      </p>
+
+      <h2 className="text-xl font-extrabold text-midnight">Ce que la banque accepte n’est pas ce que vous pouvez payer</h2>
+      <p>
+        Les ratios de 39 % et 44 % sont des plafonds, pas des objectifs. Ils se calculent sur le revenu <em>brut</em>, avant impôt et cotisations : un paiement à 39 % du brut peut représenter la moitié de votre salaire net.
+        Ils ignorent aussi la garderie, les transferts d’argent à la famille restée au pays, l’épargne retraite ou le coût d’une deuxième voiture.
+      </p>
+      <p>
+        Faites donc le calcul dans l’autre sens : partez de votre budget mensuel net réel, retirez toutes vos dépenses courantes, et regardez ce qui reste pour l’hypothèque, les taxes, le chauffage et l’entretien.
+        Si ce montant est plus bas que le paiement accepté par la banque, c’est lui qui doit fixer votre prix d’achat. Pensez aussi au <InternalLink slug="renouvellement-hypothecaire-guide-eviter-choc-paiement">renouvellement</InternalLink> :
+        dans 5 ans, le taux pourra être plus élevé que celui que vous signez aujourd’hui.
+      </p>
+
+      <h2 className="text-xl font-extrabold text-midnight">Comment augmenter votre capacité d’emprunt</h2>
+      <ul className="space-y-2">
+        <li><strong>Réduire les dettes qui pèsent sur l’ATD</strong>, en commençant par les soldes de cartes de crédit, comptés à 3 % par mois même si vous payez moins.</li>
+        <li><strong>Ajouter un revenu</strong> : emprunter à deux combine les revenus et les dettes. Si votre conjoint ne travaille pas encore, lisez notre guide <InternalLink slug="hypotheque-conjoint-chomeur-revenu">hypothèque avec un seul revenu</InternalLink>.</li>
+        <li><strong>Grossir la mise de fonds</strong> avec le <InternalLink slug="celiapp-rap-immigrant-premier-acheteur-2026">CELIAPP et le RAP</InternalLink>, et viser le seuil suivant de prime SCHL (10 % ou 15 %).</li>
+        <li><strong>Allonger l’amortissement</strong> : un premier acheteur peut être admissible à 30 ans, ce qui baisse le paiement mais coûte plus d’intérêts. Voir l’<InternalLink slug="premier-chez-soi-schl-amortissement-30-ans-guide">amortissement de 30 ans pour premier acheteur</InternalLink>.</li>
+        <li><strong>Regarder un plex</strong> : un duplex ou un triplex que vous habitez produit des loyers, et les règles de mise de fonds changent dès 3 logements. Notre guide <InternalLink slug="acheter-duplex-triplex-immigrant-mise-de-fonds">acheter un duplex ou un triplex</InternalLink> fait le point.</li>
       </ul>
 
-      <h2>&Eacute;tape 3 : Choisir la bonne r&eacute;gion</h2>
-      <p>Le prix m&eacute;dian varie &eacute;norm&eacute;ment selon les r&eacute;gions :</p>
-      <table>
-        <thead>
-          <tr><th>R&eacute;gion</th><th>Prix m&eacute;dian</th><th>Revenu requis (approx.)</th></tr>
-        </thead>
-        <tbody>
-          <tr><td>Vancouver</td><td>1 100 000 $</td><td>180 000 $+</td></tr>
-          <tr><td>Toronto</td><td>900 000 $</td><td>150 000 $+</td></tr>
-          <tr><td>Montr&eacute;al</td><td>550 000 $</td><td>95 000 $+</td></tr>
-          <tr><td>Calgary</td><td>500 000 $</td><td>85 000 $+</td></tr>
-          <tr><td>Winnipeg</td><td>350 000 $</td><td>65 000 $+</td></tr>
-        </tbody>
-      </table>
+      <h2 className="text-xl font-extrabold text-midnight">Nouveaux arrivants : ce qui change pour vous</h2>
       <p>
-        Pour des guides par province, consultez nos articles sur l&rsquo;<InternalLink slug="hypotheque-ontario-immigrants-toronto">Ontario</InternalLink>, le <InternalLink slug="hypotheque-francophone-quebec">Qu&eacute;bec</InternalLink>, la <InternalLink slug="hypotheque-bc-immigrants-vancouver-victoria">Colombie-Britannique</InternalLink> ou l&rsquo;<InternalLink slug="hypotheque-alberta-immigrants-calgary-edmonton">Alberta</InternalLink>.
+        La page <a href="https://www.cmhc-schl.gc.ca/professionnels/financement-de-projets-et-financement-hypothecaire/assurance-pret-hypothecaire/aph-po-et-petits-immeubles-locatifs/nouveaux-arrivants" target="_blank" rel="noopener noreferrer" className="text-gold hover:text-gold-dark underline">SCHL Nouveaux arrivants</a> fixe le cadre des prêts assurés :
+      </p>
+      <ul className="space-y-2">
+        <li><strong>Aucune durée de résidence minimale.</strong> Les résidents permanents ont accès à tous les produits pour propriétaires-occupants ; les résidents non permanents doivent être légalement autorisés à travailler au Canada, par exemple avec un permis de travail.</li>
+        <li><strong>Les mêmes ratios.</strong> ABD de 39 % et ATD de 44 %, au même taux de qualification : le calcul de ce guide s’applique tel quel.</li>
+        <li><strong>Le crédit.</strong> Au moins un emprunteur ou une caution doit avoir une cote de 600. Avec un historique canadien limité, la SCHL peut tenir compte d’un rapport de crédit international ou d’une lettre de votre banque d’origine. En parallèle, <InternalLink slug="construire-credit-canadien-6-mois-immigrant">construire votre crédit canadien</InternalLink> reste la meilleure protection.</li>
+        <li><strong>Pas de mise de fonds empruntée</strong> pour un résident non permanent : il faut des économies, le produit d’une vente ou un don. Préparez les preuves si l’argent vient de l’étranger : voir <InternalLink slug="transferer-mise-de-fonds-etranger-canada">transférer sa mise de fonds de l’étranger</InternalLink>.</li>
+        <li><strong>Le revenu retenu.</strong> C’est votre revenu canadien que le prêteur peut vérifier qui compte : un salaire tout juste commencé, en période d’essai ou payé à l’étranger sera regardé de près. Notre guide sur le <InternalLink slug="hypotheque-revenu-etranger-convert">revenu étranger</InternalLink> explique ce qui peut être pris en compte.</li>
+      </ul>
+      <p>
+        Le <InternalLink slug="programme-schl-nouveaux-arrivants-guide-complet">programme SCHL pour nouveaux arrivants</InternalLink> détaille ces critères.
       </p>
 
-      <h2>Quand attendre ou foncer ?</h2>
+      <h2 className="text-xl font-extrabold text-midnight">Questions fréquentes sur la capacité d’emprunt</h2>
+      <p><strong>Combien puis-je emprunter avec 80 000 $ de revenu ?</strong><br />
+        Sans autre dette, avec 400 $ par mois de taxes et de chauffage et un taux contractuel de 4,5 % qualifié à 6,5 % sur 25 ans, le plafond ABD donne un paiement de 2 200 $ et un prêt d’environ 326 000 $, prime SCHL comprise.
+        Chaque dette et chaque point de taux font varier ce chiffre : refaites-le avec le calculateur.</p>
+      <p><strong>Quel salaire pour une maison de 500 000 $ ?</strong><br />
+        Avec la mise de fonds minimale de 25 000 $, la prime de 4,00 % et les hypothèses du tableau ci-dessus (425 $ par mois de taxes et de chauffage, aucune dette), il faut environ 116 000 $ de revenu brut. Avec 20 % de mise de fonds, il en faut nettement moins.</p>
+      <p><strong>Les banques prêtent-elles « 5 fois le salaire » ?</strong><br />
+        Non, il n’existe pas de multiple officiel du revenu au Canada. Le calcul passe par les ratios ABD et ATD au taux de qualification : le résultat dépend donc des taux, de vos dettes et des frais de la propriété.</p>
+      <p><strong>La préapprobation garantit-elle le montant ?</strong><br />
+        Non. Elle fixe un montant maximal et réserve souvent un taux pour un temps limité, mais le prêteur revérifie tout avant le financement final, y compris la propriété elle-même. Voir notre guide de la <InternalLink slug="preapprobation-hypotheque-immigrant">préapprobation hypothécaire</InternalLink>.</p>
+      <p><strong>Puis-je acheter si je viens d’arriver au Canada ?</strong><br />
+        La SCHL n’impose aucune durée de résidence minimale. En pratique, il faut un revenu canadien que le prêteur peut vérifier, une mise de fonds dont vous prouvez l’origine et un dossier de crédit, canadien ou étranger, qu’il accepte.</p>
+
       <p>
-        <strong>Foncez si :</strong> vous avez une mise de fonds de 5 %+, un emploi stable depuis 3+ mois, un score de cr&eacute;dit de 600+, et des ratios ABD/ATD conformes.
+        Pour passer de l’estimation à votre cas réel, utilisez le <a href="/outils/calculateur-montant-empruntable" className="text-gold hover:underline font-semibold">calculateur de montant empruntable</a>,
+        puis le <a href="/wizard" className="text-gold hover:underline font-semibold">questionnaire gratuit</a>, qui analyse votre situation et vous envoie un diagnostic par e-mail.
       </p>
-      <p>
-        <strong>Attendez si :</strong> vous venez d&rsquo;arriver (moins de 3 mois), vous avez des dettes &agrave; rembourser prioritairement, ou votre score de cr&eacute;dit est trop bas. Consultez notre guide <InternalLink slug="construire-credit-canadien-6-mois-immigrant">construire son cr&eacute;dit en 6 mois</InternalLink>.
-      </p>
-      <p>
-        La <InternalLink slug="preapprobation-hypotheque-immigrant">pr&eacute;approbation</InternalLink> est gratuite et sans engagement — c&rsquo;est le meilleur premier pas.
+
+      <p className="text-base text-gray-500">
+        Sources consultées le 29 décembre 2026 : ACFC, « Acheter une maison » (page modifiée le 20 octobre 2025 : ratios de 39 % et 44 %, frais de clôture de 1,5 % à 4 %) ;
+        SCHL, « Calcul des rapports ABD et ATD » et « SCHL Nouveaux arrivants » ; BSIF, « Taux admissible minimal pour les prêts hypothécaires non assurés » (page modifiée le 29 janvier 2026).
+        Les exemples chiffrés appliquent ces règles à des revenus, des prix et un taux hypothétiques : ce sont des estimations. Ce guide est informatif et ne remplace pas l’analyse d’un prêteur ou d’un courtier.
       </p>
 
       <WizardCta variant="dark" />
